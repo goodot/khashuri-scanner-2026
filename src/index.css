@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-paper: #F8F7F4;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F2EFE9;
+  --color-hairline: #E6E3DC;
+  --color-ink: #14191F;
+  --color-ink-muted: #525B65;
+  --color-ink-subtle: #78818C;
+  --color-civic-blue: #1E4E79;
+  --color-civic-teal: #1B6B53;
+  --color-civic-amber: #B4690E;
+  --color-civic-red: #A63232;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: "Noto Sans Georgian", system-ui, -apple-system, "Segoe UI", sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    min-height: 100vh;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 2px solid var(--color-civic-blue);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Recharts editorial defaults */
+.recharts-default-tooltip {
+  background-color: #FFFFFF !important;
+  border: 1px solid #E6E3DC !important;
+  border-radius: 6px !important;
+  box-shadow: 0 8px 24px rgba(20, 25, 31, 0.1), 0 1px 3px rgba(20, 25, 31, 0.06) !important;
+  color: #14191F !important;
+  font-family: "Noto Sans Georgian", system-ui, sans-serif !important;
+  font-variant-numeric: tabular-nums !important;
+}
+
+.recharts-cartesian-axis-tick-value {
+  font-family: "Noto Sans Georgian", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  fill: #525B65;
+  font-size: 12px;
+}
+
+.recharts-legend-item-text {
+  color: #525B65 !important;
+  font-size: 12px !important;
+}
