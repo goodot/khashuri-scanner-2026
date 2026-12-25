@@ -1,0 +1,4584 @@
+{
+  "meta": {
+    "municipalityKa": "ხაშურის მუნიციპალიტეტი",
+    "taxId": "243908848",
+    "reportDate": "2026-12-25",
+    "treasuryCutoff": "2026-12-01",
+    "latestDecreeNumber": "№16",
+    "latestDecreeDate": "2026-12-17",
+    "procurementCutoff": "2026-12-25"
+  },
+  "sources": {
+    "ch_11m": {
+      "id": "ch_11m",
+      "portal": "khashuri.gov.ge",
+      "title": "ბიუჯეტის 11 თვის შესრულება (შესრულება 11.xlsx, 1 დეკ. 2026)",
+      "date": "2026-12-01",
+      "metricType": "actual",
+      "url": "https://khashuri.gov.ge/files/uploads/შესრულება 11.xlsx",
+      "localRef": "sources/city-hall/biujeti-2026/შესრულება 11.xlsx"
+    },
+    "ch_3m": {
+      "id": "ch_3m",
+      "portal": "khashuri.gov.ge",
+      "title": "ბიუჯეტის 3 თვის შესრულება (შესრულება 3 თვე, 2026)",
+      "date": "2026-04-01",
+      "metricType": "actual",
+      "url": "https://khashuri.gov.ge/files/uploads/შესრულება  3 თვე,2026-.xlsx"
+    },
+    "ch_5m": {
+      "id": "ch_5m",
+      "portal": "khashuri.gov.ge",
+      "title": "ბიუჯეტის 5 თვის შესრულება (შესრულება 5 თვე 2026)",
+      "date": "2026-06-01",
+      "metricType": "actual",
+      "url": "https://khashuri.gov.ge/files/uploads/შესრულება 5 თვე 2026-.xlsx"
+    },
+    "ch_6m": {
+      "id": "ch_6m",
+      "portal": "khashuri.gov.ge",
+      "title": "ბიუჯეტის 6 თვის შესრულება (შესრულება 6 თვე 2026)",
+      "date": "2026-07-01",
+      "metricType": "actual",
+      "url": "https://khashuri.gov.ge/files/uploads/შესრულება 6 თვე 2026-.xlsx"
+    },
+    "ch_7m": {
+      "id": "ch_7m",
+      "portal": "khashuri.gov.ge",
+      "title": "ბიუჯეტის 7 თვის შესრულება (შესრულება_7_თვე)",
+      "date": "2026-08-01",
+      "metricType": "actual",
+      "url": "https://khashuri.gov.ge/files/uploads/შესრულება_7_თვე=.xlsx"
+    },
+    "ch_8m": {
+      "id": "ch_8m",
+      "portal": "khashuri.gov.ge",
+      "title": "ბიუჯეტის 8 თვის შესრულება (შესრულება 8 თვე)",
+      "date": "2026-09-01",
+      "metricType": "actual",
+      "url": "https://khashuri.gov.ge/files/uploads/შესრულება 8 თვე--.xlsx"
+    },
+    "ch_9m": {
+      "id": "ch_9m",
+      "portal": "khashuri.gov.ge",
+      "title": "ბიუჯეტის 9 თვის შესრულება (შესრულება 9 თვე, 2 ოქტ. 2026)",
+      "date": "2026-10-01",
+      "metricType": "actual",
+      "url": "https://khashuri.gov.ge/files/uploads/შესრულება 9 თვე--.xlsx"
+    },
+    "ch_10m": {
+      "id": "ch_10m",
+      "portal": "khashuri.gov.ge",
+      "title": "ბიუჯეტის 10 თვის შესრულება (შესრულება 10.xlsx)",
+      "date": "2026-11-01",
+      "metricType": "actual",
+      "url": "https://khashuri.gov.ge/files/uploads/შესრულება 10.xlsx"
+    },
+    "ch_2025": {
+      "id": "ch_2025",
+      "portal": "khashuri.gov.ge",
+      "title": "2025 წლის ბიუჯეტის 12 თვის შესრულება (საბაზისო წელი)",
+      "date": "2026-01-15",
+      "metricType": "actual",
+      "url": "https://khashuri.gov.ge/files/uploads/შესრულება 12 თვე -mm Copy - Copy.xlsx",
+      "localRef": "sources/city-hall/baseline-2025/შესრულება 12 თვე -mm Copy - Copy.xlsx"
+    },
+    "sk_d38": {
+      "id": "sk_d38",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს დადგენილება №38 — 2026 წლის საწყისი ბიუჯეტი",
+      "date": "2025-12-18",
+      "metricType": "plan",
+      "url": "https://khashuri.org.ge/images/2025/dadgenilebebi/D-N38.pdf",
+      "localRef": "sources/sakrebulo/decrees/2025_D-N38.pdf"
+    },
+    "sk_d6": {
+      "id": "sk_d6",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს დადგენილება №6 — თებერვლის ბიუჯეტის ცვლილება",
+      "date": "2026-02-05",
+      "metricType": "plan",
+      "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N6.pdf",
+      "localRef": "sources/sakrebulo/decrees/2026_D-N6.pdf"
+    },
+    "sk_d15": {
+      "id": "sk_d15",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს დადგენილება №15 — ოქტომბრის ბიუჯეტის ცვლილება",
+      "date": "2026-10-01",
+      "metricType": "plan",
+      "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N15.pdf",
+      "localRef": "sources/sakrebulo/decrees/2026_D-N15.pdf"
+    },
+    "sk_d16": {
+      "id": "sk_d16",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს დადგენილება №16 — 2026 წლის ბიუჯეტის ბოლო დაზუსტება",
+      "date": "2026-12-17",
+      "metricType": "plan",
+      "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N16.pdf",
+      "localRef": "sources/sakrebulo/decrees/2026_D-N16.pdf"
+    },
+    "sk_d17": {
+      "id": "sk_d17",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს დადგენილება №17 — 2027 წლის ბიუჯეტი (ცდომილება 2026 ბაზის მითითებაში)",
+      "date": "2026-12-17",
+      "metricType": "audit",
+      "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N17.pdf"
+    },
+    "sk_staff": {
+      "id": "sk_staff",
+      "portal": "khashuri.org.ge",
+      "title": "საშტატო ნუსხები და თანამდებობრივი სარგოები (D-N1, D-N3, D-N8, D-N11, G-N14)",
+      "date": "2026-06-04",
+      "metricType": "norm",
+      "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N11.pdf",
+      "localRef": "sources/sakrebulo/decrees/2026_D-N11.pdf"
+    },
+    "sk_proactive": {
+      "id": "sk_proactive",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს საჯარო ინფორმაციის გვერდი (მხოლოდ 2022–2025 წწ.)",
+      "date": "2026-12-25",
+      "metricType": "audit",
+      "url": "https://khashuri.org.ge/ge/საჯარო-ინფორმაცია"
+    },
+    "sk_orders": {
+      "id": "sk_orders",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს 2026 წლის განკარგულებები (ბოლო გამოქვეყნებული: 6 აგვისტო)",
+      "date": "2026-08-06",
+      "metricType": "audit",
+      "url": "https://khashuri.org.ge/ge/განკარგულებები/606-განკარგულებები-2026"
+    },
+    "sk_budget_page": {
+      "id": "sk_budget_page",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს ბიუჯეტის განყოფილება (/ge/ბიუჯეტი)",
+      "date": "2026-12-25",
+      "metricType": "audit",
+      "url": "https://khashuri.org.ge/ge/ბიუჯეტი"
+    },
+    "ch_nnle": {
+      "id": "ch_nnle",
+      "portal": "khashuri.gov.ge",
+      "title": "ა(ა)იპ-ებისა და შპს-ების 2026 წლის საპროექტო დაფინანსება (მე-2 წარდგენა)",
+      "date": "2025-12-10",
+      "metricType": "plan",
+      "url": "https://khashuri.gov.ge/municipaluri-programebi/biujeti-2026/436-biujeti-2026.html",
+      "localRef": "sources/city-hall/biujeti-2026/"
+    },
+    "ch_village": {
+      "id": "ch_village",
+      "portal": "khashuri.gov.ge",
+      "title": "სოფლის მხარდაჭერის პროგრამა 2026 — 77 სოფლის საპროექტო სია",
+      "date": "2026-02-15",
+      "metricType": "plan",
+      "url": "https://khashuri.gov.ge/files/uploads/სოფლის მხარდაჭერის პროგრამა_2026_საპროექტო წინადადებები.pdf"
+    },
+    "ch_mayor": {
+      "id": "ch_mayor",
+      "portal": "khashuri.gov.ge",
+      "title": "ხაშურის მერის 2026 წლის ანგარიში (29 ოქტომბერი, 2026)",
+      "date": "2026-10-29",
+      "metricType": "actual",
+      "url": "https://khashuri.gov.ge/files/uploads/მერის ანგარიში_2026.pdf"
+    },
+    "ch_proactive": {
+      "id": "ch_proactive",
+      "portal": "khashuri.gov.ge",
+      "title": "მერიის პროაქტიული საჯარო ინფორმაციის გვერდი (/sajaro-informacia1)",
+      "date": "2026-12-25",
+      "metricType": "audit",
+      "url": "https://khashuri.gov.ge/sajaro-informacia1"
+    },
+    "tr_p11_10": {
+      "id": "tr_p11_10",
+      "portal": "treasury.ge",
+      "title": "სახელმწიფო ხაზინა — 11 თვის ტრანსფერები მუნიციპალიტეტებზე (p11_10.pdf)",
+      "date": "2026-12-01",
+      "metricType": "actual",
+      "url": "https://treasury.ge/files/ShowFiles?id=f67fcd19-8dad-44ed-9b9a-1c47171ef6d2",
+      "localRef": "sources/treasury-external/treasury_2026_p11_10.pdf"
+    },
+    "tr_p11_14": {
+      "id": "tr_p11_14",
+      "portal": "treasury.ge",
+      "title": "სახელმწიფო ხაზინა — დონორთა პროექტები, ფორმა №E12 (p11_14.pdf)",
+      "date": "2026-12-01",
+      "metricType": "actual",
+      "url": "https://treasury.ge/files/ShowFiles?id=eccd1d3b-3d1d-4913-ab18-f99ab5acd828",
+      "localRef": "sources/treasury-external/treasury_2026_p11_14.pdf"
+    },
+    "mof_hist": {
+      "id": "mof_hist",
+      "portal": "mof.ge",
+      "title": "ფინანსთა სამინისტრო — 46. ხაშური (2016–2026 წწ. დინამიკა)",
+      "date": "2026-10-27",
+      "metricType": "actual",
+      "url": "https://www.mof.ge/ka/fl/avtonomiuri_respublikebis_da_munitsipalitetebis_biujeti",
+      "localRef": "sources/treasury-external/mof_2026_khashuri.xlsx"
+    },
+    "spa_tm": {
+      "id": "spa_tm",
+      "portal": "tenders.procurement.gov.ge / tendermonitor.ge",
+      "title": "2026 წლის სახელმწიფო შესყიდვების რეესტრი (803 ჩანაწერი, 25 დეკ. 2026)",
+      "date": "2026-12-25",
+      "metricType": "contract",
+      "url": "https://tenders.procurement.gov.ge/public/",
+      "localRef": "data/procurements_2026.csv"
+    },
+    "spa_risk": {
+      "id": "spa_risk",
+      "portal": "tenders.procurement.gov.ge / tendermonitor.ge",
+      "title": "შესყიდვების კონკურენციისა და კონცენტრაციის მაჩვენებლები (2026)",
+      "date": "2026-12-25",
+      "metricType": "risk",
+      "url": "https://tendermonitor.ge/",
+      "localRef": "data/procurements_2026.json"
+    },
+    "sao_bm": {
+      "id": "sao_bm",
+      "portal": "budgetmonitor.ge / sao.ge",
+      "title": "სახელმწიფო აუდიტის სამსახური — ხაშურის აუდიტის მიგნებები (2015–2016)",
+      "date": "2026-12-25",
+      "metricType": "audit",
+      "url": "https://budgetmonitor.ge/ka/municipality"
+    },
+    "foi_ports": {
+      "id": "foi_ports",
+      "portal": "askgov.ge / opendata.ge",
+      "title": "საჯარო ინფორმაციისა და ღია მონაცემების პორტალების ხელმისაწვდომობის შემოწმება",
+      "date": "2026-12-25",
+      "metricType": "audit",
+      "url": "https://askgov.ge/"
+    },
+    "qartli_tractor": {
+      "id": "qartli_tractor",
+      "portal": "qartli.ge",
+      "title": "ხაშურის მერიამ ტექნიკა საკრებულოს წევრის კომპანიისგან იქირავა (12 დეკ. 2026)",
+      "date": "2026-12-12",
+      "metricType": "risk",
+      "url": "http://www.qartli.ge/ge/akhali-ambebi/article/23633-khashuris-meriam-teqnika-sakrebulos-tsevris-kompaniisgan-iqirava"
+    },
+    "qartli_ti": {
+      "id": "qartli_ti",
+      "portal": "qartli.ge / transparency.ge",
+      "title": "საერთაშორისო გამჭვირვალობა — საკრებულოს კომისიის თავმჯდომარის შეუთავსებლობა",
+      "date": "2026-10-29",
+      "metricType": "risk",
+      "url": "http://www.qartli.ge/ge/akhali-ambebi/article/23399-khashuris-sakrebulos-komisiis-thavmjdomare-sheuthavsebel-saqmianobashi-amkhiles"
+    },
+    "qartli_village": {
+      "id": "qartli_village",
+      "portal": "qartli.ge",
+      "title": "ხაშურის სოფლის მხარდაჭერის პროგრამები — ჩაშლილი საპროექტო ტენდერი",
+      "date": "2026-06-11",
+      "metricType": "risk",
+      "url": "http://www.qartli.ge/ge/akhali-ambebi/article/22641-khashuris-soflis-mkhardatceris-programebi"
+    },
+    "fiscal_2025": {
+      "id": "fiscal_2025",
+      "portal": "fiscal.ge",
+      "title": "Fiscal.ge — ხაშურის მუნიციპალიტეტის 2025 წლის ბიუჯეტის შეჯამება",
+      "date": "2026-12-25",
+      "metricType": "actual",
+      "url": "https://fiscal.ge/explorer/municipalities/khashuri"
+    },
+    "matsne": {
+      "id": "matsne",
+      "portal": "matsne.gov.ge",
+      "title": "საქართველოს საკანონმდებლო მაცნე — ხაშურის დადგენილება №38 (WAF ბლოკი)",
+      "date": "2025-12-18",
+      "metricType": "plan",
+      "url": "https://matsne.gov.ge/ka/document/view/6710435"
+    },
+    "khashuri_gov_leadership": {
+      "id": "khashuri_gov_leadership",
+      "portal": "khashuri.gov.ge",
+      "title": "ხაშურის მუნიციპალიტეტის მერია — ხელმძღვანელობა (მერი, მოადგილეები, სამსახურები)",
+      "date": "2026-12-25",
+      "metricType": "norm",
+      "url": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/meri",
+      "localRef": "sources/officials/gov_meri.html"
+    },
+    "khashuri_org_leadership": {
+      "id": "khashuri_org_leadership",
+      "portal": "khashuri.org.ge",
+      "title": "ხაშურის მუნიციპალიტეტის საკრებულო — თანამდებობის პირები და აპარატი",
+      "date": "2026-12-25",
+      "metricType": "norm",
+      "url": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+      "localRef": "sources/officials/org_tanamdebobis_pirebi.html"
+    },
+    "decl_acb_portal": {
+      "id": "decl_acb_portal",
+      "portal": "declaration.sao.ge / declaration.acb.gov.ge",
+      "title": "თანამდებობის პირთა ქონებრივი მდგომარეობის დეკლარაციების პორტალი",
+      "date": "2026-12-25",
+      "metricType": "actual",
+      "url": "https://declaration.sao.ge/",
+      "localRef": "sources/officials/decl_api_all_matched.json"
+    },
+    "sk_d3": {
+      "id": "sk_d3",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს დადგენილება №3 — საკრებულოს საშტატო ნუსხა და თანამდებობრივი სარგოები (24 შტატი)",
+      "date": "2026-01-08",
+      "metricType": "norm",
+      "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N3.pdf",
+      "localRef": "sources/sakrebulo/decrees/2026_D-N3.pdf"
+    },
+    "sk_d11": {
+      "id": "sk_d11",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს დადგენილება №11 — მერიის საშტატო ნუსხა და თანამდებობრივი სარგოები (125 შტატი)",
+      "date": "2026-06-04",
+      "metricType": "norm",
+      "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N11.pdf",
+      "localRef": "sources/sakrebulo/decrees/2026_D-N11.pdf"
+    },
+    "sk_d8": {
+      "id": "sk_d8",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს დადგენილება №8 — საკრებულოს არათანამდებობის წევრთა ხარჯების ანაზღაურების ზღვარი (800 ₾/თვე)",
+      "date": "2026-02-20",
+      "metricType": "norm",
+      "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N8.pdf",
+      "localRef": "sources/sakrebulo/decrees/2026_D-N8.pdf"
+    },
+    "sk_hist_salary": {
+      "id": "sk_hist_salary",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს ხელფასები, ჯილდოები და დანამატები (2022–2025 წწ. ფაქტი)",
+      "date": "2026-12-25",
+      "metricType": "actual",
+      "url": "https://khashuri.org.ge/images/2026/files/xelfasebi.pdf",
+      "localRef": "sources/sakrebulo/proactive/xelfasebi.pdf"
+    }
+  },
+  "kpis": [
+    {
+      "id": "kpi_budget_plan",
+      "label": "დაზუსტებული წლიური ბიუჯეტი",
+      "valueFormatted": "69.82 მლნ ₾",
+      "sublabel": "დადგენილება №16 · 17 დეკ. 2026",
+      "deltaLabel": "+95.8% საწყისთან შედარებით",
+      "tone": "neutral",
+      "metricType": "plan",
+      "sourceId": "sk_d16"
+    },
+    {
+      "id": "kpi_11m_actual",
+      "label": "11 თვის საკასო ათვისება",
+      "valueFormatted": "41.50 მლნ ₾",
+      "sublabel": "61.65% 1 დეკ. გეგმიდან",
+      "deltaLabel": "25.82 მლნ აუთვისებელია",
+      "tone": "caution",
+      "metricType": "actual",
+      "sourceId": "ch_11m"
+    },
+    {
+      "id": "kpi_capex_11m",
+      "label": "კაპიტალური ხარჯები — 11 თვე",
+      "valueFormatted": "18.59 მლნ ₾",
+      "sublabel": "49.33% 37.68 მლნ გეგმიდან",
+      "deltaLabel": "ინფრასტრუქტურული ჩამორჩენა",
+      "tone": "alert",
+      "metricType": "actual",
+      "sourceId": "ch_11m"
+    },
+    {
+      "id": "kpi_procurements",
+      "label": "გაფორმებული შესყიდვები",
+      "valueFormatted": "36.86 მლნ ₾",
+      "sublabel": "692 ხელშეკრულება",
+      "deltaLabel": "52.95% ერთი მონაწილით",
+      "tone": "caution",
+      "metricType": "contract",
+      "sourceId": "spa_tm"
+    }
+  ],
+  "budgetTimeline": [
+    {
+      "id": "d38",
+      "label": "საწყისი ბიუჯეტი (№38)",
+      "shortLabel": "№38",
+      "date": "2025-12-18",
+      "planGel": 35655000.0,
+      "expensesGel": 27550200.0,
+      "capexGel": 7538900.0,
+      "debtGel": 565900.0,
+      "deltaPctVsInitial": 0.0,
+      "sourceId": "sk_d38"
+    },
+    {
+      "id": "d6",
+      "label": "ცვლილება #1 (№6)",
+      "shortLabel": "№6",
+      "date": "2026-02-05",
+      "planGel": 52460700.0,
+      "expensesGel": 27709500.0,
+      "capexGel": 24185400.0,
+      "debtGel": 565900.0,
+      "deltaPctVsInitial": 47.13,
+      "sourceId": "sk_d6"
+    },
+    {
+      "id": "d15",
+      "label": "ცვლილება #2 (№15)",
+      "shortLabel": "№15",
+      "date": "2026-10-01",
+      "planGel": 67259800.0,
+      "expensesGel": 29092400.0,
+      "capexGel": 37601600.0,
+      "debtGel": 565900.0,
+      "deltaPctVsInitial": 88.64,
+      "sourceId": "sk_d15"
+    },
+    {
+      "id": "t11",
+      "label": "1 დეკ. ხაზინა (11 თვე)",
+      "shortLabel": "1 დეკ. ხაზინა",
+      "date": "2026-12-01",
+      "planGel": 67322924.64,
+      "expensesGel": 29075619.6,
+      "capexGel": 37681450.04,
+      "debtGel": 565855.0,
+      "deltaPctVsInitial": 88.82,
+      "sourceId": "ch_11m"
+    },
+    {
+      "id": "d16",
+      "label": "ბოლო ცვლილება (№16)",
+      "shortLabel": "№16",
+      "date": "2026-12-17",
+      "planGel": 69821700.0,
+      "expensesGel": 29682800.0,
+      "capexGel": 39573000.0,
+      "debtGel": 565900.0,
+      "deltaPctVsInitial": 95.83,
+      "sourceId": "sk_d16"
+    }
+  ],
+  "monthlyExecution": [
+    {
+      "id": "3M",
+      "label": "3 თვე",
+      "asOfDate": "2026-04-01",
+      "actualGel": 8408865.27,
+      "planGel": 63186826.34,
+      "execPct": 13.31,
+      "sourceId": "ch_3m"
+    },
+    {
+      "id": "5M",
+      "label": "5 თვე",
+      "asOfDate": "2026-06-01",
+      "actualGel": 15722799.0,
+      "planGel": 63750826.34,
+      "execPct": 24.66,
+      "sourceId": "ch_5m"
+    },
+    {
+      "id": "6M",
+      "label": "6 თვე",
+      "asOfDate": "2026-07-01",
+      "actualGel": 19700203.49,
+      "planGel": 64481165.34,
+      "execPct": 30.55,
+      "sourceId": "ch_6m"
+    },
+    {
+      "id": "7M",
+      "label": "7 თვე",
+      "asOfDate": "2026-08-01",
+      "actualGel": 23178248.11,
+      "planGel": 65110396.34,
+      "execPct": 35.6,
+      "sourceId": "ch_7m"
+    },
+    {
+      "id": "8M",
+      "label": "8 თვე",
+      "asOfDate": "2026-09-01",
+      "actualGel": 27273273.72,
+      "planGel": 65125212.34,
+      "execPct": 41.88,
+      "sourceId": "ch_8m"
+    },
+    {
+      "id": "9M",
+      "label": "9 თვე",
+      "asOfDate": "2026-10-01",
+      "actualGel": 30879698.86,
+      "planGel": 65368825.14,
+      "execPct": 47.24,
+      "sourceId": "ch_9m"
+    },
+    {
+      "id": "10M",
+      "label": "10 თვე",
+      "asOfDate": "2026-11-01",
+      "actualGel": 37124922.84,
+      "planGel": 67274414.94,
+      "execPct": 55.18,
+      "sourceId": "ch_10m"
+    },
+    {
+      "id": "11M",
+      "label": "11 თვე",
+      "asOfDate": "2026-12-01",
+      "actualGel": 41503409.74,
+      "planGel": 67322924.64,
+      "execPct": 61.65,
+      "sourceId": "ch_11m"
+    }
+  ],
+  "peerTransfers": [
+    {
+      "name": "ქარელი",
+      "execPct": 87.29,
+      "actualGel": 9529000.0,
+      "planGel": 10917100.0,
+      "isKhashuri": false,
+      "isBenchmark": false,
+      "sourceId": "tr_p11_10"
+    },
+    {
+      "name": "გორი",
+      "execPct": 82.87,
+      "actualGel": 16205900.0,
+      "planGel": 19554800.0,
+      "isKhashuri": false,
+      "isBenchmark": false,
+      "sourceId": "tr_p11_10"
+    },
+    {
+      "name": "კასპი",
+      "execPct": 80.65,
+      "actualGel": 7984700.0,
+      "planGel": 9900200.0,
+      "isKhashuri": false,
+      "isBenchmark": false,
+      "sourceId": "tr_p11_10"
+    },
+    {
+      "name": "შიდა ქართლი",
+      "execPct": 76.21,
+      "actualGel": 54883000.0,
+      "planGel": 72012700.0,
+      "isKhashuri": false,
+      "isBenchmark": true,
+      "sourceId": "tr_p11_10"
+    },
+    {
+      "name": "ქვეყნის საშუალო",
+      "execPct": 63.8,
+      "actualGel": 957867600.0,
+      "planGel": 1501432700.0,
+      "isKhashuri": false,
+      "isBenchmark": true,
+      "sourceId": "tr_p11_10"
+    },
+    {
+      "name": "ხაშური",
+      "execPct": 54.46,
+      "actualGel": 11534800.0,
+      "planGel": 21180700.0,
+      "isKhashuri": true,
+      "isBenchmark": false,
+      "sourceId": "tr_p11_10"
+    }
+  ],
+  "donorProjects": {
+    "totalPlanGel": 42520000.0,
+    "totalActualGel": 35374162.8,
+    "execPct": 83.19,
+    "noteKa": "სახელმწიფო ბიუჯეტის დონორული პროექტები (AFD / EU) აღირიცხება ცალკე — ისინი 100%-ით იზოლირებულია ხაშურის მუნიციპალური ბიუჯეტის (69.82 მლნ ₾) და შესყიდვების (36.86 მლნ ₾) ჯამიდან, რათა გამოირიცხოს ორმაგი დათვლა.",
+    "sourceId": "tr_p11_14",
+    "items": [
+      {
+        "budgetCode": "25 04 04",
+        "nameKa": "ქალაქ ხაშურის და მიმდებარე დასახლებების წყალმომარაგებისა და წყალარინების სისტემების გაუმჯობესება (AFD, EU)",
+        "planGel": 34320000.0,
+        "actualGel": 27571026.71,
+        "execPct": 80.34,
+        "stateCofinancingGel": 5146852.36,
+        "euGrantGel": 1830448.25,
+        "afdLoanGel": 20593726.1,
+        "sourceId": "tr_p11_14"
+      },
+      {
+        "budgetCode": "25 04 05",
+        "nameKa": "ქალაქ ხაშურის წყალარინების სისტემების მომსახურების გაუმჯობესება (AFD)",
+        "planGel": 8200000.0,
+        "actualGel": 7803136.09,
+        "execPct": 95.16,
+        "stateCofinancingGel": 1205841.49,
+        "euGrantGel": 0.0,
+        "afdLoanGel": 6597294.6,
+        "sourceId": "tr_p11_14"
+      }
+    ]
+  },
+  "insights": [
+    {
+      "id": "ins_capex_expansion",
+      "title": "ბიუჯეტი თითქმის გაორმაგდა — კაპიტალური გეგმა 5.25-ჯერ გაიზარდა",
+      "body": "საწყისი დადგენილება №38-დან (35.66 მლნ ₾) 17 დეკემბრის №16-მდე (69.82 მლნ ₾) ბიუჯეტი +95.83%-ით გაიზარდა. ზრდის 66.7% ცენტრალურ გრანტებზე მოდის, 22.7% კი წლის დასაწყისის ნაშთის ათვისებაზე. მიმდინარე ხარჯები მხოლოდ +7.74%-ით გაიზარდა.",
+      "epistemicTier": "proved",
+      "metricHighlight": "+95.83% ზრდა",
+      "sourceId": "sk_d16"
+    },
+    {
+      "id": "ins_transfer_lag",
+      "title": "ცენტრალური ტრანსფერების ათვისებით ხაშური მეზობლებს ჩამორჩება",
+      "body": "11 თვის მდგომარეობით (9 თვე: 32.44%, 10 თვე: 46.31%, 11 თვე: 54.46%) ხაშურს 21.18 მლნ ₾ გეგმიდან 11.53 მლნ ₾ ჩაერიცხა. ეს 26–33 პროცენტული პუნქტით ნაკლებია ქარელზე (87.29%), გორსა (82.87%) და კასპზე (80.65%), და ქვეყნის საშუალოზე (63.80%).",
+      "epistemicTier": "proved",
+      "metricHighlight": "54.46% vs 63.80%",
+      "sourceId": "tr_p11_10"
+    },
+    {
+      "id": "ins_procurement_concentration",
+      "title": "მაღალი წილი ერთმონაწილიანი ტენდერებისა და კონცენტრაციის",
+      "body": "120 გაფორმებული ელექტრონული ტენდერიდან 53-ში (44.17% რაოდენობით, 52.95% ღირებულებით) მხოლოდ ერთი პრეტენდენტი მონაწილეობდა; #1 მიმწოდებელზე (შპს „ჰედეფ ჯორჯია“) მოდის სრული 2026 შესყიდვების 40.30%. ეს რისკ-ინდიკატორია და თავისთავად არ ამტკიცებს სამართალდარღვევას.",
+      "epistemicTier": "risk",
+      "metricHighlight": "52.95% ერთი მონაწილით",
+      "sourceId": "spa_risk"
+    },
+    {
+      "id": "ins_transparency_gaps",
+      "title": "საჯარო ანგარიშგება და გარე აუდიტი კრიტიკულ ხარვეზებს აჩვენებს",
+      "body": "მერიის პროაქტიული საჯარო ინფორმაციის გვერდი ცარიელია, საკრებულო 2026 წლის ფაქტობრივ პრემია-დანამატებს არ აქვეყნებს, ხოლო სახელმწიფო აუდიტის სამსახურს ხაშურში ცალკეული აუდიტი 2016 წლის შემდეგ არ ჩაუტარებია.",
+      "epistemicTier": "proved",
+      "metricHighlight": "2016-ის შემდეგ აუდიტი არაა",
+      "sourceId": "ch_proactive"
+    }
+  ],
+  "programs": {
+    "sourceId": "ch_11m",
+    "decree16SourceId": "sk_d16",
+    "priorities": [
+      {
+        "code": "01 00",
+        "name": "მმართველობა და საერთო დანიშნულების ხარჯები",
+        "plan11mGel": 6770409.32,
+        "actual11mGel": 5576992.56,
+        "execPct": 82.37,
+        "decree16PlanGel": 6848400.0
+      },
+      {
+        "code": "02 00",
+        "name": "ინფრასტრუქტურის განვითარება",
+        "plan11mGel": 39627056.89,
+        "actual11mGel": 19677708.59,
+        "execPct": 49.66,
+        "decree16PlanGel": 41258300.0
+      },
+      {
+        "code": "03 00",
+        "name": "დასუფთავება და გარემოს დაცვა",
+        "plan11mGel": 3017327.0,
+        "actual11mGel": 2436910.19,
+        "execPct": 80.76,
+        "decree16PlanGel": 3373200.0
+      },
+      {
+        "code": "04 00",
+        "name": "განათლება",
+        "plan11mGel": 7800022.74,
+        "actual11mGel": 5670440.59,
+        "execPct": 72.7,
+        "decree16PlanGel": 7800000.0
+      },
+      {
+        "code": "05 00",
+        "name": "კულტურა, ახალგაზრდობა და სპორტი",
+        "plan11mGel": 7173341.39,
+        "actual11mGel": 5615820.18,
+        "execPct": 78.29,
+        "decree16PlanGel": 7226700.0
+      },
+      {
+        "code": "06 00",
+        "name": "ჯანმრთელობის დაცვა და სოციალური უზრუნველყოფა",
+        "plan11mGel": 2934767.3,
+        "actual11mGel": 2525537.63,
+        "execPct": 86.06,
+        "decree16PlanGel": 3315100.0
+      }
+    ],
+    "subprograms": [
+      {
+        "code": "01 01",
+        "name": "საკონონმდებლო და აღმასრულებელი საქმიანობის უზრუნველყოფა",
+        "parentCode": "01 00",
+        "plan11mGel": 5937378.32,
+        "actual11mGel": 4877777.16,
+        "execPct": 82.15,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "01 01 01",
+        "name": "მუნიციპალიტეტის საკრებულო",
+        "parentCode": "01 00",
+        "plan11mGel": 1394798.0,
+        "actual11mGel": 1145313.8,
+        "execPct": 82.11,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "01 01 02",
+        "name": "მუნიციპალიტეტის მერია",
+        "parentCode": "01 00",
+        "plan11mGel": 4542580.32,
+        "actual11mGel": 3732463.36,
+        "execPct": 82.17,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "01 02",
+        "name": "საერთო დანიშნულების ხარჯები",
+        "parentCode": "01 00",
+        "plan11mGel": 833031.0,
+        "actual11mGel": 699215.4,
+        "execPct": 83.94,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "01 02 01",
+        "name": "სარეზერვო ფონდი",
+        "parentCode": "01 00",
+        "plan11mGel": 30000.0,
+        "actual11mGel": 0.0,
+        "execPct": 0.0,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "01 02 02",
+        "name": "წინა წლებში წარმოქმნილი ვალდებულებების დაფარვა და სასამართლო გადაწყვეტილებების აღსრულების ფინანსური უზრუნველყოფა",
+        "parentCode": "01 00",
+        "plan11mGel": 1638.0,
+        "actual11mGel": 1193.4,
+        "execPct": 72.86,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "01 02 03",
+        "name": "მგფ და სხვა ვალდებულებები",
+        "parentCode": "01 00",
+        "plan11mGel": 801393.0,
+        "actual11mGel": 698022.0,
+        "execPct": 87.1,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 01",
+        "name": "საგზაო ინფრასტრუქტურის მშენებლობა რეაბილიტაცია და მოვლა შენახვა",
+        "parentCode": "02 00",
+        "plan11mGel": 24220031.54,
+        "actual11mGel": 12539273.18,
+        "execPct": 51.77,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 01 01",
+        "name": "გზების მშენებლობა რეაბილიტაცია",
+        "parentCode": "02 00",
+        "plan11mGel": 23226651.99,
+        "actual11mGel": 12032786.3,
+        "execPct": 51.81,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 01 02",
+        "name": "შიდა გზების მოვლა-შენახვა (ააიპ ხაშურსერვისი)",
+        "parentCode": "02 00",
+        "plan11mGel": 550559.0,
+        "actual11mGel": 444048.09,
+        "execPct": 80.65,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 01 03",
+        "name": "თვითმმართველობის ტერირორიაზე საგზაო მოძრაობის დაგეგმარების და საგზაო ნიშნების მოწესრიგება",
+        "parentCode": "02 00",
+        "plan11mGel": 442820.55,
+        "actual11mGel": 62438.79,
+        "execPct": 14.1,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 02",
+        "name": "წყლის სისტემების მოწყობა რეაბილიტაცია ექსპლოატაცია",
+        "parentCode": "02 00",
+        "plan11mGel": 3368071.46,
+        "actual11mGel": 1194930.5,
+        "execPct": 35.48,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 02 01",
+        "name": "წყლის სისტემის რეაბილიტაცია და ექსპლოატაცია",
+        "parentCode": "02 00",
+        "plan11mGel": 3358581.39,
+        "actual11mGel": 1188705.5,
+        "execPct": 35.39,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 02 01 01",
+        "name": "წყლის სისტემის რეაბილიტაცია",
+        "parentCode": "02 00",
+        "plan11mGel": 3110450.39,
+        "actual11mGel": 972734.89,
+        "execPct": 31.27,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 02 01 03",
+        "name": "წყლის სათავე ნაგებობის მოვლა -შენახვა. ა(ა)იპ წყლისა და გამწვანების კომპანია",
+        "parentCode": "02 00",
+        "plan11mGel": 248131.0,
+        "actual11mGel": 215970.61,
+        "execPct": 87.04,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 02 02",
+        "name": "საკანალიზაციო და სანიღვრე სისტემების მოწყობა რეაბლიტაცია",
+        "parentCode": "02 00",
+        "plan11mGel": 9490.07,
+        "actual11mGel": 6225.0,
+        "execPct": 65.59,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 02 02 01",
+        "name": "საკანალიზაციო სისტემების მოწყობა და რეაბილიტაცია",
+        "parentCode": "02 00",
+        "plan11mGel": 7579.46,
+        "actual11mGel": 6225.0,
+        "execPct": 82.13,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 02 02 02",
+        "name": "სანიაღვრე არხების მოწყობა და გაწმენდა",
+        "parentCode": "02 00",
+        "plan11mGel": 1910.61,
+        "actual11mGel": 0.0,
+        "execPct": 0.0,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 03",
+        "name": "გარე განათების მოწყობა, რეაბილიტაცია ექსპლოატაცია და მოვლა პატრონობა",
+        "parentCode": "02 00",
+        "plan11mGel": 1577379.86,
+        "actual11mGel": 1067717.94,
+        "execPct": 67.69,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 03 01",
+        "name": "გარე განათების მოწყობა რეაბილიტაცია და ექსპლოატაცია",
+        "parentCode": "02 00",
+        "plan11mGel": 1170472.86,
+        "actual11mGel": 706110.69,
+        "execPct": 60.33,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 03 02",
+        "name": "გარე განათების ქსელის მოვლა-პატრონობა (ხაშურსერვისი)",
+        "parentCode": "02 00",
+        "plan11mGel": 406907.0,
+        "actual11mGel": 361607.25,
+        "execPct": 88.87,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 04",
+        "name": "ბინათმესაკუთრეთა ამხანაგობების განვითარება",
+        "parentCode": "02 00",
+        "plan11mGel": 2332033.0,
+        "actual11mGel": 1348142.64,
+        "execPct": 57.81,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 05",
+        "name": "კეთილმოწყობა",
+        "parentCode": "02 00",
+        "plan11mGel": 595523.55,
+        "actual11mGel": 443129.69,
+        "execPct": 74.41,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 05 01",
+        "name": "საზოგადოებრივი სივრცეების მოწყობა ექსპლოატაცია და რეაბილიტაცია",
+        "parentCode": "02 00",
+        "plan11mGel": 595523.55,
+        "actual11mGel": 443129.69,
+        "execPct": 74.41,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 05 01 01",
+        "name": "მუნიციპალიტეტის ტერიტორიაზე სტადიონების, სპორტული მოედნების მოწყობა-რეაბილიტაცია და მშენებლობა",
+        "parentCode": "02 00",
+        "plan11mGel": 23961.0,
+        "actual11mGel": 1840.31,
+        "execPct": 7.68,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 05 01 02",
+        "name": "მუნიციპალიტეტის ტერიტორიაზე პარკების და სკვერების მოწყობა რეაბილიტაცია",
+        "parentCode": "02 00",
+        "plan11mGel": 413395.6,
+        "actual11mGel": 375836.75,
+        "execPct": 90.91,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 05 01 03",
+        "name": "ქალაქგაფორმებითი ღონისძიებები",
+        "parentCode": "02 00",
+        "plan11mGel": 67400.3,
+        "actual11mGel": 6000.3,
+        "execPct": 8.9,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 05 01 04",
+        "name": "მუნიციპალიტეტის დასახლებაში სასაფლაოების მოწყობისა და მოვლის ღონისძიებები",
+        "parentCode": "02 00",
+        "plan11mGel": 90766.65,
+        "actual11mGel": 59452.33,
+        "execPct": 65.5,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 05 01 04 01",
+        "name": "სასაფლაოების შემოღობვა",
+        "parentCode": "02 00",
+        "plan11mGel": 558.65,
+        "actual11mGel": 0.0,
+        "execPct": 0.0,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 05 01 04 02",
+        "name": "სასაფლაოების მოვლა-პატრონობა (ხაშურსერვისი)",
+        "parentCode": "02 00",
+        "plan11mGel": 90208.0,
+        "actual11mGel": 59452.33,
+        "execPct": 65.91,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 06",
+        "name": "სოფლის მხარდაჭერის პროგრამის ფარგლებში განსახორციელებელი ღონისძიებები",
+        "parentCode": "02 00",
+        "plan11mGel": 2798729.74,
+        "actual11mGel": 1215062.9,
+        "execPct": 43.41,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 07",
+        "name": "საპროექტო სახარჯთაღრიცხვო დოკუმენტაციისა და ექსპერტიზის ხარჯები",
+        "parentCode": "02 00",
+        "plan11mGel": 2621259.0,
+        "actual11mGel": 857480.27,
+        "execPct": 32.71,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 08",
+        "name": "ნაპირსამაგრი ნაგებობების მოწყობა-რეაბილიტაცია",
+        "parentCode": "02 00",
+        "plan11mGel": 2113748.74,
+        "actual11mGel": 1011971.47,
+        "execPct": 47.88,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 09",
+        "name": "მოქალაქეთა თანამონაწილეობითი ბიუჯეტირება",
+        "parentCode": "02 00",
+        "plan11mGel": 280.0,
+        "actual11mGel": 0.0,
+        "execPct": 0.0,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "03 01",
+        "name": "ხაშურის მუნიციპალიტეტის ტერიტორიაზე ქალაქისა და სოფლის ზონების დასუფთავების და სანიტარული ღონისძიებების პროგრამა",
+        "parentCode": "03 00",
+        "plan11mGel": 2144673.0,
+        "actual11mGel": 1686233.25,
+        "execPct": 78.62,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "03 01 01",
+        "name": "მუნიციპალიტეტის ტერიტორიაზე ქალაქისა და სოფლის ზონების დასუფთავება და სანიტრული ღონისძიებების პროგრამა (ხაშურსერვისი)",
+        "parentCode": "03 00",
+        "plan11mGel": 2012208.0,
+        "actual11mGel": 1686233.25,
+        "execPct": 83.8,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "03 01 02",
+        "name": "მდინარეებისა და არხების წმენდა",
+        "parentCode": "03 00",
+        "plan11mGel": 132465.0,
+        "actual11mGel": 0.0,
+        "execPct": 0.0,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "03 02",
+        "name": "კაპიტალური დაბანდება დასუფთავების სფეროში",
+        "parentCode": "03 00",
+        "plan11mGel": 107680.0,
+        "actual11mGel": 107680.0,
+        "execPct": 100.0,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "03 02 01",
+        "name": "დასუფთავებისთვის სპეც ტექნიკის შესყიდვა",
+        "parentCode": "03 00",
+        "plan11mGel": 107680.0,
+        "actual11mGel": 107680.0,
+        "execPct": 100.0,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "03 03",
+        "name": "მწვანე ნარგაობების მოვლა-პატრონობა და განვითარება",
+        "parentCode": "03 00",
+        "plan11mGel": 487591.0,
+        "actual11mGel": 383161.94,
+        "execPct": 78.58,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "03 03 02",
+        "name": "მუნიციპალიტეტის დასახლებაში გამწვანებისა და მწვანე ნარგაობების,სპორტული მოედნების, დასასვენებელი პარკების და სკვერების მოვლა-შენახვა. ა(ა)იპ წყლისა და გამწვანების კომპანია",
+        "parentCode": "03 00",
+        "plan11mGel": 487591.0,
+        "actual11mGel": 383161.94,
+        "execPct": 78.58,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "03 05",
+        "name": "მიუსაფარი შინაური ცხოველების მართვის პროგრამა",
+        "parentCode": "03 00",
+        "plan11mGel": 277383.0,
+        "actual11mGel": 259835.0,
+        "execPct": 93.67,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "04 01",
+        "name": "სკოლამდელი განათლების ხელშეწყობა",
+        "parentCode": "04 00",
+        "plan11mGel": 6509127.0,
+        "actual11mGel": 5311511.9,
+        "execPct": 81.6,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "04 01 01",
+        "name": "სკოლამდელი განათლების ხელშეწყობა (ააიპ ბაღების გაერთიანება)",
+        "parentCode": "04 00",
+        "plan11mGel": 6136947.0,
+        "actual11mGel": 5094612.13,
+        "execPct": 83.02,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "04 01 02",
+        "name": "სკოლამდელი დაწესებულებების რეაბილიტაცია",
+        "parentCode": "04 00",
+        "plan11mGel": 372180.0,
+        "actual11mGel": 216899.77,
+        "execPct": 58.28,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "04 02",
+        "name": "საჯარო სკოლების ხელშეწყობა",
+        "parentCode": "04 00",
+        "plan11mGel": 1290895.74,
+        "actual11mGel": 358928.69,
+        "execPct": 27.8,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 01",
+        "name": "სპორტის განვითარების ხელშეწყობა",
+        "parentCode": "05 00",
+        "plan11mGel": 2176902.89,
+        "actual11mGel": 1647767.21,
+        "execPct": 75.69,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 01 01",
+        "name": "სპორტული ღონისძიებების დაფინანსება",
+        "parentCode": "05 00",
+        "plan11mGel": 437850.0,
+        "actual11mGel": 372106.03,
+        "execPct": 84.98,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 01 02",
+        "name": "სპორტული სკოლების ხელშეწობა ( ააიპ სასპორტო სკოლა)",
+        "parentCode": "05 00",
+        "plan11mGel": 1305154.0,
+        "actual11mGel": 1083430.61,
+        "execPct": 83.01,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 01 03",
+        "name": "სპორტული ობიექტების აღჭურვა ,მშენებლობა და რეაბილიტაცია",
+        "parentCode": "05 00",
+        "plan11mGel": 433898.89,
+        "actual11mGel": 192230.57,
+        "execPct": 44.3,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 01 03 02",
+        "name": "ქალაქ ხაშურში და დაბა სურამში სტადიონის მშენებლობა",
+        "parentCode": "05 00",
+        "plan11mGel": 433898.89,
+        "actual11mGel": 192230.57,
+        "execPct": 44.3,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02",
+        "name": "კულტურის განვითარების ხელშეწყობა",
+        "parentCode": "05 00",
+        "plan11mGel": 4414761.12,
+        "actual11mGel": 3563468.62,
+        "execPct": 80.72,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 01",
+        "name": "კულტურული ღონისძიებების დაფინანსება (ააიპ კულტურა)",
+        "parentCode": "05 00",
+        "plan11mGel": 258426.0,
+        "actual11mGel": 212085.6,
+        "execPct": 82.07,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 02",
+        "name": "სახელოვნებო სკოლების ხელშეწყობა",
+        "parentCode": "05 00",
+        "plan11mGel": 1346777.74,
+        "actual11mGel": 1166046.51,
+        "execPct": 86.58,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 02 01",
+        "name": "სამუსიკო სკოლების რეაბილიტაცია",
+        "parentCode": "05 00",
+        "plan11mGel": 725091.74,
+        "actual11mGel": 644832.25,
+        "execPct": 88.93,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 02 02",
+        "name": "ხაშურის მუნიციპალიტეტის სკოლისგარეშე სახელოვნებო საგანმანათლებლო დაწესებულებების- სამუსიკო სკოლების გაერთიანება (ააიპ მუსიკალური)",
+        "parentCode": "05 00",
+        "plan11mGel": 621686.0,
+        "actual11mGel": 521214.26,
+        "execPct": 83.84,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 03",
+        "name": "ბიბლიოთეკების ხელშეწყობა",
+        "parentCode": "05 00",
+        "plan11mGel": 373795.0,
+        "actual11mGel": 281152.33,
+        "execPct": 75.22,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 03 01",
+        "name": "ბიბლიოთეკების რეაბილიტაცია",
+        "parentCode": "05 00",
+        "plan11mGel": 38344.0,
+        "actual11mGel": 24242.0,
+        "execPct": 63.22,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 03 02",
+        "name": "საბიბლიოთეკო გაერთიანების ხელშეწყობა (ააიპ ბიბლიოთეკა)",
+        "parentCode": "05 00",
+        "plan11mGel": 335451.0,
+        "actual11mGel": 256910.33,
+        "execPct": 76.59,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 04",
+        "name": "კულტურის ცენტრების ხელშეწყობა",
+        "parentCode": "05 00",
+        "plan11mGel": 1766233.38,
+        "actual11mGel": 1335368.81,
+        "execPct": 75.61,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 04 01",
+        "name": "კულტურის ცენტრების და სკვერების რეაბილიტაცია",
+        "parentCode": "05 00",
+        "plan11mGel": 601951.75,
+        "actual11mGel": 550699.66,
+        "execPct": 91.49,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 04 02",
+        "name": "კულტურის და ბავშვთა და მოზარდთა შემოქმედებითი განვითარების ცენტრების გაერთიანება (ააიპ კულტურა)",
+        "parentCode": "05 00",
+        "plan11mGel": 750409.0,
+        "actual11mGel": 592908.24,
+        "execPct": 79.01,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 04 03",
+        "name": "საქალაქო კულტურის სახლის რეაბილიტაცია",
+        "parentCode": "05 00",
+        "plan11mGel": 412238.78,
+        "actual11mGel": 191760.91,
+        "execPct": 46.52,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 04 04",
+        "name": "ტურისტული საინფორმაციო ცენტრის მშენებლობა",
+        "parentCode": "05 00",
+        "plan11mGel": 1633.85,
+        "actual11mGel": 0.0,
+        "execPct": 0.0,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 05",
+        "name": "მუზეუმების ხელშეწყობა",
+        "parentCode": "05 00",
+        "plan11mGel": 423988.0,
+        "actual11mGel": 336381.33,
+        "execPct": 79.34,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 05 01",
+        "name": "მუზეუმების ხელშეწყობა (ააიპ მუზეუმი)",
+        "parentCode": "05 00",
+        "plan11mGel": 415926.0,
+        "actual11mGel": 328319.33,
+        "execPct": 78.94,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 05 02",
+        "name": "მუზეუმების რეაბილიტაცია",
+        "parentCode": "05 00",
+        "plan11mGel": 8062.0,
+        "actual11mGel": 8062.0,
+        "execPct": 100.0,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 06",
+        "name": "საგამომცემლო საქმიანობის ხელშეწყობა (ააიპ გაზეთი)",
+        "parentCode": "05 00",
+        "plan11mGel": 95541.0,
+        "actual11mGel": 82525.85,
+        "execPct": 86.38,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 07",
+        "name": "რელიგიური ორგანიზაციების ხელშეწყობა",
+        "parentCode": "05 00",
+        "plan11mGel": 150000.0,
+        "actual11mGel": 149908.19,
+        "execPct": 99.94,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 03",
+        "name": "ახალგაზრდული პროგრამების დაფინანსება",
+        "parentCode": "05 00",
+        "plan11mGel": 581677.38,
+        "actual11mGel": 404584.35,
+        "execPct": 69.55,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 01",
+        "name": "საზოგადოებრივი ჯანდაცვის მომსახურება",
+        "parentCode": "06 00",
+        "plan11mGel": 315400.0,
+        "actual11mGel": 260397.65,
+        "execPct": 82.56,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 01 01",
+        "name": "საზოგადოებრივი ჯანდაცვის მომსახურება",
+        "parentCode": "06 00",
+        "plan11mGel": 310600.0,
+        "actual11mGel": 256944.17,
+        "execPct": 82.73,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 01 03",
+        "name": "დერატიზაციის შესყიდვა",
+        "parentCode": "06 00",
+        "plan11mGel": 4800.0,
+        "actual11mGel": 3453.48,
+        "execPct": 71.95,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 02",
+        "name": "მოსახლეობის სოციალური უზრუნველყოფა",
+        "parentCode": "06 00",
+        "plan11mGel": 2619367.3,
+        "actual11mGel": 2265139.98,
+        "execPct": 86.48,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 02 01",
+        "name": "ასი და მეტი წლის უხუცესთა დახმარების პროგრამა",
+        "parentCode": "06 00",
+        "plan11mGel": 3000.0,
+        "actual11mGel": 3000.0,
+        "execPct": 100.0,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 02 02",
+        "name": "ოჯახებისა და ბავშვების სოციალური დაცვის უზრუნველყოფა",
+        "parentCode": "06 00",
+        "plan11mGel": 50800.0,
+        "actual11mGel": 35424.0,
+        "execPct": 69.73,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 02 03",
+        "name": "ბავშვთა უფლებების დაცვის და მხარდაჭერის პროგრამა",
+        "parentCode": "06 00",
+        "plan11mGel": 13000.0,
+        "actual11mGel": 500.0,
+        "execPct": 3.85,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 02 03 01",
+        "name": "ბავშვთა უფლებების დაცვისა და მხარდაჭერის პროგრამა",
+        "parentCode": "06 00",
+        "plan11mGel": 13000.0,
+        "actual11mGel": 500.0,
+        "execPct": 3.85,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 02 04",
+        "name": "მუნიციპალიტეტის დასახლებებში სტიქიის შედეგების სალიკვიდაციო ღონისძიებები",
+        "parentCode": "06 00",
+        "plan11mGel": 115400.0,
+        "actual11mGel": 20400.0,
+        "execPct": 17.68,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 02 05",
+        "name": "ტერიტორიული მთლიანობისთვის მებრძოლთა, ომის ვეტერანთა ერთჯერადი დახმარება. ომში გაღუპულ და ომის შემდგომ გარდაცვლილ მეომერთა ხსოვნის უკვდავყოფის ღონისძიებები",
+        "parentCode": "06 00",
+        "plan11mGel": 43000.0,
+        "actual11mGel": 43000.0,
+        "execPct": 100.0,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 02 06",
+        "name": "საომარი მოქმედებების შედეგად დევნილთა საყოფაცხოვრებო პირობების მოწესრიგებისა და მათი სიციალური დაცვის ღონისძიებები",
+        "parentCode": "06 00",
+        "plan11mGel": 26600.0,
+        "actual11mGel": 20858.87,
+        "execPct": 78.42,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 02 07",
+        "name": "სარიტუალო მომსახურება",
+        "parentCode": "06 00",
+        "plan11mGel": 7000.0,
+        "actual11mGel": 3500.0,
+        "execPct": 50.0,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 02 08",
+        "name": "უმწეო მდგომარეობასი მყოფ მოქალაქეთა უფასო სასადილითი უზრუნველყოფა",
+        "parentCode": "06 00",
+        "plan11mGel": 170163.0,
+        "actual11mGel": 141724.8,
+        "execPct": 83.29,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 02 09",
+        "name": "მთიანი სოფლების საჯარო სკოლების პედაგოგების უფასო მგზავრობით უზრუნველყოფა",
+        "parentCode": "06 00",
+        "plan11mGel": 37500.0,
+        "actual11mGel": 32831.17,
+        "execPct": 87.55,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 02 10",
+        "name": "მოქალაქეთა სოციალური დახმარება",
+        "parentCode": "06 00",
+        "plan11mGel": 1970991.0,
+        "actual11mGel": 1788522.14,
+        "execPct": 90.74,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 02 11",
+        "name": "შშმ ბენეფიციარების პერსონალური ასისტენტის მომსახურეობა დელეგირებული უფლებამოსილება",
+        "parentCode": "06 00",
+        "plan11mGel": 181913.3,
+        "actual11mGel": 175379.0,
+        "execPct": 96.41,
+        "sourceId": "ch_11m"
+      }
+    ],
+    "worstExecuting": [
+      {
+        "code": "03 01 02",
+        "name": "მდინარეებისა და არხების წმენდა",
+        "plan11mGel": 132465.0,
+        "actual11mGel": 0.0,
+        "execPct": 0.0,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 01 03",
+        "name": "თვითმმართველობის ტერირორიაზე საგზაო მოძრაობის დაგეგმარების და საგზაო ნიშნების მოწესრიგება",
+        "plan11mGel": 442820.55,
+        "actual11mGel": 62438.79,
+        "execPct": 14.1,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "06 02 04",
+        "name": "მუნიციპალიტეტის დასახლებებში სტიქიის შედეგების სალიკვიდაციო ღონისძიებები",
+        "plan11mGel": 115400.0,
+        "actual11mGel": 20400.0,
+        "execPct": 17.68,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "04 02",
+        "name": "საჯარო სკოლების ხელშეწყობა",
+        "plan11mGel": 1290895.74,
+        "actual11mGel": 358928.69,
+        "execPct": 27.8,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 02 01 01",
+        "name": "წყლის სისტემის რეაბილიტაცია",
+        "plan11mGel": 3110450.39,
+        "actual11mGel": 972734.89,
+        "execPct": 31.27,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 07",
+        "name": "საპროექტო სახარჯთაღრიცხვო დოკუმენტაციისა და ექსპერტიზის ხარჯები",
+        "plan11mGel": 2621259.0,
+        "actual11mGel": 857480.27,
+        "execPct": 32.71,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 06",
+        "name": "სოფლის მხარდაჭერის პროგრამის ფარგლებში განსახორციელებელი ღონისძიებები",
+        "plan11mGel": 2798729.74,
+        "actual11mGel": 1215062.9,
+        "execPct": 43.41,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 01 03 02",
+        "name": "ქალაქ ხაშურში და დაბა სურამში სტადიონის მშენებლობა",
+        "plan11mGel": 433898.89,
+        "actual11mGel": 192230.57,
+        "execPct": 44.3,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "05 02 04 03",
+        "name": "საქალაქო კულტურის სახლის რეაბილიტაცია",
+        "plan11mGel": 412238.78,
+        "actual11mGel": 191760.91,
+        "execPct": 46.52,
+        "sourceId": "ch_11m"
+      },
+      {
+        "code": "02 08",
+        "name": "ნაპირსამაგრი ნაგებობების მოწყობა-რეაბილიტაცია",
+        "plan11mGel": 2113748.74,
+        "actual11mGel": 1011971.47,
+        "execPct": 47.88,
+        "sourceId": "ch_11m"
+      }
+    ]
+  },
+  "economicClassification": {
+    "sourceId": "ch_11m",
+    "decree16SourceId": "sk_d16",
+    "baseline2025SourceId": "ch_2025",
+    "rows": [
+      {
+        "code": "2",
+        "name": "ხარჯები",
+        "initial38Gel": 27550200.0,
+        "plan11mGel": 29075619.6,
+        "actual11mGel": 22398336.9,
+        "execPct": 77.03,
+        "decree16Gel": 29682800.0,
+        "actual2025Gel": 22096132.55
+      },
+      {
+        "code": "2.1",
+        "name": "შრომის ანაზღაურება",
+        "initial38Gel": 4156300.0,
+        "plan11mGel": 4246344.0,
+        "actual11mGel": 3541500.73,
+        "execPct": 83.4,
+        "decree16Gel": 4246300.0,
+        "actual2025Gel": 3332867.45
+      },
+      {
+        "code": "2.2",
+        "name": "საქონელი და მომსახურება",
+        "initial38Gel": 4703500.0,
+        "plan11mGel": 3971237.86,
+        "actual11mGel": 2219792.81,
+        "execPct": 55.9,
+        "decree16Gel": 3951300.0,
+        "actual2025Gel": 2061055.67
+      },
+      {
+        "code": "2.4",
+        "name": "პროცენტი",
+        "initial38Gel": 243600.0,
+        "plan11mGel": 235538.0,
+        "actual11mGel": 179475.0,
+        "execPct": 76.2,
+        "decree16Gel": 193500.0,
+        "actual2025Gel": 253638.0
+      },
+      {
+        "code": "2.5",
+        "name": "სუბსიდიები",
+        "initial38Gel": 14253500.0,
+        "plan11mGel": 14322974.0,
+        "actual11mGel": 11817553.82,
+        "execPct": 82.51,
+        "decree16Gel": 14327700.0,
+        "actual2025Gel": 11882793.77
+      },
+      {
+        "code": "2.6",
+        "name": "გრანტები",
+        "initial38Gel": 310600.0,
+        "plan11mGel": 328183.0,
+        "actual11mGel": 295259.0,
+        "execPct": 89.97,
+        "decree16Gel": 328200.0,
+        "actual2025Gel": 305544.19
+      },
+      {
+        "code": "2.7",
+        "name": "სოციალური უზრუნველყოფა",
+        "initial38Gel": 1467700.0,
+        "plan11mGel": 2296713.3,
+        "actual11mGel": 2060989.66,
+        "execPct": 89.74,
+        "decree16Gel": 2647000.0,
+        "actual2025Gel": 1803969.92
+      },
+      {
+        "code": "2.8",
+        "name": "სხვა ხარჯები",
+        "initial38Gel": 2414900.0,
+        "plan11mGel": 3674629.44,
+        "actual11mGel": 2283765.88,
+        "execPct": 62.15,
+        "decree16Gel": 3988800.0,
+        "actual2025Gel": 2456263.55
+      },
+      {
+        "code": "31",
+        "name": "არაფინანსური აქტივების ზრდა",
+        "initial38Gel": 7538900.0,
+        "plan11mGel": 37681450.04,
+        "actual11mGel": 18586525.84,
+        "execPct": 49.33,
+        "decree16Gel": 39573000.0,
+        "actual2025Gel": 22700928.39
+      },
+      {
+        "code": "33",
+        "name": "ვალდებულებების კლება",
+        "initial38Gel": 565900.0,
+        "plan11mGel": 565855.0,
+        "actual11mGel": 518547.0,
+        "execPct": 91.64,
+        "decree16Gel": 565900.0,
+        "actual2025Gel": 535495.0
+      }
+    ]
+  },
+  "historical2016_2026": {
+    "sourceId": "mof_hist",
+    "rows": [
+      {
+        "label": "2016",
+        "year": 2016,
+        "isPartial": false,
+        "revenuesGel": 14519934.46,
+        "expensesGel": 8955429.24,
+        "capexGel": 7528723.53,
+        "totalPaymentsGel": 16492955.63
+      },
+      {
+        "label": "2017",
+        "year": 2017,
+        "isPartial": false,
+        "revenuesGel": 15375559.17,
+        "expensesGel": 8732908.98,
+        "capexGel": 7019566.16,
+        "totalPaymentsGel": 16018454.49
+      },
+      {
+        "label": "2018",
+        "year": 2018,
+        "isPartial": false,
+        "revenuesGel": 15172316.9,
+        "expensesGel": 9338635.39,
+        "capexGel": 6477214.31,
+        "totalPaymentsGel": 15818546.7
+      },
+      {
+        "label": "2019",
+        "year": 2019,
+        "isPartial": false,
+        "revenuesGel": 23273728.69,
+        "expensesGel": 10750345.85,
+        "capexGel": 12487126.11,
+        "totalPaymentsGel": 23297504.96
+      },
+      {
+        "label": "2020",
+        "year": 2020,
+        "isPartial": false,
+        "revenuesGel": 23453736.2,
+        "expensesGel": 10553333.48,
+        "capexGel": 12217103.8,
+        "totalPaymentsGel": 22860118.28
+      },
+      {
+        "label": "2021",
+        "year": 2021,
+        "isPartial": false,
+        "revenuesGel": 27157831.28,
+        "expensesGel": 11478392.88,
+        "capexGel": 13847276.07,
+        "totalPaymentsGel": 25419787.95
+      },
+      {
+        "label": "2022",
+        "year": 2022,
+        "isPartial": false,
+        "revenuesGel": 33471942.21,
+        "expensesGel": 14567445.88,
+        "capexGel": 18637361.37,
+        "totalPaymentsGel": 33458425.25
+      },
+      {
+        "label": "2023",
+        "year": 2023,
+        "isPartial": false,
+        "revenuesGel": 39520232.6,
+        "expensesGel": 16190765.04,
+        "capexGel": 21310812.39,
+        "totalPaymentsGel": 37941851.43
+      },
+      {
+        "label": "2024",
+        "year": 2024,
+        "isPartial": false,
+        "revenuesGel": 45353035.62,
+        "expensesGel": 19634502.68,
+        "capexGel": 27973052.37,
+        "totalPaymentsGel": 48092837.05
+      },
+      {
+        "label": "2025",
+        "year": 2025,
+        "isPartial": false,
+        "revenuesGel": 47730489.42,
+        "expensesGel": 22096132.55,
+        "capexGel": 22700928.39,
+        "totalPaymentsGel": 45332555.94
+      },
+      {
+        "label": "2026 (9 თვე)",
+        "year": 2026,
+        "isPartial": true,
+        "revenuesGel": 37560999.31,
+        "expensesGel": 17789320.59,
+        "capexGel": 12665162.27,
+        "totalPaymentsGel": 30879698.86
+      }
+    ]
+  },
+  "nnles": {
+    "sourceId": "ch_nnle",
+    "formulaBugNoteKa": "ორიგინალ Excel ცხრილში მთლიანი!B16 ფორმულა ტოვებს დასუფთავების (2,007,200 ₾) და სასაფლაოს მოვლის (110,200 ₾) ცარიელ B16 უჯრებს (−2,117,400 ₾ ხარჯებში), ხოლო ჯანდაცვის R16 არ მოიცავს 10,000 ₾ კაპიტალურ აქტივს (−2,127,400 ₾ შემოსავლებთან შედარებით). ეს თანხა უკვე შედის მუნიციპალურ ბიუჯეტში (მუხლი 2.5 სუბსიდიები) — ცალკე არ ემატება.",
+    "correctedTotalReceiptsGel": 14635611.0,
+    "rawBuggyTotalGel": 12508211.0,
+    "understatedGel": 2127400.0,
+    "understatedExpensesGel": 2117400.0,
+    "totalStaff": 960,
+    "totalWagesGel": 10036353.0,
+    "entities": [
+      {
+        "name": "საბავშვო ბაღების გაერთიანება",
+        "taxId": "443861750",
+        "staffCount": 387,
+        "totalReceiptsGel": 6136900.0,
+        "municipalTransferGel": 6136900.0,
+        "ownRevenueGel": 0.0,
+        "targetedGel": 0.0,
+        "wagesGel": 4433300.0,
+        "fuelMaintGel": 65000.0,
+        "tripsGel": 5000.0,
+        "note": "2 საკონტრაქტო თანამშრომელი"
+      },
+      {
+        "name": "ხაშურსერვისი — დასუფთავება",
+        "taxId": "443856908",
+        "staffCount": 129,
+        "totalReceiptsGel": 2007200.0,
+        "municipalTransferGel": 1947200.0,
+        "ownRevenueGel": 60000.0,
+        "targetedGel": 0.0,
+        "wagesGel": 1373100.0,
+        "fuelMaintGel": 509100.0,
+        "tripsGel": 2000.0,
+        "note": "B16 ცარიელი იყო ორიგინალ Excel-ში (2,007,200 ₾)"
+      },
+      {
+        "name": "კომპლექსური სასპორტო სკოლა",
+        "taxId": "243916143",
+        "staffCount": 126,
+        "totalReceiptsGel": 1565154.0,
+        "municipalTransferGel": 1295154.0,
+        "ownRevenueGel": 270000.0,
+        "targetedGel": 0.0,
+        "wagesGel": 1059684.0,
+        "fuelMaintGel": 0.0,
+        "tripsGel": 1500.0,
+        "note": "5 საკონტრაქტო თანამშრომელი"
+      },
+      {
+        "name": "კულტურისა და ბავშვთა ცენტრი",
+        "taxId": "243918070",
+        "staffCount": 77,
+        "totalReceiptsGel": 767709.0,
+        "municipalTransferGel": 742709.0,
+        "ownRevenueGel": 25000.0,
+        "targetedGel": 0.0,
+        "wagesGel": 627358.0,
+        "fuelMaintGel": 0.0,
+        "tripsGel": 6000.0
+      },
+      {
+        "name": "სამუსიკო სკოლების გაერთიანება",
+        "taxId": "443864267",
+        "staffCount": 68,
+        "totalReceiptsGel": 622686.0,
+        "municipalTransferGel": 621686.0,
+        "ownRevenueGel": 1000.0,
+        "targetedGel": 0.0,
+        "wagesGel": 583201.0,
+        "fuelMaintGel": 0.0,
+        "tripsGel": 400.0
+      },
+      {
+        "name": "წყლისა და გამწვანების კომპანია — გამწვანება",
+        "taxId": "443872258",
+        "staffCount": 31,
+        "totalReceiptsGel": 499592.0,
+        "municipalTransferGel": 499592.0,
+        "ownRevenueGel": 0.0,
+        "targetedGel": 0.0,
+        "wagesGel": 373991.0,
+        "fuelMaintGel": 30000.0,
+        "tripsGel": 300.0,
+        "note": "მერიის საიტზე შეცდომით წერია 443856908"
+      },
+      {
+        "name": "ხაშურსერვისი — შიდა გზების მოვლა",
+        "taxId": "443856908",
+        "staffCount": 16,
+        "totalReceiptsGel": 442044.0,
+        "municipalTransferGel": 442044.0,
+        "ownRevenueGel": 0.0,
+        "targetedGel": 0.0,
+        "wagesGel": 256600.0,
+        "fuelMaintGel": 134944.0,
+        "tripsGel": 1000.0
+      },
+      {
+        "name": "სპორტული ღონისძიებები (პროგრამა)",
+        "taxId": "243916143",
+        "staffCount": 0,
+        "totalReceiptsGel": 437850.0,
+        "municipalTransferGel": 437850.0,
+        "ownRevenueGel": 0.0,
+        "targetedGel": 0.0,
+        "wagesGel": 0.0,
+        "fuelMaintGel": 0.0,
+        "tripsGel": 0.0,
+        "note": "პროგრამული ხარჯი საშტატო ერთეულის გარეშე"
+      },
+      {
+        "name": "სამუზეუმო გაერთიანება",
+        "taxId": "243918089",
+        "staffCount": 39,
+        "totalReceiptsGel": 421926.0,
+        "municipalTransferGel": 415926.0,
+        "ownRevenueGel": 6000.0,
+        "targetedGel": 0.0,
+        "wagesGel": 334613.0,
+        "fuelMaintGel": 1000.0,
+        "tripsGel": 2000.0
+      },
+      {
+        "name": "ხაშურსერვისი — გარე განათება",
+        "taxId": "443856908",
+        "staffCount": 11,
+        "totalReceiptsGel": 406900.0,
+        "municipalTransferGel": 406900.0,
+        "ownRevenueGel": 0.0,
+        "targetedGel": 0.0,
+        "wagesGel": 149900.0,
+        "fuelMaintGel": 50000.0,
+        "tripsGel": 1000.0
+      },
+      {
+        "name": "ქალაქ ხაშურის ბიბლიოთეკა",
+        "taxId": "243918098",
+        "staffCount": 32,
+        "totalReceiptsGel": 335451.0,
+        "municipalTransferGel": 335451.0,
+        "ownRevenueGel": 0.0,
+        "targetedGel": 0.0,
+        "wagesGel": 271405.0,
+        "fuelMaintGel": 0.0,
+        "tripsGel": 2000.0
+      },
+      {
+        "name": "საზოგადოებრივი ჯანდაცვის ცენტრი",
+        "taxId": "443567141",
+        "staffCount": 13,
+        "totalReceiptsGel": 286400.0,
+        "municipalTransferGel": 0.0,
+        "ownRevenueGel": 0.0,
+        "targetedGel": 286400.0,
+        "wagesGel": 228636.0,
+        "fuelMaintGel": 7000.0,
+        "tripsGel": 2040.0,
+        "note": "მიზნობრივი ტრანსფერი; R16-ში არ შედის 10,000 ₾ კაპ. აქტივი"
+      },
+      {
+        "name": "კულტურული ღონისძიებები (პროგრამა)",
+        "taxId": "243918070",
+        "staffCount": 0,
+        "totalReceiptsGel": 258426.0,
+        "municipalTransferGel": 258426.0,
+        "ownRevenueGel": 0.0,
+        "targetedGel": 0.0,
+        "wagesGel": 0.0,
+        "fuelMaintGel": 0.0,
+        "tripsGel": 0.0,
+        "note": "პროგრამული ხარჯი საშტატო ერთეულის გარეშე"
+      },
+      {
+        "name": "წყლისა და გამწვანების კომპანია — წყალი",
+        "taxId": "443872258",
+        "staffCount": 18,
+        "totalReceiptsGel": 236132.0,
+        "municipalTransferGel": 236132.0,
+        "ownRevenueGel": 0.0,
+        "targetedGel": 0.0,
+        "wagesGel": 199905.0,
+        "fuelMaintGel": 5000.0,
+        "tripsGel": 200.0,
+        "note": "მერიის საიტზე შეცდომით წერია 443856908"
+      },
+      {
+        "name": "ხაშურსერვისი — სასაფლაოების მოვლა",
+        "taxId": "443856908",
+        "staffCount": 5,
+        "totalReceiptsGel": 110200.0,
+        "municipalTransferGel": 90200.0,
+        "ownRevenueGel": 20000.0,
+        "targetedGel": 0.0,
+        "wagesGel": 70900.0,
+        "fuelMaintGel": 10301.0,
+        "tripsGel": 1000.0,
+        "note": "B16 ცარიელი იყო ორიგინალ Excel-ში (110,200 ₾)"
+      },
+      {
+        "name": "გაზეთი „ხაშურის მოამბე“",
+        "taxId": "443860984",
+        "staffCount": 8,
+        "totalReceiptsGel": 101041.0,
+        "municipalTransferGel": 95541.0,
+        "ownRevenueGel": 5500.0,
+        "targetedGel": 0.0,
+        "wagesGel": 73760.0,
+        "fuelMaintGel": 0.0,
+        "tripsGel": 0.0
+      }
+    ],
+    "llcs": [
+      {
+        "name": "შპს ხაშურის დეზინფექცია/დერატიზაცია",
+        "taxId": "243867910",
+        "staffCount": 3,
+        "ownRevenueGel": 32904.0
+      },
+      {
+        "name": "შპს სურამის სადაბო პოლიკლინიკა",
+        "taxId": "243859835",
+        "staffCount": 33,
+        "ownRevenueGel": 187300.0
+      }
+    ]
+  },
+  "staffing": {
+    "sourceId": "sk_staff",
+    "cityHallStaff": 125,
+    "cityHallPrevStaff": 128,
+    "mayorMonthlyGel": 7360,
+    "sakrebuloStaff": 24,
+    "chairMonthlyGel": 6560,
+    "councillorAllowanceGel": 800,
+    "contractCap": 26,
+    "reserveFundPlanGel": 30000.0,
+    "reserveFundActualGel": 0.0,
+    "reserveSourceId": "ch_11m"
+  },
+  "salaries": {
+    "summary": {
+      "cityHall11mActualGel": 2703980.48,
+      "cityHall11mPlanGel": 3263563.0,
+      "sakrebulo11mActualGel": 837520.25,
+      "sakrebulo11mPlanGel": 982781.0,
+      "total11mActualGel": 3541500.73,
+      "total11mPlanGel": 4246344.0,
+      "mayorMonthlyGrossGel": 7360.0,
+      "mayorMonthlyNetPensionGel": 5770.24,
+      "mayorMonthlyNetNoPensionGel": 5888.0,
+      "chairMonthlyGrossGel": 6560.0,
+      "chairMonthlyNetPensionGel": 5143.04,
+      "chairMonthlyNetNoPensionGel": 5248.0,
+      "totalSystemHeadcount": 1155,
+      "bonuses2026StatusKa": "2026 წლის ფაქტობრივი პრემიები და დანამატები არც მერიას და არც საკრებულოს არ გამოუქვეყნებიათ; საკრებულოს პროაქტიული PDF (xelfasebi.pdf) მოიცავს მხოლოდ 2022–2025 წლებს, მერიის /sajaro-informacia1 გვერდი კი ცარიელია.",
+      "sourceId": "ch_11m"
+    },
+    "officials": [
+      {
+        "id": "ch_mayor",
+        "nameKa": "პაატა ჩადუნელი",
+        "roleKa": "ხაშურის მუნიციპალიტეტის მერი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 7360.0,
+        "monthlyNetPensionGel": 5770.24,
+        "monthlyNetNoPensionGel": 5888.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/meri",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2025-12-25",
+          "periodKa": "01.01.2024–31.12.2024 (წინა კალენდარული წელი)",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #167663 (ჩაბარებულია თანამდებობის დაკავებისას): 2024 წელს მერიის ანაზღაურება არ ფიქსირდება (მხოლოდ კერძო სექტორი: შპს დეილი — 66,600.71 ₾, შპს მატრიცა — 15,893.93 ₾, სს ნიკორა ტრეიდი — 10,050.00 ₾ ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/167663"
+        }
+      },
+      {
+        "id": "ch_first_deputy",
+        "nameKa": "მაია ხაჩიძე",
+        "roleKa": "მერის პირველი მოადგილე",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 5600.0,
+        "monthlyNetPensionGel": 4390.4,
+        "monthlyNetNoPensionGel": 4480.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/pirveli-moadgile",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-01-20",
+          "periodKa": "17.11.2025–31.12.2025 (არასრული წელი, ხელზე)",
+          "annualRemunerationGel": 6162.66,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169354: ასახავს 2025 წლის ნოემბერ-დეკემბერში მიღებულ წმინდა (ხელზე) თანხას; ცალკე პრემია/დანამატის სტრიქონი არ არის გამოყოფილი.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169354"
+        }
+      },
+      {
+        "id": "ch_deputy",
+        "nameKa": "გიორგი პაპიაშვილი",
+        "roleKa": "მერის მოადგილე",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 5120.0,
+        "monthlyNetPensionGel": 4014.08,
+        "monthlyNetNoPensionGel": 4096.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/moadgile",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-08-20",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 51704.87,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #173597: წმინდა (ხელზე) წლიური ანაზღაურება ხაშურის მუნიციპალიტეტიდან 2025 წელს (მოიცავს პირველი მოადგილის/მოადგილის პერიოდს); პრემია/დანამატი ცალკე არ იყოფა.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/173597"
+        }
+      },
+      {
+        "id": "ch_dept_admin",
+        "nameKa": "დავით კიკნაძე",
+        "roleKa": "ადმინისტრაციული სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-09-23",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 26527.64,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #174194: 2025 წლის წმინდა (ხელზე) ანაზღაურება ხაშურის მუნიციპალიტეტიდან; ცალკე პრემია/დანამატი არ არის გამოყოფილი.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/174194"
+        }
+      },
+      {
+        "id": "ch_dept_finance",
+        "nameKa": "ლელა მაჭარაშვილი",
+        "roleKa": "საფინანსო-საბიუჯეტო სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2025-12-29",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე)",
+          "annualRemunerationGel": 26022.9,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #166536: ბოლო ხელმისაწვდომი დეკლარაცია ასახავს 2024 წლის წმინდა (ხელზე) ანაზღაურებას; 2026 წლის დეკლარაცია ჯერ არ იძებნება.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/166536"
+        }
+      },
+      {
+        "id": "ch_dept_legal",
+        "nameKa": "დავით ღვალაძე",
+        "roleKa": "იურიდიული უზრუნველყოფის სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-04-28",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 27274.66,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #170795: 2025 წლის განმავლობაში მიღებული წმინდა (ხელზე) ანაზღაურება; ცალკე პრემია/დანამატი არ არის გამოყოფილი.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/170795"
+        }
+      },
+      {
+        "id": "ch_dept_supervision",
+        "nameKa": "შოთა კუჭაიძე",
+        "roleKa": "ზედამხედველობის სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-09-25",
+          "periodKa": "01.12.2025–31.12.2025 (დეკლარაციაში მითითებული თარიღი — სავარაუდო ტექნიკური უზუსტობა)",
+          "annualRemunerationGel": 26660.25,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #174554: თანხა 26,660.25 ₾ ზუსტად ემთხვევა სხვა სამსახურის უფროსების (ცერცვაძე, ლალიაშვილი) სრული 2025 წლის წმინდა ანაზღაურებას, თუმცა ფორმაში მითითებულია 01.12–31.12.2025 (გადამოწმებულია PDF-ით).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/174554"
+        }
+      },
+      {
+        "id": "ch_dept_economy",
+        "nameKa": "სერგო ლალიაშვილი",
+        "roleKa": "ეკონომიკური განვითარების სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-09-29",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 26660.25,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #174430: 2025 წლის წმინდა (ხელზე) ანაზღაურება ხაშურის მუნიციპალიტეტიდან; ცალკე პრემია/დანამატი არ არის გამოყოფილი.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/174430"
+        }
+      },
+      {
+        "id": "ch_dept_infra",
+        "nameKa": "ვეფხია ბლიაძე",
+        "roleKa": "ინფრასტრუქტურის განვითარების და კეთილმოწყობის სამსახურის ხელმძღვანელი (მ/შ)",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-05-21",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 22753.98,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #171720: 2025 წლის მუნიციპალური ანაზღაურების ორი სტრიქონის ჯამი (22,233.82 ₾ + 520.16 ₾ ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/171720"
+        }
+      },
+      {
+        "id": "ch_dept_health",
+        "nameKa": "გიორგი ცერცვაძე",
+        "roleKa": "ჯანმრთელობის დაცვისა და სოციალური უზრუნველყოფის სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-09-28",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 26660.25,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #174555: 2025 წლის წმინდა (ხელზე) ანაზღაურება ხაშურის მუნიციპალიტეტიდან; ცალკე პრემია/დანამატი არ არის გამოყოფილი.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/174555"
+        }
+      },
+      {
+        "id": "ch_dept_culture",
+        "nameKa": "კონსტანტინე ფრუიძე",
+        "roleKa": "განათლების, კულტურის და სპორტის სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2025-11-28",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე)",
+          "annualRemunerationGel": 24375.89,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #166270: ბოლო ხელმისაწვდომი დეკლარაცია ასახავს 2024 წლის წმინდა (ხელზე) ანაზღაურებას (ოჯახის წევრის შემოსავალი გამორიცხულია).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/166270"
+        }
+      },
+      {
+        "id": "ch_dept_audit",
+        "nameKa": "თამაზ ლომიძე",
+        "roleKa": "შიდა აუდიტის სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-09-15",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 26289.32,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #174251: 2025 წლის წმინდა (ხელზე) ანაზღაურება შიდა აუდიტის სამსახურის უფროსის პოზიციაზე (ოჯახის წევრის მერიის სპეციალისტის შემოსავალი გამორიცხულია).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/174251"
+        }
+      },
+      {
+        "id": "ch_dpo",
+        "nameKa": "ლიკუნა ლალუაშვილი",
+        "roleKa": "პერსონალურ მონაცემთა დაცვის ოფიცერი (რანგი III, III კატეგორიის უფროსი სპეციალისტი)",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 1760.0,
+        "monthlyNetPensionGel": 1379.84,
+        "monthlyNetNoPensionGel": 1408.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_khashuri",
+        "nameKa": "ნიკოლოზ კიკნაძე",
+        "roleKa": "მერის წარმომადგენელი — ხაშურის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_kvishkheti",
+        "nameKa": "მალხაზ ღონღაძე",
+        "roleKa": "მერის წარმომადგენელი — ქვიშხეთის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_tskhramukha",
+        "nameKa": "ზაზა გვილავა",
+        "roleKa": "მერის წარმომადგენელი — ცხრამუხის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_surami",
+        "nameKa": "გრიგოლ ქურდაძე",
+        "roleKa": "მერის წარმომადგენელი — დაბა სურამის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_khtsisi",
+        "nameKa": "კოტე დავითაძე",
+        "roleKa": "მერის წარმომადგენელი — ხცისის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_tsromi",
+        "nameKa": "გურამ ბერაძე",
+        "roleKa": "მერის წარმომადგენელი — წრომის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_tsaghvli",
+        "nameKa": "გიორგი კილაძე",
+        "roleKa": "მერის წარმომადგენელი — წაღვლის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_osiauri",
+        "nameKa": "ვაჟა ენჯიბაძე",
+        "roleKa": "მერის წარმომადგენელი — ოსიაურის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_tsotskhnara",
+        "nameKa": "ჯოტო ლაბაძე",
+        "roleKa": "მერის წარმომადგენელი — ცოცხნარის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_ali",
+        "nameKa": "იაგო ქიტიაშვილი",
+        "roleKa": "მერის წარმომადგენელი — ალის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_gomi",
+        "nameKa": "გენადი გელაშვილი",
+        "roleKa": "მერის წარმომადგენელი — გომის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_plevi",
+        "nameKa": "როინ ცხოვრებაძე",
+        "roleKa": "მერის წარმომადგენელი — ფლევის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_khalebi",
+        "nameKa": "მურმან გოგალაძე",
+        "roleKa": "მერის წარმომადგენელი (ფუნქციების განმახორციელებელი) — ხალების ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "sk_chair",
+        "nameKa": "ნინო ლიპარტელიანი",
+        "roleKa": "საკრებულოს თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 6560.0,
+        "monthlyNetPensionGel": 5143.04,
+        "monthlyNetNoPensionGel": 5248.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2026-01-16",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 57465.6,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #167044: 2025 წლის წმინდა (ხელზე) მუნიციპალური ანაზღაურება (დამატებით აკადემიური შემოსავალი გორის სახელმწიფო უნივერსიტეტიდან: 12,792.00 ₾ ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/167044"
+        }
+      },
+      {
+        "id": "sk_first_deputy",
+        "nameKa": "ცოტნე ნოზაძე",
+        "roleKa": "საკრებულოს თავმჯდომარის პირველი მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 4960.0,
+        "monthlyNetPensionGel": 3888.64,
+        "monthlyNetNoPensionGel": 3968.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2026-01-09",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 39016.22,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #166959: 2025 წლის წმინდა (ხელზე) ანაზღაურება საკრებულოს თავმჯდომარის მოადგილის თანამდებობაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/166959"
+        }
+      },
+      {
+        "id": "sk_deputy_1",
+        "nameKa": "ლაშა ლურსმანაშვილი",
+        "roleKa": "საკრებულოს თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 4320.0,
+        "monthlyNetPensionGel": 3386.88,
+        "monthlyNetNoPensionGel": 3456.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-03",
+          "periodKa": "თანამდებობის დაკავების საწყისი დეკლარაცია",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169295: დეკლარანტს ანაზღაურებადი სამუშაოს სტრიქონი არ ჰქონდა მითითებული.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169295"
+        }
+      },
+      {
+        "id": "sk_deputy_2",
+        "nameKa": "მერაბ ცხოვრებაძე",
+        "roleKa": "საკრებულოს თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 4320.0,
+        "monthlyNetPensionGel": 3386.88,
+        "monthlyNetNoPensionGel": 3456.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-10-27",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე, წინა პოზიცია)",
+          "annualRemunerationGel": 25663.68,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #165735: 2024 წლის წმინდა (ხელზე) ანაზღაურება ფრაქცია „ქართული ოცნება-დემოკრატიული საქართველოს“ თავმჯდომარის პოზიციაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/165735"
+        }
+      },
+      {
+        "id": "sk_comm_mandate",
+        "nameKa": "ვაჟა ხარშილაძე",
+        "roleKa": "სამანდატო, საპროცედურო საკითხთა და ეთიკის კომისიის თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3520.0,
+        "monthlyNetPensionGel": 2759.68,
+        "monthlyNetNoPensionGel": 2816.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-17",
+          "periodKa": "თანამდებობის დაკავების საწყისი დეკლარაცია",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169296: ანაზღაურებადი სამუშაოს სტრიქონი არ ფიქსირდება.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169296"
+        }
+      },
+      {
+        "id": "sk_comm_finance",
+        "nameKa": "ზვიად ქურდაძე",
+        "roleKa": "საფინანსო-საბიუჯეტო კომისიის თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3520.0,
+        "monthlyNetPensionGel": 2759.68,
+        "monthlyNetNoPensionGel": 2816.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2026-01-28",
+          "periodKa": "01.01.2025–31.12.2025 (არასრული, ხელზე)",
+          "annualRemunerationGel": 14227.65,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169309: იანვარ-თებერვალში მერის პირველი მოადგილის ხელფასი — 8,816.81 ₾, ნოემბერ-დეკემბერში კომისიის თავმჯდომარის ხელფასი — 5,410.84 ₾ (ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169309"
+        }
+      },
+      {
+        "id": "sk_comm_infra",
+        "nameKa": "მიხეილ ჯანაშვილი",
+        "roleKa": "სივრცით–ტერიტორიული დაგეგმარების და ინფრასტრუქტურის კომისიის თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3520.0,
+        "monthlyNetPensionGel": 2759.68,
+        "monthlyNetNoPensionGel": 2816.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2026-02-27",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 30989.39,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #168433: 2025 წლის წმინდა (ხელზე) ანაზღაურება კომისიის თავმჯდომარის თანამდებობაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/168433"
+        }
+      },
+      {
+        "id": "sk_comm_property",
+        "nameKa": "ზაზა სხილაძე",
+        "roleKa": "ქონების მართვისა და ბუნებრივი რესურსების საკითხების კომისიის თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3520.0,
+        "monthlyNetPensionGel": 2759.68,
+        "monthlyNetNoPensionGel": 2816.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2026-01-23",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 30989.39,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #167429: 2025 წლის წმინდა (ხელზე) ანაზღაურება კომისიის თავმჯდომარის თანამდებობაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/167429"
+        }
+      },
+      {
+        "id": "sk_comm_social",
+        "nameKa": "არჩილ ჩაჩანიძე",
+        "roleKa": "სოციალურ საკითხთა კომისიის თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3520.0,
+        "monthlyNetPensionGel": 2759.68,
+        "monthlyNetNoPensionGel": 2816.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-25",
+          "periodKa": "01.01.2024–31.12.2024 (წინა კერძო/სახ. კომპანია)",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169301: 2024 წელს მუნიციპალური ანაზღაურება არ ჰქონია (შპს გაერთიანებული წყალმომარაგების კომპანია — 11,887.17 ₾ ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169301"
+        }
+      },
+      {
+        "id": "sk_frac_gd_chair",
+        "nameKa": "ირაკლი ჩადუნელი",
+        "roleKa": "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-12",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე, წინა პოზიცია)",
+          "annualRemunerationGel": 15136.94,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169302: 2024 წლის წმინდა (ხელზე) მუნიციპალური ანაზღაურება სპეციალისტის პოზიციაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169302"
+        }
+      },
+      {
+        "id": "sk_frac_pp_chair",
+        "nameKa": "მიხეილ ტალახაძე",
+        "roleKa": "ფრაქცია „ხალხის ძალის“ თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-23",
+          "periodKa": "01.01.2024–31.12.2024 (წინა კერძო სექტორი)",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169298: 2024 წელს მუნიციპალური ანაზღაურება არ ფიქსირდება (შპს სტოუნ 2023 — 2,871.43 ₾ ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169298"
+        }
+      },
+      {
+        "id": "sk_frac_gd_dep1",
+        "nameKa": "ზურაბ დაბრუნდაშვილი",
+        "roleKa": "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-17",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე, წინა პოზიცია)",
+          "annualRemunerationGel": 18013.39,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169299: 2024 წლის წმინდა (ხელზე) ანაზღაურება მერის წარმომადგენლის თანამდებობაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169299"
+        }
+      },
+      {
+        "id": "sk_frac_gd_dep2",
+        "nameKa": "ალექსი ნოზაძე",
+        "roleKa": "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2026-02-05",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 22425.6,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #168379: 2025 წლის წმინდა (ხელზე) ანაზღაურება ფრაქციის თავმჯდომარის მოადგილის პოზიციაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/168379"
+        }
+      },
+      {
+        "id": "sk_frac_gd_dep3",
+        "nameKa": "ვაჟა ლომიძე",
+        "roleKa": "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-18",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე, წინა პოზიცია)",
+          "annualRemunerationGel": 17917.6,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169305: 2024 წლის მერის წარმომადგენლის ორი სტრიქონის ჯამი (17,336.80 ₾ + 580.80 ₾ ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169305"
+        }
+      },
+      {
+        "id": "sk_frac_gd_dep4",
+        "nameKa": "გიორგი მაჭარაშვილი",
+        "roleKa": "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-18",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე, წინა პოზიცია)",
+          "annualRemunerationGel": 12664.83,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169304: 2024 წლის მუნიციპალური ანაზღაურება შრომის უსაფრთხოების შტატგარეშე სპეციალისტის პოზიციაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169304"
+        }
+      },
+      {
+        "id": "sk_frac_gd_dep5",
+        "nameKa": "თორნიკე მოსიაშვილი",
+        "roleKa": "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-19",
+          "periodKa": "თანამდებობის დაკავების საწყისი დეკლარაცია",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169303: ანაზღაურებადი სამუშაოს სტრიქონი არ ფიქსირდება.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169303"
+        }
+      },
+      {
+        "id": "sk_frac_gd_dep6",
+        "nameKa": "ნანა ცხოვრებაძე",
+        "roleKa": "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-17",
+          "periodKa": "01.01.2024–31.12.2024 (წინა კერძო სექტორი)",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169300: 2024 წელს მუნიციპალური ანაზღაურება არ ფიქსირდება (შპს ფუდმარტი — 15,961.08 ₾, ცესკო — 312.00 ₾ ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169300"
+        }
+      },
+      {
+        "id": "sk_frac_pp_dep",
+        "nameKa": "დავით ტაბატაძე",
+        "roleKa": "ფრაქცია „ხალხის ძალის“ თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-10",
+          "periodKa": "2024 წელი (უცხოეთში მიღებული შემოსავალი)",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169297: 2024 წელს მუნიციპალური ანაზღაურება არ ფიქსირდება (მხოლოდ უცხოეთის შრომითი შემოსავალი EUR-ში).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169297"
+        }
+      },
+      {
+        "id": "sk_app_head",
+        "nameKa": "მარინე დიდებულიძე",
+        "roleKa": "საკრებულოს აპარატის უფროსი",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.org.ge/ge/აპარატი",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2026-02-10",
+          "periodKa": "01.01.2025–01.11.2025 (არასრული წელი, წინა პოზიცია)",
+          "annualRemunerationGel": 25578.55,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169306: 2025 წლის იანვარ-ნოემბერში კომისიის თავმჯდომარის პოზიციაზე მიღებული წმინდა (ხელზე) ანაზღაურება.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169306"
+        }
+      },
+      {
+        "id": "sk_app_div",
+        "nameKa": "ნანა ხუციშვილი",
+        "roleKa": "ადამიანური რესურსების, სამართლებრივი და ტექნიკური უზრუნველყოფის განყოფილების უფროსი",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/აპარატი",
+        "decreeSourceId": "sk_d3"
+      },
+      {
+        "id": "sk_app_spec1",
+        "nameKa": "თეა ჯაფარაშვილი",
+        "roleKa": "მესამე რანგის I კატეგორიის უფროსი სპეციალისტი (საჯარო ინფორმაციის ხელმისაწვდომობა)",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2080.0,
+        "monthlyNetPensionGel": 1630.72,
+        "monthlyNetNoPensionGel": 1664.0,
+        "profileUrl": "https://khashuri.org.ge/ge/აპარატი",
+        "decreeSourceId": "sk_d3"
+      },
+      {
+        "id": "sk_app_spec2",
+        "nameKa": "მურმან ცენგერაშვილი",
+        "roleKa": "მესამე რანგის I კატეგორიის უფროსი სპეციალისტი (პროაქტიული გამოქვეყნება)",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2080.0,
+        "monthlyNetPensionGel": 1630.72,
+        "monthlyNetNoPensionGel": 1664.0,
+        "profileUrl": "https://khashuri.org.ge/ge/აპარატი",
+        "decreeSourceId": "sk_d3"
+      },
+      {
+        "id": "sk_app_spec3",
+        "nameKa": "ირინე გოგიტაური",
+        "roleKa": "მესამე რანგის I კატეგორიის უფროსი სპეციალისტი (საზოგადოებასთან ურთიერთობა)",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2080.0,
+        "monthlyNetPensionGel": 1630.72,
+        "monthlyNetNoPensionGel": 1664.0,
+        "profileUrl": "https://khashuri.org.ge/ge/აპარატი",
+        "decreeSourceId": "sk_d3"
+      },
+      {
+        "id": "sk_app_spec4",
+        "nameKa": "ეკატერინე ტყეშელაშვილი",
+        "roleKa": "მესამე რანგის I კატეგორიის უფროსი სპეციალისტი",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2080.0,
+        "monthlyNetPensionGel": 1630.72,
+        "monthlyNetNoPensionGel": 1664.0,
+        "profileUrl": "https://khashuri.org.ge/ge/აპარატი",
+        "decreeSourceId": "sk_d3"
+      },
+      {
+        "id": "nnle_khashurservice",
+        "nameKa": "ზურაბ ნოზაძე",
+        "roleKa": "დირექტორი — ა(ა)იპ „ხაშურსერვისი“ (ს/კ 443856908)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi",
+        "declaration": {
+          "date": "2025-10-29",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე)",
+          "annualRemunerationGel": 24934.57,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #165585: 2024 წლის წმინდა (ხელზე) ანაზღაურება ხაშურსერვისის დირექტორის პოზიციაზე (დამატებით შსს ძიუდოს კლუბის მწვრთნელი — 7,383.60 ₾).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/165585"
+        }
+      },
+      {
+        "id": "nnle_water",
+        "nameKa": "ნუგზარ ცხოვრებაძე",
+        "roleKa": "დირექტორი — ა(ა)იპ „წყლისა და გამწვანების კომპანია“ (ს/კ 443872258)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      },
+      {
+        "id": "nnle_library",
+        "nameKa": "კლარა გელაშვილი",
+        "roleKa": "დირექტორი — ა(ა)იპ „ხაშურის მუნიციპალიტეტის ბიბლიოთეკა“ (ს/კ 243918098)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      },
+      {
+        "id": "nnle_music",
+        "nameKa": "ლალი რუხაძე",
+        "roleKa": "მმართველი — ა(ა)იპ „ხაშურის სამუსიკო სკოლების გაერთიანება“ (ს/კ 443864267)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      },
+      {
+        "id": "nnle_newspaper",
+        "nameKa": "გიორგი გოგალაძე",
+        "roleKa": "დირექტორი — ა(ა)იპ გაზეთი „ხაშურის მოამბე“ (ს/კ 443860984)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      },
+      {
+        "id": "nnle_health",
+        "nameKa": "დავით ჩიქოვანი",
+        "roleKa": "დირექტორი — ა(ა)იპ „საზოგადოებრივი ჯანდაცვის ცენტრი“ (ს/კ 443567141)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi",
+        "declaration": {
+          "date": "2026-03-10",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 27279.68,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #170223: 2025 წლის წმინდა (ხელზე) ანაზღაურება საზოგადოებრივი ჯანდაცვის ცენტრის დირექტორის თანამდებობაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/170223"
+        }
+      },
+      {
+        "id": "nnle_museum",
+        "nameKa": "თამაზ ლაცაბიძე",
+        "roleKa": "მმართველი — ა(ა)იპ „ხაშურის მუნიციპალიტეტის სამუზეუმო გაერთიანება“ (ს/კ 243918089)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      },
+      {
+        "id": "nnle_sport",
+        "nameKa": "ივანე ხარაზიშვილი",
+        "roleKa": "დირექტორი — ა(ა)იპ „ხაშურის კომპლექსური სასპორტო სკოლა“ (ს/კ 243916143)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      },
+      {
+        "id": "nnle_preschool",
+        "nameKa": "მერი მეტრეველი",
+        "roleKa": "დირექტორი — ა(ა)იპ „საბავშვო ბაღების გაერთიანება“ (ს/კ 443861750)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      },
+      {
+        "id": "nnle_culture",
+        "nameKa": "გიორგი ბოლოკაძე",
+        "roleKa": "დირექტორი — ა(ა)იპ „კულტურისა და ბავშვთა ცენტრი“ (ს/კ 243918070)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      }
+    ],
+    "cityHallScale": [
+      {
+        "titleKa": "მერი",
+        "units": 1,
+        "monthlyGrossGel": 7360.0,
+        "monthlyNetPensionGel": 5770.24,
+        "monthlyNetNoPensionGel": 5888.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "მერის პირველი მოადგილე",
+        "units": 1,
+        "monthlyGrossGel": 5600.0,
+        "monthlyNetPensionGel": 4390.4,
+        "monthlyNetNoPensionGel": 4480.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "მერის მოადგილე",
+        "units": 1,
+        "monthlyGrossGel": 5120.0,
+        "monthlyNetPensionGel": 4014.08,
+        "monthlyNetNoPensionGel": 4096.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "პირველადი სტრუქტურული ერთეულის ხელმძღვანელი (სამსახურის უფროსი)",
+        "units": 9,
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "მეორადი სტრუქტურული ერთეულის ხელმძღვანელი (განყოფილების უფროსი)",
+        "units": null,
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "sourceId": "sk_d11",
+        "noteKa": "D-N11-ის სტანდარტული სარგო განყოფილების უფროსისთვის"
+      },
+      {
+        "titleKa": "მერის წარმომადგენელი ადმინისტრაციულ ერთეულში",
+        "units": 13,
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "მესამე რანგის I კატეგორიის უფროსი სპეციალისტი",
+        "units": null,
+        "monthlyGrossGel": 2080.0,
+        "monthlyNetPensionGel": 1630.72,
+        "monthlyNetNoPensionGel": 1664.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "მესამე რანგის II კატეგორიის უფროსი სპეციალისტი",
+        "units": null,
+        "monthlyGrossGel": 1920.0,
+        "monthlyNetPensionGel": 1505.28,
+        "monthlyNetNoPensionGel": 1536.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "მესამე რანგის III კატეგორიის უფროსი სპეციალისტი",
+        "units": null,
+        "monthlyGrossGel": 1760.0,
+        "monthlyNetPensionGel": 1379.84,
+        "monthlyNetNoPensionGel": 1408.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "ადმინისტრაციული ხელშეკრულებით სურამში / ხაშურში",
+        "units": 4,
+        "monthlyGrossGel": 1760.0,
+        "monthlyNetPensionGel": 1379.84,
+        "monthlyNetNoPensionGel": 1408.0,
+        "sourceId": "sk_d11",
+        "noteKa": "2 + 2 ერთეული"
+      },
+      {
+        "titleKa": "სხვა ადმინისტრაციული ხელშეკრულებით დასაქმებულები",
+        "units": 14,
+        "monthlyGrossGel": 1440.0,
+        "monthlyNetPensionGel": 1128.96,
+        "monthlyNetNoPensionGel": 1152.0,
+        "sourceId": "sk_d11"
+      }
+    ],
+    "sakrebuloScale": [
+      {
+        "titleKa": "საკრებულოს თავმჯდომარე",
+        "units": 1,
+        "coeff": 4.1,
+        "monthlyGrossGel": 6560.0,
+        "monthlyNetPensionGel": 5143.04,
+        "monthlyNetNoPensionGel": 5248.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "საკრებულოს თავმჯდომარის პირველი მოადგილე",
+        "units": 1,
+        "coeff": 3.1,
+        "monthlyGrossGel": 4960.0,
+        "monthlyNetPensionGel": 3888.64,
+        "monthlyNetNoPensionGel": 3968.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "საკრებულოს თავმჯდომარის მოადგილე",
+        "units": 2,
+        "coeff": 2.7,
+        "monthlyGrossGel": 4320.0,
+        "monthlyNetPensionGel": 3386.88,
+        "monthlyNetNoPensionGel": 3456.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "საკრებულოს კომისიის თავმჯდომარე",
+        "units": 5,
+        "coeff": 2.2,
+        "monthlyGrossGel": 3520.0,
+        "monthlyNetPensionGel": 2759.68,
+        "monthlyNetNoPensionGel": 2816.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "საკრებულოს ფრაქციის თავმჯდომარე",
+        "units": 2,
+        "coeff": 2.0,
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "საკრებულოს ფრაქციის თავმჯდომარის მოადგილე",
+        "units": 7,
+        "coeff": 1.6,
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "აპარატის უფროსი (ადმ. ხელშეკრულება, რანგი I)",
+        "units": 1,
+        "coeff": null,
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "განყოფილების უფროსი (რანგი II)",
+        "units": 1,
+        "coeff": 1.6,
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "პირველი კატეგორიის უფროსი სპეციალისტი (რანგი III)",
+        "units": 4,
+        "coeff": 1.3,
+        "monthlyGrossGel": 2080.0,
+        "monthlyNetPensionGel": 1630.72,
+        "monthlyNetNoPensionGel": 1664.0,
+        "sourceId": "sk_d3"
+      }
+    ],
+    "nnleAvgSalaries": [
+      {
+        "name": "საზოგადოებრივი ჯანდაცვის ცენტრი",
+        "staffCount": 13,
+        "wagesGel": 228636.0,
+        "avgMonthlyGrossGel": 1465.62,
+        "avgMonthlyNetPensionGel": 1149.05,
+        "avgMonthlyNetNoPensionGel": 1172.5,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "ხაშურსერვისი — შიდა გზების მოვლა",
+        "staffCount": 16,
+        "wagesGel": 256600.0,
+        "avgMonthlyGrossGel": 1336.46,
+        "avgMonthlyNetPensionGel": 1047.78,
+        "avgMonthlyNetNoPensionGel": 1069.17,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "ხაშურსერვისი — სასაფლაოების მოვლა",
+        "staffCount": 5,
+        "wagesGel": 70900.0,
+        "avgMonthlyGrossGel": 1181.67,
+        "avgMonthlyNetPensionGel": 926.43,
+        "avgMonthlyNetNoPensionGel": 945.34,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "ხაშურსერვისი — გარე განათება",
+        "staffCount": 11,
+        "wagesGel": 149900.0,
+        "avgMonthlyGrossGel": 1135.61,
+        "avgMonthlyNetPensionGel": 890.32,
+        "avgMonthlyNetNoPensionGel": 908.49,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "წყლისა და გამწვანების კომპანია — გამწვანება",
+        "staffCount": 31,
+        "wagesGel": 373991.0,
+        "avgMonthlyGrossGel": 1005.35,
+        "avgMonthlyNetPensionGel": 788.19,
+        "avgMonthlyNetNoPensionGel": 804.28,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "საბავშვო ბაღების გაერთიანება",
+        "staffCount": 387,
+        "wagesGel": 4433300.0,
+        "avgMonthlyGrossGel": 954.63,
+        "avgMonthlyNetPensionGel": 748.43,
+        "avgMonthlyNetNoPensionGel": 763.7,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "წყლისა და გამწვანების კომპანია — წყალი",
+        "staffCount": 18,
+        "wagesGel": 199905.0,
+        "avgMonthlyGrossGel": 925.49,
+        "avgMonthlyNetPensionGel": 725.58,
+        "avgMonthlyNetNoPensionGel": 740.39,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "ხაშურსერვისი — დასუფთავება",
+        "staffCount": 129,
+        "wagesGel": 1373100.0,
+        "avgMonthlyGrossGel": 887.02,
+        "avgMonthlyNetPensionGel": 695.42,
+        "avgMonthlyNetNoPensionGel": 709.62,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "გაზეთი „ხაშურის მოამბე“",
+        "staffCount": 8,
+        "wagesGel": 73760.0,
+        "avgMonthlyGrossGel": 768.33,
+        "avgMonthlyNetPensionGel": 602.37,
+        "avgMonthlyNetNoPensionGel": 614.66,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "სამუზეუმო გაერთიანება",
+        "staffCount": 39,
+        "wagesGel": 334613.0,
+        "avgMonthlyGrossGel": 714.99,
+        "avgMonthlyNetPensionGel": 560.55,
+        "avgMonthlyNetNoPensionGel": 571.99,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "სამუსიკო სკოლების გაერთიანება",
+        "staffCount": 68,
+        "wagesGel": 583201.0,
+        "avgMonthlyGrossGel": 714.71,
+        "avgMonthlyNetPensionGel": 560.33,
+        "avgMonthlyNetNoPensionGel": 571.77,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "ქალაქ ხაშურის ბიბლიოთეკა",
+        "staffCount": 32,
+        "wagesGel": 271405.0,
+        "avgMonthlyGrossGel": 706.78,
+        "avgMonthlyNetPensionGel": 554.12,
+        "avgMonthlyNetNoPensionGel": 565.42,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "კომპლექსური სასპორტო სკოლა",
+        "staffCount": 126,
+        "wagesGel": 1059684.0,
+        "avgMonthlyGrossGel": 700.85,
+        "avgMonthlyNetPensionGel": 549.47,
+        "avgMonthlyNetNoPensionGel": 560.68,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "კულტურისა და ბავშვთა ცენტრი",
+        "staffCount": 77,
+        "wagesGel": 627358.0,
+        "avgMonthlyGrossGel": 678.96,
+        "avgMonthlyNetPensionGel": 532.3,
+        "avgMonthlyNetNoPensionGel": 543.17,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "სპორტული ღონისძიებები (პროგრამა)",
+        "staffCount": 0,
+        "wagesGel": 0.0,
+        "avgMonthlyGrossGel": null,
+        "avgMonthlyNetPensionGel": null,
+        "avgMonthlyNetNoPensionGel": null,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "კულტურული ღონისძიებები (პროგრამა)",
+        "staffCount": 0,
+        "wagesGel": 0.0,
+        "avgMonthlyGrossGel": null,
+        "avgMonthlyNetPensionGel": null,
+        "avgMonthlyNetNoPensionGel": null,
+        "sourceId": "ch_nnle"
+      }
+    ],
+    "bonusesAndSupplements": {
+      "status2026Ka": "2026 წლის ფაქტობრივი პრემიები და დანამატები არც მერიას და არც საკრებულოს არ გამოუქვეყნებიათ; საკრებულოს პროაქტიული PDF (xelfasebi.pdf) მოიცავს მხოლოდ 2022–2025 წლებს, მერიის /sajaro-informacia1 გვერდი კი ცარიელია.",
+      "cityHall2026Disclosed": false,
+      "sakrebulo2026Disclosed": false,
+      "cityHallGapSourceId": "ch_proactive",
+      "sakrebuloGapSourceId": "sk_proactive",
+      "declarationPortalSourceId": "decl_acb_portal",
+      "declarationBarrierNoteKa": "declaration.acb.gov.ge გადამისამართდა declaration.sao.ge პორტალზე (HTTP 200, WAF/CAPTCHA-ს გარეშე). საჯარო API-ით და PDF-ებით ამოღებულია 2024–2026 წწ. ჩაბარებული დეკლარაციები — თანხები ასახავს წინა კალენდარული წლის წმინდა (ხელზე) ჯამურ ანაზღაურებას პრემია-დანამატის ცალკე ჩაშლის გარეშე.",
+      "historicalSakrebulo": [
+        {
+          "year": 2022,
+          "salaryGel": 610754.0,
+          "rewardGel": 7370.0,
+          "supplementGel": 737.0,
+          "totalGel": 618861.0,
+          "sourceId": "sk_hist_salary"
+        },
+        {
+          "year": 2023,
+          "salaryGel": 672109.0,
+          "rewardGel": 8080.0,
+          "supplementGel": 1743.0,
+          "totalGel": 681932.0,
+          "sourceId": "sk_hist_salary"
+        },
+        {
+          "year": 2024,
+          "salaryGel": 760350.0,
+          "rewardGel": 9975.0,
+          "supplementGel": 4140.0,
+          "totalGel": 774465.0,
+          "sourceId": "sk_hist_salary"
+        },
+        {
+          "year": 2025,
+          "salaryGel": 817134.0,
+          "rewardGel": 10950.0,
+          "supplementGel": 3049.0,
+          "totalGel": 831133.0,
+          "sourceId": "sk_hist_salary"
+        }
+      ],
+      "legalPrivacyNoteKa": "ინდივიდუალური ყოველთვიური დანამატები, პრემიები და რიგითი თანამშრომლების ხელფასები პერსონალურ მონაცემთა დაცვისა და პროაქტიული გამოქვეყნების წესის მიხედვით ქვეყნდება აგრეგირებულად; თანამდებობის პირთა ქონებრივი დეკლარაციები საჯაროა, თუმცა 2026 წლის ფაქტი მხოლოდ 2027 წელს ჩაბარდება.",
+      "taxFormulaNoteKa": "საქართველოს საგადასახადო-საპენსიო ფორმულა (დარიცხული → ხელზე): საპენსიო მონაწილეობით = დარიცხული × 0.784 (2% თანამშრომლის საპენსიო + 20% საშემოსავლო დარჩენილ 98%-ზე); საპენსიოს გარეშე = დარიცხული × 0.80 (მხოლოდ 20% საშემოსავლო)."
+    }
+  },
+  "villages": {
+    "sourceId": "ch_village",
+    "program0206SourceId": "ch_11m",
+    "totalGrantGel": 904000.0,
+    "program0206PlanGel": 2798729.74,
+    "program0206ActualGel": 1215062.9,
+    "program0206ExecPct": 43.41,
+    "count": 77,
+    "items": [
+      {
+        "no": 1,
+        "territorialUnit": "ალი",
+        "village": "ალი",
+        "projectKa": "1) გზის რეაბილიტაცია 2)სანიაღვრე სისტემის მოწყობა",
+        "amountGel": 20000.0
+      },
+      {
+        "no": 2,
+        "territorialUnit": "ალი",
+        "village": "ბრილი",
+        "projectKa": "1) ბეტონის საფარის მოწყობა 2) სანიაღვრე სისტემის მოწყობა",
+        "amountGel": 12000.0
+      },
+      {
+        "no": 3,
+        "territorialUnit": "ალი",
+        "village": "ახალუბანი",
+        "projectKa": "1) ბეტონის საფარის მოწყობა 2) მოსაცდელის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 4,
+        "territorialUnit": "ალი",
+        "village": "დუმაცხოვი",
+        "projectKa": "1) ჭაბურღილის მოწყობა 2) მოსაცდელის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 5,
+        "territorialUnit": "ალი",
+        "village": "ზემო აძვისი",
+        "projectKa": "1) ბეტონის საფარის მოწყობა 2) სანიაღვრე სისტემის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 6,
+        "territorialUnit": "ალი",
+        "village": "კლდისწყარო",
+        "projectKa": "1) ბეტონის გზის მოწყობა 2) ჭაბურღილის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 7,
+        "territorialUnit": "ალი",
+        "village": "ცხეთიჯვარი",
+        "projectKa": "1) ბეტონის გზის მოწყობა 2) ხიდბოგირის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 8,
+        "territorialUnit": "ალი",
+        "village": "უწლევი",
+        "projectKa": "1) ბეტონის საფარის მოწყობა 2) საუბნო სასმელი წყლის სათავე ნაგებობის და მაგისტრალის რეაბილიტაცია",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 9,
+        "territorialUnit": "ალი",
+        "village": "ნაბახტევი",
+        "projectKa": "1) ბეტონის საფარის მოწყობა 2) მოსაცდელის მოწყობა",
+        "amountGel": 16000.0
+      },
+      {
+        "no": 10,
+        "territorialUnit": "ალი",
+        "village": "ქინძათი",
+        "projectKa": "1) სკვერის შემოღობვა 2) სანიაღვრე არხზე ცხაურების მოწყობა",
+        "amountGel": 12000.0
+      },
+      {
+        "no": 11,
+        "territorialUnit": "გომი",
+        "village": "გომი",
+        "projectKa": "1) საწრეტი არხის გაწმენდა 2) ბაღებში მისასვლელი გზების მოხრეშვა მოწესრიგება",
+        "amountGel": 20000.0
+      },
+      {
+        "no": 12,
+        "territorialUnit": "გომი",
+        "village": "ხიდის ყური",
+        "projectKa": "არსებული სკვერის რეაბილიტაცია",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 13,
+        "territorialUnit": "გომი",
+        "village": "ვაყა",
+        "projectKa": "ბაღებამდე სასაფლაომდე მისასვლელი გზების მოხრეშვა /მოწესრიგება",
+        "amountGel": 20000.0
+      },
+      {
+        "no": 14,
+        "territorialUnit": "გომი",
+        "village": "ქვემო აძვისი",
+        "projectKa": "1) მინისტადიონის მოწყობა 2) გარე ტრენაჟორების მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 15,
+        "territorialUnit": "გომი",
+        "village": "დიდი სატივე",
+        "projectKa": "ხიდის რეაბილიტაცია",
+        "amountGel": 12000.0
+      },
+      {
+        "no": 16,
+        "territorialUnit": "გომი",
+        "village": "პატარა სატივე",
+        "projectKa": "1) საცალფეხო ხიდის მოწყობა/რეაბილიტაცია 2) სანიაღვრე არხის მოწყობა/რეაბილიტაცია",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 17,
+        "territorialUnit": "გომი",
+        "village": "აგარები",
+        "projectKa": "1) მინისტადიონის მოწყობის დასრულება 2) სასაფლაოს ტერიტორიის კეთილმოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 18,
+        "territorialUnit": "ოსიაური",
+        "village": "ზემო ოსიაური",
+        "projectKa": "1) მრავალბინიან საცხ სახლიიდან საკანალიზაციო მასისათვის შემკრები ნაგებობის აშენება 2) ორი ძველი წყაროს განახლება, შემკრები აუზის მოწყობა",
+        "amountGel": 20000.0
+      },
+      {
+        "no": 19,
+        "territorialUnit": "ოსიაური",
+        "village": "ქვემო ოსიაური",
+        "projectKa": "1) \"ბატონის ბაღის\"ბაღში ატრაქციონების მოწყობა 2)საჭიდაოს გვერდით საბავშვო ატრაქციონების სკამების, ურნის განათების ბოძებიანად მოწყობა",
+        "amountGel": 16000.0
+      },
+      {
+        "no": 20,
+        "territorialUnit": "ოსიაური",
+        "village": "ახალსოფელი",
+        "projectKa": "წყაროსთან ახალი საფეხმავლო ხიდის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 21,
+        "territorialUnit": "ოსიაური",
+        "village": "ნარუჯები",
+        "projectKa": "ჭის რეაბილიტაცია და გზის მოხრეშვა მოსწორება და დატკეპნა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 22,
+        "territorialUnit": "ოსიაური",
+        "village": "ღუდა",
+        "projectKa": "სოფ ღუდაში მისასვლელი გზის მოხრეშვა ან ბეტონის გზა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 23,
+        "territorialUnit": "ოსიაური",
+        "village": "დიდი ბეკამი",
+        "projectKa": "1) სკვერის მოწყობა 2) წყლის მილის შეცვლა 3) შიდა გზების მოწესრიგება ბეტონის დაგება",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 24,
+        "territorialUnit": "ოსიაური",
+        "village": "პატარა ბეკამი",
+        "projectKa": "სპორტული მოედნის გაკეთება მუხებში",
+        "amountGel": 12000.0
+      },
+      {
+        "no": 25,
+        "territorialUnit": "ოსიაური",
+        "village": "ურთხვა",
+        "projectKa": "1) მოსაცდელის მოწყობა 2) სკვერის შეკეთება ზედა უბანში",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 26,
+        "territorialUnit": "დაბა სურამი",
+        "village": "ზეკოტა",
+        "projectKa": "1) ბეტონის გზის გაგრძელება 2) სანიაღვრეზე ცხაურების მოწყობის გაგრძელება",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 27,
+        "territorialUnit": "დაბა სურამი",
+        "village": "ბიჯნისი",
+        "projectKa": "1) არსებულ სკვერის მოწყობა ატრაქციონების დამატება 2) მინი სტადიონის მოწყობა",
+        "amountGel": 12000.0
+      },
+      {
+        "no": 28,
+        "territorialUnit": "დაბა სურამი",
+        "village": "დაბა სურამი",
+        "projectKa": "1) პარკის წინ მოსაცდელის მოწყობა 2) აღმაშენებლის ქ საპოვნელადან პოლიციამდე ტროტუარის მოწყობა 3) მუხებში ლამპიონების დაყენება",
+        "amountGel": 20000.0
+      },
+      {
+        "no": 29,
+        "territorialUnit": "ფლევი",
+        "village": "დიდი ფლევი",
+        "projectKa": "1) ბეტონის საფარის მოწყობა 2) ტრენაჟორების მოწყობა საჯვარის უბანზე",
+        "amountGel": 12000.0
+      },
+      {
+        "no": 30,
+        "territorialUnit": "ფლევი",
+        "village": "პატარა ფლევი",
+        "projectKa": "1)მინი სტადიონის მოწყობა 2)სანიაღვრე არხის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 31,
+        "territorialUnit": "ფლევი",
+        "village": "ნაცარგორა",
+        "projectKa": "1)მინი სტადიონის მოწყობა 2) ატრაქციონების მოწყობა",
+        "amountGel": 12000.0
+      },
+      {
+        "no": 32,
+        "territorialUnit": "ფლევი",
+        "village": "ტკოცა",
+        "projectKa": "1)სანიაღვრე არხის მოწყობა და რეაბილიტაცია 2) მინი სტადიონის მოწყობა",
+        "amountGel": 16000.0
+      },
+      {
+        "no": 33,
+        "territorialUnit": "ფლევი",
+        "village": "ქვიშხეთი",
+        "projectKa": "1)სასაფლაომდე მისასვლელი გზის დაბეტონება (ცუცქირიძეების უბანი) 2) ბეტონის მოწყობაქურდაძეების უბანში 3) მემორიალის (ობელისკის)კეთილმოწყობა 4) დახურული სანიაღვრე არხის მოწყობა (გიგიტაშვილების უბანში) 5) ბეტონის გზის მოწყობა( კოშკის უბანში) 6) წყლის (მილების) სისტემის რეაბილიტაცია ( მჭედლიშვილების უბანი) 7) სანიაღვრე არხის მოწყობა ( გიგიტაშვილების უბანი)",
+        "amountGel": 20000.0
+      },
+      {
+        "no": 34,
+        "territorialUnit": "ფლევი",
+        "village": "ტაშისკარი",
+        "projectKa": "1) სკვერის შემოღობვა 2) სანიაღვრე არხის მოწყობა 3) მოსაცდელის მოწყობა 4) მინისტადიონის მოწყობა",
+        "amountGel": 12000.0
+      },
+      {
+        "no": 35,
+        "territorialUnit": "ფლევი",
+        "village": "მონასტერი",
+        "projectKa": "1) ბეტონის გზის მოწყობა 2) ბეტონის გზის მოწყობა ( გელაშვილების უბანი)",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 36,
+        "territorialUnit": "ფლევი",
+        "village": "ბეღლეთი",
+        "projectKa": "1) ბეტონის გზის დაგება 2) გარე განათების მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 37,
+        "territorialUnit": "ფლევი",
+        "village": "ბულბულისციხე",
+        "projectKa": "1) სასაფლაოს ბეტონის გზის მოწყობა ( გაგრძელება) 2) ბეტონის გზის დასრულება",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 38,
+        "territorialUnit": "ქვიშხეთი",
+        "village": "სათივე",
+        "projectKa": "1) მინი სტადიონის მოწყობა 2) ცენტრალური გზის ბეტონით მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 39,
+        "territorialUnit": "ქვიშხეთი",
+        "village": "სარმანიშვილისკარი",
+        "projectKa": "1) ბეტონის გზის მოწყობა ( გაგრძელება) 2) სანიაღვრე არხის მოწყობა 3)მინი სტადიონის მოწყობა 4) ტრენაჟორების მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 40,
+        "territorialUnit": "ქვიშხეთი",
+        "village": "ტეზერი",
+        "projectKa": "",
+        "amountGel": 16000.0
+      },
+      {
+        "no": 41,
+        "territorialUnit": "ქვიშხეთი",
+        "village": "ყიფიაანთუბანი",
+        "projectKa": "1) სასაფლაომდე მისასვლელი გზის მოწყობა ( ქვედა ყიფ) 2) მინისტადიონის დასრულება ( ქვედა ყიფ) 3) გარე განათების მოწყობა სოფლის შესასვლელში და სკვერთან ( ზედა ყიფ) 4) სასმელი წყლის რეაბილიტაცია ბასეინის მოწყობა ( ზედა ყიფ) 5) სასაფლაომდე მისასვლელი გზის ბეტონით მოწყობა",
+        "amountGel": 12000.0
+      },
+      {
+        "no": 42,
+        "territorialUnit": "ქვიშხეთი",
+        "village": "სავანისუბანი",
+        "projectKa": "1) მინი სტადიონის მოწყობა 2) წყლის სისტემის რეაბილიტაცია ( ღონღაძეების უბანი) 3) სასაფლაომდე მისასვლელი ბეტონის გზის გაგრძელება( ციყელაშვილების უბანი)",
+        "amountGel": 12000.0
+      },
+      {
+        "no": 43,
+        "territorialUnit": "ქვიშხეთი",
+        "village": "რუსაანთუბანი",
+        "projectKa": "1)სასაფლაომდე მისასვლელი გზის დაბეტონება 2) საბავშვო სკვერის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 44,
+        "territorialUnit": "ქვიშხეთი",
+        "village": "ცხრამუხა",
+        "projectKa": "1) ამბულატორიის გვერდით(სტადიონის წინ) სკვერის მოწყობა 2)ომში გარდაცვლილ პირთა მემორიალის რესტავრაცია",
+        "amountGel": 20000.0
+      },
+      {
+        "no": 45,
+        "territorialUnit": "ქვიშხეთი",
+        "village": "თაგვეთი",
+        "projectKa": "ბეტონის გზის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 46,
+        "territorialUnit": "ცხრამუხა",
+        "village": "რბონა",
+        "projectKa": "ბეტონის გზის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 47,
+        "territorialUnit": "ცხრამუხა",
+        "village": "დამჩხეულა",
+        "projectKa": "ბეტონის გზის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 48,
+        "territorialUnit": "ცხრამუხა",
+        "village": "ქაშვეთი",
+        "projectKa": "ბეტონის გზის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 49,
+        "territorialUnit": "ცხრამუხა",
+        "village": "ჯვართმუხა",
+        "projectKa": "ბეტონის გზის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 50,
+        "territorialUnit": "ცხრამუხა",
+        "village": "კოდისწყარო",
+        "projectKa": "1) სასმელი წყლის სისტემის მოწყობა 2) ბეტონის გზის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 51,
+        "territorialUnit": "ცოცხნარა",
+        "village": "ქემფერი",
+        "projectKa": "1) გარე განათების მოწყობა 2) ტრენაჟორების მოწყობა",
+        "amountGel": 12000.0
+      },
+      {
+        "no": 52,
+        "territorialUnit": "ცოცხნარა",
+        "village": "ცოცხნარა",
+        "projectKa": "გარე განათების მოწყობა",
+        "amountGel": 12000.0
+      },
+      {
+        "no": 53,
+        "territorialUnit": "ცოცხნარა",
+        "village": "წაბლოვანა",
+        "projectKa": "ბეტონის საფარიანი გზის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 55,
+        "territorialUnit": "ცოცხნარა",
+        "village": "ცედანი",
+        "projectKa": "შიდა საუბნო გზის მოხრეშვა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 56,
+        "territorialUnit": "ცოცხნარა",
+        "village": "ოძისი",
+        "projectKa": "1) ბეტონის საფარიანი გზის მოწყობა 2) სასოფლო გზის მოხრეშვა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 57,
+        "territorialUnit": "ცოცხნარა",
+        "village": "ცივწყარო",
+        "projectKa": "1) ბეტონის საფარიანი გზის მოწყობა 2) საუბნო გზის მოხრეშვა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 58,
+        "territorialUnit": "წაღვლი",
+        "village": "წაღვლი",
+        "projectKa": "1) სოფლის ერთ ერთ უბნის გზაზე ბეტონის საფარის მოწყობა 2)სოფელსი წყლის სისტემის მოწესრიგება",
+        "amountGel": 16000.0
+      },
+      {
+        "no": 59,
+        "territorialUnit": "წაღვლი",
+        "village": "კლდისწყარო",
+        "projectKa": "სოფლის ერთ ერთ უბანზე ბეტონის საფარის დაგება",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 60,
+        "territorialUnit": "წაღვლი",
+        "village": "ქვემო ბროლოსანი",
+        "projectKa": "სოფლის ერთ ერთ უბანზე ბეტონის საფარის დაგება",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 61,
+        "territorialUnit": "წაღვლი",
+        "village": "ზემო ბროლოსანი",
+        "projectKa": "სოფელთან მისასვლელი გზიაზე ბეტონის საფარის დაგების გაგრძელება",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 62,
+        "territorialUnit": "წაღვლი",
+        "village": "ჩორჩანა",
+        "projectKa": "სოფელში არსებული სალოცავის შემოღობვა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 63,
+        "territorialUnit": "წაღვლი",
+        "village": "წეღვერი",
+        "projectKa": "სოფელთან მისასვლელი გზაზე ბეტონის საფარის დაგების გაგრძელება",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 64,
+        "territorialUnit": "წაღვლი",
+        "village": "ტიტვინისწყარო",
+        "projectKa": "სოფელთან მისასვლელი გზიაზე ბეტონის საფარის დაგების გაგრძელება",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 65,
+        "territorialUnit": "წაღვლი",
+        "village": "წრომი",
+        "projectKa": "1) სასაფლაომდე მისასვლელი გზის ბეტონის საფარით მოწყობა 2) სკვერის მოწყობა",
+        "amountGel": 12000.0
+      },
+      {
+        "no": 66,
+        "territorialUnit": "წაღვლი",
+        "village": "ახალშენი",
+        "projectKa": "1) სკვერის მოწყობა 2) სანიაღვრის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 67,
+        "territorialUnit": "წაღვლი",
+        "village": "ნადარბაზევი",
+        "projectKa": "გზის რთულ მონაკვეთზე ბეტონის გზის დაგება",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 68,
+        "territorialUnit": "წრომი",
+        "village": "იმერლიანთკარი",
+        "projectKa": "გზის რთულ მონაკვეთზე ბეტონის გზის დაგება",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 69,
+        "territorialUnit": "წრომი",
+        "village": "დიდი ყელეთი",
+        "projectKa": "1) გზის რთულ მონაკვეთზე ბეტონის გზის დაგება 2) გზის მოხრეშვა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 70,
+        "territorialUnit": "წრომი",
+        "village": "პატარა ყელეთი",
+        "projectKa": "ბეტონის გზის დაგება",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 71,
+        "territorialUnit": "წრომი",
+        "village": "ხცისი",
+        "projectKa": "1) ზედაუბნის(ჭანგურიძეები) უბნის არსებული გზის ბეტონით გაგრძელება 2) ლობჟანიძეების უბანში არსებული ბეტონის გზის გაგრძელება",
+        "amountGel": 16000.0
+      },
+      {
+        "no": 72,
+        "territorialUnit": "ხცისი",
+        "village": "მიწობი",
+        "projectKa": "1) გაგნიძეების უბანი ( კაკლების უბანი) არსებული გზის ბეტონით გაგრძელება 2) ნეკერაშვილების უბანში არსებული ბეტონის გზის გაგრძელება",
+        "amountGel": 12000.0
+      },
+      {
+        "no": 73,
+        "territorialUnit": "ხცისი",
+        "village": "კრისხევი",
+        "projectKa": "წყლის სათავე ნაგებობის გაწმენდა- რეაბილიტაცია",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 74,
+        "territorialUnit": "ხცისი",
+        "village": "დიდი ხალები",
+        "projectKa": "სოფელში გამავალი ცენტრალური საავტომობილო გზის დარჩენილ მონაკვეთზე ბეტონის საფარის მოწყობა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 75,
+        "territorialUnit": "ხცისი",
+        "village": "პატარა ხალები",
+        "projectKa": "სოფლში არსებული გზის რეაბილიტაცია ბეტონის საფარის მოწყობა დაზიანებულ მონაკვეთზე",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 76,
+        "territorialUnit": "ხალები",
+        "village": "ღართა",
+        "projectKa": "სოფელში შემომავალი სასმელი წყლის მაგისტრალის რეაბილიტაცია",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 77,
+        "territorialUnit": "ხალები",
+        "village": "სარტყელა",
+        "projectKa": "სოფელამდე მისასვლელი გზის და სოფელსი არსებული საავტომობილო გზის მოხრეშვა",
+        "amountGel": 10000.0
+      },
+      {
+        "no": 79,
+        "territorialUnit": "ხალები",
+        "village": "ღვრიაწყალი",
+        "projectKa": "სოფლამდე მისასვლელი გზის დარჩენილ მონაკვეთზე ბეტონის დსაფარის მოწყობა",
+        "amountGel": 10000.0
+      }
+    ]
+  },
+  "procurementSummary": {
+    "sourceId": "spa_tm",
+    "contractedTotalGel": 36855548.51,
+    "contractedCount": 692,
+    "etenderGel": 34951548.52,
+    "etenderCount": 120,
+    "cmrGel": 1903999.99,
+    "cmrCount": 572,
+    "cityHallGel": 34692806.41,
+    "nnleGel": 2162742.1,
+    "singleBidderCount": 53,
+    "singleBidderCountPct": 44.17,
+    "singleBidderValueGel": 18506675.0,
+    "singleBidderValuePct": 52.95,
+    "failedRatePct": 20.81,
+    "avgSavingsPct": 8.55,
+    "multiYearCount": 53,
+    "multiYearGel": 19104911.43,
+    "carryover2025Count": 36,
+    "carryover2025Gel": 10823359.23,
+    "smpConsentCount": 34,
+    "smpConsentReqGel": 469536.21,
+    "topSuppliers": [
+      {
+        "name": "შპს ჰედეფ ჯორჯია",
+        "contractCount": 6,
+        "totalGel": 14854000.0,
+        "sharePct": 40.3,
+        "isEtenderCount": 6,
+        "cmrCount": 0
+      },
+      {
+        "name": "შპს მშენებელი 2012",
+        "contractCount": 7,
+        "totalGel": 3518508.0,
+        "sharePct": 9.55,
+        "isEtenderCount": 7,
+        "cmrCount": 0
+      },
+      {
+        "name": "შპს ევრო გზა",
+        "contractCount": 1,
+        "totalGel": 1875555.45,
+        "sharePct": 5.09,
+        "isEtenderCount": 1,
+        "cmrCount": 0
+      },
+      {
+        "name": "თერგი",
+        "contractCount": 1,
+        "totalGel": 1785728.99,
+        "sharePct": 4.85,
+        "isEtenderCount": 1,
+        "cmrCount": 0
+      },
+      {
+        "name": "შპს ერ ტე დე",
+        "contractCount": 1,
+        "totalGel": 1498801.97,
+        "sharePct": 4.07,
+        "isEtenderCount": 1,
+        "cmrCount": 0
+      },
+      {
+        "name": "შპს დანი",
+        "contractCount": 9,
+        "totalGel": 1375217.0,
+        "sharePct": 3.73,
+        "isEtenderCount": 9,
+        "cmrCount": 0
+      },
+      {
+        "name": "შპს ოპტიმალ გრუპ +",
+        "contractCount": 1,
+        "totalGel": 966000.0,
+        "sharePct": 2.62,
+        "isEtenderCount": 1,
+        "cmrCount": 0
+      },
+      {
+        "name": "შპს ქონქრით მენ",
+        "contractCount": 1,
+        "totalGel": 919919.0,
+        "sharePct": 2.5,
+        "isEtenderCount": 1,
+        "cmrCount": 0
+      },
+      {
+        "name": "შპს ნიუ სითი",
+        "contractCount": 7,
+        "totalGel": 843565.34,
+        "sharePct": 2.29,
+        "isEtenderCount": 7,
+        "cmrCount": 0
+      },
+      {
+        "name": "შპს მშენებელი 2020",
+        "contractCount": 2,
+        "totalGel": 838410.0,
+        "sharePct": 2.27,
+        "isEtenderCount": 2,
+        "cmrCount": 0
+      }
+    ],
+    "byTheme": [
+      {
+        "key": "construction_rehabilitation",
+        "nameKa": "მშენებლობა და რეაბილიტაცია",
+        "recordCount": 65,
+        "contractedCount": 40,
+        "totalGel": 23253195.99,
+        "estimatedGel": 27657720.8,
+        "sharePct": 63.09
+      },
+      {
+        "key": "roads_bridges_infrastructure",
+        "nameKa": "გზები, ხიდები და ინფრასტრუქტურა",
+        "recordCount": 25,
+        "contractedCount": 19,
+        "totalGel": 6029628.72,
+        "estimatedGel": 10026220.0,
+        "sharePct": 16.36
+      },
+      {
+        "key": "water_sewage_drainage",
+        "nameKa": "წყალმომარაგება და სანიაღვრე",
+        "recordCount": 12,
+        "contractedCount": 6,
+        "totalGel": 3158482.99,
+        "estimatedGel": 4307753.0,
+        "sharePct": 8.57
+      },
+      {
+        "key": "culture_events_media",
+        "nameKa": "კულტურა, ღონისძიებები და მედია",
+        "recordCount": 33,
+        "contractedCount": 31,
+        "totalGel": 1128695.57,
+        "estimatedGel": 418793.0,
+        "sharePct": 3.06
+      },
+      {
+        "key": "other_goods_services",
+        "nameKa": "სხვა საქონელი და მომსახურება",
+        "recordCount": 540,
+        "contractedCount": 540,
+        "totalGel": 1081270.42,
+        "estimatedGel": 10240.0,
+        "sharePct": 2.93
+      },
+      {
+        "key": "kindergartens_food_supplies",
+        "nameKa": "ბაღები და კვების პროდუქტები",
+        "recordCount": 27,
+        "contractedCount": 17,
+        "totalGel": 762521.84,
+        "estimatedGel": 1928465.0,
+        "sharePct": 2.07
+      },
+      {
+        "key": "sports_youth",
+        "nameKa": "სპორტი და ახალგაზრდობა",
+        "recordCount": 12,
+        "contractedCount": 9,
+        "totalGel": 656755.98,
+        "estimatedGel": 995739.0,
+        "sharePct": 1.78
+      },
+      {
+        "key": "waste_cleaning_landscaping",
+        "nameKa": "დასუფთავება და გამწვანება",
+        "recordCount": 7,
+        "contractedCount": 4,
+        "totalGel": 181955.0,
+        "estimatedGel": 243619.0,
+        "sharePct": 0.49
+      },
+      {
+        "key": "vehicles_machinery_transport",
+        "nameKa": "ტრანსპორტი და სპეცტექნიკა",
+        "recordCount": 29,
+        "contractedCount": 16,
+        "totalGel": 181200.0,
+        "estimatedGel": 434282.0,
+        "sharePct": 0.49
+      },
+      {
+        "key": "design_supervision_consulting",
+        "nameKa": "პროექტირება და ზედამხედველობა",
+        "recordCount": 4,
+        "contractedCount": 4,
+        "totalGel": 175450.0,
+        "estimatedGel": 297600.0,
+        "sharePct": 0.48
+      },
+      {
+        "key": "equipment_materials_furniture",
+        "nameKa": "აღჭურვილობა, მასალები და ავეჯი",
+        "recordCount": 3,
+        "contractedCount": 3,
+        "totalGel": 128505.0,
+        "estimatedGel": 131680.0,
+        "sharePct": 0.35
+      },
+      {
+        "key": "admin_security_other_services",
+        "nameKa": "დაცვა და ადმინისტრაციული მომსახ.",
+        "recordCount": 1,
+        "contractedCount": 1,
+        "totalGel": 93102.0,
+        "estimatedGel": 87590.0,
+        "sharePct": 0.25
+      },
+      {
+        "key": "fuel_lubricants",
+        "nameKa": "საწვავი და საპოხი მასალები",
+        "recordCount": 4,
+        "contractedCount": 1,
+        "totalGel": 15785.0,
+        "estimatedGel": 311002.0,
+        "sharePct": 0.04
+      },
+      {
+        "key": "it_telecom_office",
+        "nameKa": "IT, კავშირგაბმულობა და ოფისი",
+        "recordCount": 6,
+        "contractedCount": 1,
+        "totalGel": 9000.0,
+        "estimatedGel": 902828.0,
+        "sharePct": 0.02
+      },
+      {
+        "key": "food_catering_supplies",
+        "nameKa": "კვების მომსახურება (სახელშეკრულებო)",
+        "recordCount": 1,
+        "contractedCount": 0,
+        "totalGel": 0.0,
+        "estimatedGel": 183400.0,
+        "sharePct": 0.0
+      }
+    ],
+    "byBuyer": [
+      {
+        "name": "ხაშურის მუნიციპალიტეტი",
+        "taxId": "243908848",
+        "isCityHall": true,
+        "eplanGel": 35154399.0,
+        "contractGel": 34692806.41,
+        "etenderCount": 85,
+        "cmrCount": 90
+      },
+      {
+        "name": "ხაშურის სკოლამდელი აღზრდის დაწესებულებების-საბავშვო ბაღების გაერთიანება",
+        "taxId": "443861750",
+        "isCityHall": false,
+        "eplanGel": 1335015.0,
+        "contractGel": 983102.16,
+        "etenderCount": 19,
+        "cmrCount": 55
+      },
+      {
+        "name": "ხაშურსერვისი",
+        "taxId": "443856908",
+        "isCityHall": false,
+        "eplanGel": 1250747.0,
+        "contractGel": 435180.25,
+        "etenderCount": 12,
+        "cmrCount": 41
+      },
+      {
+        "name": "სკოლისგარეშე სასპორტო საგანმანათლებლო დაწესებულების ხაშურის კომპლექსური სასპორტო სკოლა",
+        "taxId": "243916143",
+        "isCityHall": false,
+        "eplanGel": 441069.0,
+        "contractGel": 296381.31,
+        "etenderCount": 1,
+        "cmrCount": 91
+      },
+      {
+        "name": "კულტურის და ბავშვთა და მოზარდთა შემოქმედებითი განვითარების ცენტრების გაერთიანება",
+        "taxId": "243918070",
+        "isCityHall": false,
+        "eplanGel": 290193.0,
+        "contractGel": 287632.21,
+        "etenderCount": 3,
+        "cmrCount": 119
+      },
+      {
+        "name": "ა(ა)იპ წყლისა და გამწვანების კომპანია",
+        "taxId": "443872258",
+        "isCityHall": false,
+        "eplanGel": 138430.0,
+        "contractGel": 74910.79,
+        "etenderCount": 0,
+        "cmrCount": 59
+      },
+      {
+        "name": "ხაშურის მუნიციპალიტეტის სამუზეუმო გაერთიანება",
+        "taxId": "243918089",
+        "isCityHall": false,
+        "eplanGel": 64178.0,
+        "contractGel": 35444.93,
+        "etenderCount": 0,
+        "cmrCount": 32
+      },
+      {
+        "name": "ქალაქ ხაშურის მუნიციპალიტეტის ბიბლიოთეკა",
+        "taxId": "243918098",
+        "isCityHall": false,
+        "eplanGel": 51726.0,
+        "contractGel": 29522.88,
+        "etenderCount": 0,
+        "cmrCount": 47
+      },
+      {
+        "name": "ხაშურის მუნიციპალიტეტის საზოგადოებრივი ჯანმრთელობის დაცვის ცენტრი",
+        "taxId": "443567141",
+        "isCityHall": false,
+        "eplanGel": 27805.0,
+        "contractGel": 10920.0,
+        "etenderCount": 0,
+        "cmrCount": 14
+      },
+      {
+        "name": "ხაშურის მუნიციპალიტეტის სკოლისგარეშე სახელოვნებო საგანმანათლებლო დაწესებულებების სამუსიკო სკოლების გაერთიანება",
+        "taxId": "443864267",
+        "isCityHall": false,
+        "eplanGel": 10740.0,
+        "contractGel": 6717.07,
+        "etenderCount": 0,
+        "cmrCount": 15
+      },
+      {
+        "name": "ა(ა)იპ ხაშურის მუნიციპალიტეტის გაზეთი \"ხაშურის მოამბე\"",
+        "taxId": "443860984",
+        "isCityHall": false,
+        "eplanGel": 26500.0,
+        "contractGel": 2930.5,
+        "etenderCount": 0,
+        "cmrCount": 9
+      },
+      {
+        "name": "ხაშურის მუნიციპალიტეტის საგზაო ინფრასტრუქტურა",
+        "taxId": "443856748",
+        "isCityHall": false,
+        "eplanGel": 0.0,
+        "contractGel": 0.0,
+        "etenderCount": 0,
+        "cmrCount": 0
+      }
+    ]
+  },
+  "transparencyScorecard": [
+    {
+      "id": "ts_proactive_city",
+      "area": "მერიის პროაქტიული ინფორმაციის გვერდი",
+      "status": "critical",
+      "findingKa": "გვერდი /sajaro-informacia1 სრულიად ცარიელია — 2026 წლის პრემია-დანამატების, საწვავის, ავტომობილების, კავშირგაბმულობისა და მივლინებების ფაილები არ იძებნება.",
+      "evidenceKa": "0 დოკუმენტი (მხოლოდ ღილაკი „უკან“).",
+      "sourceId": "ch_proactive"
+    },
+    {
+      "id": "ts_proactive_sakrebulo",
+      "area": "საკრებულოს 2026 წლის ფაქტობრივი ხარჯები",
+      "status": "critical",
+      "findingKa": "საჯარო ინფორმაციის PDF-ები მოიცავს მხოლოდ 2022–2025 წლებს; 2026 წლის ფაქტობრივი მონაცემები არ გამოქვეყნებულა.",
+      "evidenceKa": "0 ჩანაწერი 2026 წლისთვის (/images/2026/files/).",
+      "sourceId": "sk_proactive"
+    },
+    {
+      "id": "ts_sao_audits",
+      "area": "სახელმწიფო აუდიტის სამსახურის გარე შემოწმება",
+      "status": "critical",
+      "findingKa": "ხაშურის მუნიციპალიტეტში დამოუკიდებელი აუდიტის ანგარიში 2016 წლის შემდეგ არ გამოქვეყნებულა.",
+      "evidenceKa": "BudgetMonitor-ზე არსებული 10 მიგნება ეხება მხოლოდ 2015–2016 წლებს.",
+      "sourceId": "sao_bm"
+    },
+    {
+      "id": "ts_foi_portals",
+      "area": "საჯარო ინფორმაციისა და ღია მონაცემების პორტალები",
+      "status": "high",
+      "findingKa": "askgov.ge აბრუნებს HTTP 500 შეცდომას, opendata.ge არ პასუხობს (Timeout), ხოლო mozaikanews.ge გათიშულია.",
+      "evidenceKa": "შემოწმება: 25 დეკ. 2026.",
+      "sourceId": "foi_ports"
+    },
+    {
+      "id": "ts_sakrebulo_orders",
+      "area": "საკრებულოს 2026 წლის განკარგულებები",
+      "status": "high",
+      "findingKa": "2026 წლის 6 აგვისტოს შემდეგ საკრებულოს არცერთი ახალი განკარგულება არ ატვირთულა.",
+      "evidenceKa": "4.5+ თვიანი წყვეტა (G-N1–G-N60).",
+      "sourceId": "sk_orders"
+    },
+    {
+      "id": "ts_fragmentation",
+      "area": "ბიუჯეტის გვერდის ფრაგმენტაცია და არასწორი ბმულები",
+      "status": "high",
+      "findingKa": "№6, №15 და №16 ცვლილებები და 9 თვის ანგარიში აკლია /ge/ბიუჯეტი გვერდს; ა(ა)იპ/შპს ბმულები არეულია.",
+      "evidenceKa": "9 თვის DOCX ატვირთულია /images/2027/biujeti/ საქაღალდეში.",
+      "sourceId": "sk_budget_page"
+    },
+    {
+      "id": "ts_nnle_bug",
+      "area": "ა(ა)იპ-ების Excel ცხრილის ფორმულის შეცდომა",
+      "status": "high",
+      "findingKa": "მთლიანი!B16 ფორმულა ტოვებს დასუფთავების, სასაფლაოსა და ჯანდაცვის კაპიტალურ მუხლს — ჯამი შემცირებულია 2.13 მლნ ლარით.",
+      "evidenceKa": "12,508,211 ₾ ნაცვლად 14,635,611 ₾ (−2,127,400 ₾ შემოსავლებთან; −2,117,400 ₾ ხარჯებთან).",
+      "sourceId": "ch_nnle"
+    },
+    {
+      "id": "ts_decree_citations",
+      "area": "არასწორი დადგენილების ნომრები და ტექნიკური უზუსტობები",
+      "status": "medium",
+      "findingKa": "3/6/9 თვის ანგარიშებში №38-ის ნაცვლად წერია №48; 2027 წლის №17 უთითებს №15-ს (№16-ის ნაცვლად); D-N16-ში 22,559.7 ნაცვლად 22,569.7.",
+      "evidenceKa": "დადასტურებულია ორიგინალი PDF ფაილებიდან.",
+      "sourceId": "sk_d17"
+    },
+    {
+      "id": "ts_units",
+      "area": "ერთეულების არარსებული ან შერეული მითითება",
+      "status": "medium",
+      "findingKa": "ფინანსთა სამინისტროს 46. ხაშური.xlsx ცხრილს აკლია ერთეულის აღნიშვნა ზედა სტრიქონებში; „სხვა ხარჯები.xlsx“ ურევს ლარსა და ათას ლარს.",
+      "evidenceKa": "გადამოწმებულია 0.00 ₾ სხვაობით 2025/9M მონაცემებთან.",
+      "sourceId": "mof_hist"
+    },
+    {
+      "id": "ts_mayor_math",
+      "area": "მერის ანგარიშის არითმეტიკული უზუსტობა",
+      "status": "medium",
+      "findingKa": "მერის ანგარიშში ბიუჯეტის ზრდა მოხსენიებულია როგორც „+47%“ (სინამდვილეში +88.64% №15-მდე); №1137 განკარგულების თანხა ორ დოკუმენტში 53,545 ₾-ით განსხვავდება.",
+      "evidenceKa": "785,308 ₾ (მერის ანგარიში) vs 731,763 ₾ (9 თვის ანგარიში).",
+      "sourceId": "ch_mayor"
+    },
+    {
+      "id": "ts_portal_barriers",
+      "area": "მაცნესა და შესყიდვების პორტალების ტექნიკური ბარიერები",
+      "status": "medium",
+      "findingKa": "matsne.gov.ge დაბლოკილია WAF-ით (Access Denied); simpified_all.xlsx შეწყვეტილია 2025-08-21-ზე (Excel ლიმიტი), 23–25 დეკ. CMR შეფერხებაა.",
+      "evidenceKa": "გამოყენებულია ოფიციალური ალტერნატივები: khashuri.org.ge და live SPA/TM.",
+      "sourceId": "matsne"
+    }
+  ],
+  "epistemicMatrix": {
+    "proved": [
+      {
+        "text": "ბიუჯეტის გეგმა გაიზარდა +95.83%-ით (№38: 35.66 მლნ ₾ → №16: 69.82 მლნ ₾): ზრდის 66.67% ცენტრალურ გრანტებზე, 22.68% ნაშთის ათვისებაზე და 7.02% საკუთარ გადასახადებზე მოდის.",
+        "sourceId": "sk_d16"
+      },
+      {
+        "text": "11 თვის საკასო ათვისება შეადგენს 41,503,409.74 ₾-ს (61.65% 1 დეკ. გეგმიდან); კაპიტალური ხარჯები (31) ათვისებულია მხოლოდ 49.33%-ით, ინფრასტრუქტურა (02 00) — 49.66%-ით.",
+        "sourceId": "ch_11m"
+      },
+      {
+        "text": "ცენტრალური ტრანსფერების 11 თვის ათვისებაა 54.46% (9 თვე: 32.44%, 10 თვე: 46.31%), რაც ჩამორჩება გორს (82.87%), ქარელს (87.29%), კასპს (80.65%) და ქვეყნის საშუალოს (63.80%).",
+        "sourceId": "tr_p11_10"
+      },
+      {
+        "text": "2026 წელს გაფორმებულია 36.86 მლნ ₾ შესყიდვა (94.83% ელ. ტენდერი, 5.17% CMR); ერთმონაწილიანია 44.17% რაოდენობით და 52.95% ღირებულებით; ჩაშლილი ტენდერები — 20.81%.",
+        "sourceId": "spa_tm"
+      },
+      {
+        "text": "AFD/EU დონორული წყლისა და კანალიზაციის პროექტები (35.37 / 42.52 მლნ ₾, 83.19%) მთლიანად მუნიციპალური ბიუჯეტის გარეთ აღირიცხება.",
+        "sourceId": "tr_p11_14"
+      },
+      {
+        "text": "მერიის პროაქტიული გვერდი ცარიელია, საკრებულოს არ აქვს 2026 ფაქტობრივი ანგარიშები და განკარგულებები 6 აგვისტოს შემდეგ, SAO აუდიტი არ ჩატარებულა 2016-ის შემდეგ.",
+        "sourceId": "ch_proactive"
+      }
+    ],
+    "risk": [
+      {
+        "text": "ერთმონაწილიანი ტენდერების მაღალი წილი (52.95% ღირებულებით) და მიმწოდებელთა კონცენტრაცია („ჰედეფ ჯორჯია“ — 40.30%, ტოპ 10 — 77.26%) შეიძლება ასახავდეს ბაზრის სიმცირეს ან კონკურენციის შეზღუდვას.",
+        "sourceId": "spa_risk"
+      },
+      {
+        "text": "შპს „ნიუ ჰოლდინგი +“-თან გაფორმებულია 5 ხელშეკრულება (334,554.20 ₾, მ.შ. გადაუდებელი CMR 48,427.20 ₾). კონტრაქტები დადასტურებულია; ინტერესთა კონფლიქტის შეფასება დამოკიდებულია მედიით გავრცელებულ წილობრივ კავშირსა და სამართლებრივ დასკვნაზე.",
+        "sourceId": "qartli_tractor"
+      },
+      {
+        "text": "„საერთაშორისო გამჭვირვალობა — საქართველომ“ საკრებულოს კომისიის თავმჯდომარის არჩილ ჩაჩანიძის 2 კერძო დირექტორობა მიუთითა — საჭიროებს უფლებამოსილი ორგანოს სამართლებრივ შეფასებას.",
+        "sourceId": "qartli_ti"
+      },
+      {
+        "text": "ბიუჯეტის გვიანი გაფართოება (№16 — 17 დეკ.) და 1 დეკ. მდგომარეობით ~16.57 მლნ ₾ ფულადი ნაშთი ქმნის წლის ბოლოს დაჩქარებული ხარჯვის ან ათვისების დაგეგმვის რისკს.",
+        "sourceId": "sk_d16"
+      },
+      {
+        "text": "სკოლების ხელშეწყობის (27.80%), წყლის რეაბილიტაციის (31.27%), პროექტირების (32.71%) და სოფლის მხარდაჭერის (43.41%) დაბალი ათვისება აჩვენებს საკასო შეფერხებას, მაგრამ არა აუცილებლად პროექტის გაუქმებას.",
+        "sourceId": "ch_11m"
+      }
+    ],
+    "unknown": [
+      {
+        "text": "2026 წლის სრული 12 თვის საკასო შესრულება (დეკემბრის საბოლოო სახაზინო ანგარიში 25 დეკ. 2026-ისთვის ჯერ არ დახურულა).",
+        "sourceId": "ch_11m"
+      },
+      {
+        "text": "მერიისა და საკრებულოს 2026 წლის ფაქტობრივი პრემიები, დანამატები, საწვავის, ავტომობილების შეკეთების, მივლინების, კავშირგაბმულობისა და წარმომადგენლობითი ხარჯები.",
+        "sourceId": "ch_proactive"
+      },
+      {
+        "text": "შესრულებული გზების, წყლისა და შენობების სამუშაოების ხარისხი, ერთეულის ფასების სამართლიანობა და ფიზიკური დასრულება (2016 წლის შემდეგ SAO აუდიტი არ ჩატარებულა).",
+        "sourceId": "sao_bm"
+      },
+      {
+        "text": "იყო თუ არა ერთმონაწილიანი ტენდერები და კონცენტრაცია გამოწვეული ბაზარზე მიმწოდებელთა სიმცირით თუ არაკეთილსინდისიერი გარიგებით.",
+        "sourceId": "spa_risk"
+      },
+      {
+        "text": "№1137 განკარგულებაზე 53,545 ₾ სხვაობის ზუსტი მიზეზი და №16-ის მე-14 მუხლში 1,307.6 ათ. ₾ დელეგირებული ტრანსფერის განუშიფრავი ნაწილი.",
+        "sourceId": "ch_mayor"
+      },
+      {
+        "text": "23–25 დეკ. 2026-ის CMR კონტრაქტები (3-დღიანი ინდექსირების შეფერხება) და ხელმოწერის მოლოდინში მყოფი 24 ელექტრონული ტენდერი.",
+        "sourceId": "spa_tm"
+      }
+    ]
+  },
+  "sourceRegistry": [
+    {
+      "id": "reg_ch_11m",
+      "portal": "khashuri.gov.ge",
+      "title": "ბიუჯეტის 11 თვის შესრულება (შესრულება 11.xlsx)",
+      "date": "2026-12-01",
+      "metricType": "actual",
+      "url": "https://khashuri.gov.ge/files/uploads/შესრულება 11.xlsx",
+      "coverageNoteKa": "3M–11M საკასო შესრულება, პროგრამები და ეკონომიკური კლასიფიკაცია ზუსტ ლარში.",
+      "status": "ok"
+    },
+    {
+      "id": "reg_ch_2025",
+      "portal": "khashuri.gov.ge",
+      "title": "2025 წლის 12 თვის ბიუჯეტის შესრულება",
+      "date": "2026-01-15",
+      "metricType": "actual",
+      "url": "https://khashuri.gov.ge/files/uploads/შესრულება 12 თვე -mm Copy - Copy.xlsx",
+      "coverageNoteKa": "საბაზისო წელი: 45,332,555.94 ₾ ფაქტი (0.00 ₾ სხვაობა MoF და Fiscal.ge-სთან).",
+      "status": "ok"
+    },
+    {
+      "id": "reg_sk_d16",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს დადგენილებები №38, №6, №15, №16, №17",
+      "date": "2026-12-17",
+      "metricType": "plan",
+      "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N16.pdf",
+      "coverageNoteKa": "2026 წლის ბიუჯეტის სრული ევოლუცია და №16 საბოლოო გეგმა (69.82 მლნ ₾). ათას ლარში.",
+      "status": "ok"
+    },
+    {
+      "id": "reg_sk_staff",
+      "portal": "khashuri.org.ge",
+      "title": "საშტატო ნუსხა და სარგოები (D-N1, D-N3, D-N8, D-N11)",
+      "date": "2026-06-04",
+      "metricType": "norm",
+      "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N11.pdf",
+      "coverageNoteKa": "მერია: 125 შტატი (ივნისიდან, იანვარში 128); საკრებულო: 24 შტატი.",
+      "status": "ok"
+    },
+    {
+      "id": "reg_ch_nnle",
+      "portal": "khashuri.gov.ge",
+      "title": "ა(ა)იპ-ებისა და შპს-ების 2026 გეგმები",
+      "date": "2025-12-10",
+      "metricType": "plan",
+      "url": "https://khashuri.gov.ge/municipaluri-programebi/biujeti-2026/436-biujeti-2026.html",
+      "coverageNoteKa": "16 ა(ა)იპ და 2 შპს. აღმოჩენილია B16 ფორმულის შეცდომა (−2.13 მლნ ₾).",
+      "status": "partial"
+    },
+    {
+      "id": "reg_ch_village",
+      "portal": "khashuri.gov.ge",
+      "title": "სოფლის მხარდაჭერის პროგრამა 2026 (77 სოფელი)",
+      "date": "2026-02-15",
+      "metricType": "plan",
+      "url": "https://khashuri.gov.ge/files/uploads/სოფლის მხარდაჭერის პროგრამა_2026_საპროექტო წინადადებები.pdf",
+      "coverageNoteKa": "სრული 77-სოფლიანი სია (904,000 ₾ გრანტი, 02 06 პროგრამა: 2.80 მლნ ₾ გეგმა).",
+      "status": "ok"
+    },
+    {
+      "id": "reg_ch_mayor",
+      "portal": "khashuri.gov.ge",
+      "title": "მერის 2026 წლის ანგარიში",
+      "date": "2026-10-29",
+      "metricType": "actual",
+      "url": "https://khashuri.gov.ge/files/uploads/მერის ანგარიში_2026.pdf",
+      "coverageNoteKa": "9 თვის შეჯამება; შეიცავს „+47%“ არითმეტიკულ შეცდომას (ფაქტი: +88.64%).",
+      "status": "partial"
+    },
+    {
+      "id": "reg_tr_p11_10",
+      "portal": "treasury.ge",
+      "title": "სახაზინო ტრანსფერები (p09_10, p10_10, p11_10)",
+      "date": "2026-12-01",
+      "metricType": "actual",
+      "url": "https://treasury.ge/files/ShowFiles?id=f67fcd19-8dad-44ed-9b9a-1c47171ef6d2",
+      "coverageNoteKa": "შიდა ქართლისა და ქვეყნის მასშტაბით შედარებითი ათვისება.",
+      "status": "ok"
+    },
+    {
+      "id": "reg_tr_p11_14",
+      "portal": "treasury.ge",
+      "title": "დონორთა პროექტები — ფორმა №E12 (p11_14.pdf)",
+      "date": "2026-12-01",
+      "metricType": "actual",
+      "url": "https://treasury.ge/files/ShowFiles?id=eccd1d3b-3d1d-4913-ab18-f99ab5acd828",
+      "coverageNoteKa": "AFD/EU წყალი და კანალიზაცია (35.37 / 42.52 მლნ ₾) — ბიუჯეტის გარეთ.",
+      "status": "ok"
+    },
+    {
+      "id": "reg_mof",
+      "portal": "mof.ge",
+      "title": "ფინანსთა სამინისტრო — 46. ხაშური (2016–2026)",
+      "date": "2026-10-27",
+      "metricType": "actual",
+      "url": "https://www.mof.ge/ka/fl/avtonomiuri_respublikebis_da_munitsipalitetebis_biujeti",
+      "coverageNoteKa": "10-წლიანი ისტორიული რიგი. ზედა სტრიქონებს აკლია ერთეულის მითითება (ათასი ₾).",
+      "status": "partial"
+    },
+    {
+      "id": "reg_fiscal",
+      "portal": "fiscal.ge",
+      "title": "Fiscal.ge — ხაშურის 2025 წლის პროფილი",
+      "date": "2026-12-25",
+      "metricType": "actual",
+      "url": "https://fiscal.ge/explorer/municipalities/khashuri",
+      "coverageNoteKa": "2025 წლის ფაქტი ზუსტად ემთხვევა ხაზინას (45.33 მლნ ₾); 2026 ჯერ არ არის.",
+      "status": "partial"
+    },
+    {
+      "id": "reg_spa_tm",
+      "portal": "tenders.procurement.gov.ge / tendermonitor.ge",
+      "title": "2026 წლის შესყიდვები (NAT/SPA/CMR/SMP)",
+      "date": "2026-12-25",
+      "metricType": "contract",
+      "url": "https://tenders.procurement.gov.ge/public/",
+      "coverageNoteKa": "803 ჩანაწერი (692 კონტრაქტი = 36.86 მლნ ₾; 34 SMP ცალკე). 23–25 დეკ. CMR შეფერხება.",
+      "status": "partial"
+    },
+    {
+      "id": "reg_qartli",
+      "portal": "qartli.ge / transparency.ge",
+      "title": "მედია და დამკვირვებელი ორგანიზაციები (2026)",
+      "date": "2026-12-12",
+      "metricType": "risk",
+      "url": "http://www.qartli.ge/ge/akhali-ambebi/article/23633-khashuris-meriam-teqnika-sakrebulos-tsevris-kompaniisgan-iqirava",
+      "coverageNoteKa": "სოფლის პროგრამა, New Holding + (48,427.20 ₾), TI Georgia ინტერესთა კონფლიქტის შეტყობინება.",
+      "status": "ok"
+    },
+    {
+      "id": "reg_ch_proactive",
+      "portal": "khashuri.gov.ge",
+      "title": "მერიის საჯარო ინფორმაციის გვერდი",
+      "date": "2026-12-25",
+      "metricType": "audit",
+      "url": "https://khashuri.gov.ge/sajaro-informacia1",
+      "coverageNoteKa": "სრულიად ცარიელია — 0 ფაილი 2026 წლისთვის.",
+      "status": "empty"
+    },
+    {
+      "id": "reg_sk_proactive",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს საჯარო ინფორმაციის გვერდი",
+      "date": "2026-12-25",
+      "metricType": "audit",
+      "url": "https://khashuri.org.ge/ge/საჯარო-ინფორმაცია",
+      "coverageNoteKa": "მხოლოდ 2022–2025 წლების ფაილებია; 2026 წლის ფაქტობრივი არ დევს.",
+      "status": "empty"
+    },
+    {
+      "id": "reg_sk_orders",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს 2026 წლის განკარგულებები",
+      "date": "2026-08-06",
+      "metricType": "audit",
+      "url": "https://khashuri.org.ge/ge/განკარგულებები/606-განკარგულებები-2026",
+      "coverageNoteKa": "6 აგვისტოს შემდეგ (4.5+ თვე) არცერთი განკარგულება არ ატვირთულა.",
+      "status": "partial"
+    },
+    {
+      "id": "reg_sao",
+      "portal": "budgetmonitor.ge / sao.ge",
+      "title": "სახელმწიფო აუდიტის სამსახური",
+      "date": "2026-12-25",
+      "metricType": "audit",
+      "url": "https://budgetmonitor.ge/ka/municipality",
+      "coverageNoteKa": "ხაშურის აუდიტის ანგარიშები მხოლოდ 2015–2016 წლებით შემოიფარგლება.",
+      "status": "empty"
+    },
+    {
+      "id": "reg_matsne",
+      "portal": "matsne.gov.ge",
+      "title": "საქართველოს საკანონმდებლო მაცნე",
+      "date": "2025-12-18",
+      "metricType": "plan",
+      "url": "https://matsne.gov.ge/ka/document/view/6710435",
+      "coverageNoteKa": "WAF ბლოკი (Access Denied) — გამოყენებულია საკრებულოს PDF ორიგინალები.",
+      "status": "blocked"
+    },
+    {
+      "id": "reg_foi",
+      "portal": "askgov.ge / opendata.ge",
+      "title": "FOI და ღია მონაცემების პორტალები",
+      "date": "2026-12-25",
+      "metricType": "audit",
+      "url": "https://askgov.ge/",
+      "coverageNoteKa": "askgov.ge HTTP 500; opendata.ge ConnectTimeout; mozaikanews.ge 410/SSL EOF.",
+      "status": "blocked"
+    }
+  ]
+}
