@@ -5,12 +5,14 @@ import {
   MapPin,
   Scale,
   ShieldCheck,
+  Wallet,
 } from 'lucide-react';
 
 export type ScannerTab =
   | 'overview'
   | 'budget'
   | 'procurements'
+  | 'salaries'
   | 'villages'
   | 'transparency';
 
@@ -22,10 +24,11 @@ export interface NavTabItem {
 
 export const NAV_TABS: NavTabItem[] = [
   { id: 'overview', label: 'მიმოხილვა', Icon: LayoutDashboard },
-  { id: 'budget', label: 'ბიუჯეტი და ხარჯები', Icon: Scale },
+  { id: 'budget', label: 'ბიუჯეტი', Icon: Scale },
   { id: 'procurements', label: 'შესყიდვები', Icon: FileCheck2 },
+  { id: 'salaries', label: 'ხელფასები', Icon: Wallet },
   { id: 'villages', label: 'ჩემი სოფელი', Icon: MapPin },
-  { id: 'transparency', label: 'გამჭვირვალობა და წყაროები', Icon: ShieldCheck },
+  { id: 'transparency', label: 'გამჭვირვალობა', Icon: ShieldCheck },
 ];
 
 export interface LayoutProps {
@@ -87,7 +90,7 @@ export function Layout({
         </div>
       </header>
 
-      {/* Sticky 5-tab navigation */}
+      {/* Sticky 6-tab navigation */}
       <nav
         aria-label="მთავარი ნავიგაცია"
         className="sticky top-0 z-40 bg-surface/95 border-b border-hairline"

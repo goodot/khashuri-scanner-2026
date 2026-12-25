@@ -496,6 +496,69 @@ def main() -> None:
             "metricType": "plan",
             "url": "https://matsne.gov.ge/ka/document/view/6710435",
         },
+        "khashuri_gov_leadership": {
+            "id": "khashuri_gov_leadership",
+            "portal": "khashuri.gov.ge",
+            "title": "ხაშურის მუნიციპალიტეტის მერია — ხელმძღვანელობა (მერი, მოადგილეები, სამსახურები)",
+            "date": "2026-12-25",
+            "metricType": "norm",
+            "url": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/meri",
+            "localRef": "sources/officials/gov_meri.html",
+        },
+        "khashuri_org_leadership": {
+            "id": "khashuri_org_leadership",
+            "portal": "khashuri.org.ge",
+            "title": "ხაშურის მუნიციპალიტეტის საკრებულო — თანამდებობის პირები და აპარატი",
+            "date": "2026-12-25",
+            "metricType": "norm",
+            "url": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+            "localRef": "sources/officials/org_tanamdebobis_pirebi.html",
+        },
+        "decl_acb_portal": {
+            "id": "decl_acb_portal",
+            "portal": "declaration.sao.ge / declaration.acb.gov.ge",
+            "title": "თანამდებობის პირთა ქონებრივი მდგომარეობის დეკლარაციების პორტალი",
+            "date": "2026-12-25",
+            "metricType": "actual",
+            "url": "https://declaration.sao.ge/",
+            "localRef": "sources/officials/decl_api_all_matched.json",
+        },
+        "sk_d3": {
+            "id": "sk_d3",
+            "portal": "khashuri.org.ge",
+            "title": "საკრებულოს დადგენილება №3 — საკრებულოს საშტატო ნუსხა და თანამდებობრივი სარგოები (24 შტატი)",
+            "date": "2026-01-08",
+            "metricType": "norm",
+            "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N3.pdf",
+            "localRef": "sources/sakrebulo/decrees/2026_D-N3.pdf",
+        },
+        "sk_d11": {
+            "id": "sk_d11",
+            "portal": "khashuri.org.ge",
+            "title": "საკრებულოს დადგენილება №11 — მერიის საშტატო ნუსხა და თანამდებობრივი სარგოები (125 შტატი)",
+            "date": "2026-06-04",
+            "metricType": "norm",
+            "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N11.pdf",
+            "localRef": "sources/sakrebulo/decrees/2026_D-N11.pdf",
+        },
+        "sk_d8": {
+            "id": "sk_d8",
+            "portal": "khashuri.org.ge",
+            "title": "საკრებულოს დადგენილება №8 — საკრებულოს არათანამდებობის წევრთა ხარჯების ანაზღაურების ზღვარი (800 ₾/თვე)",
+            "date": "2026-02-20",
+            "metricType": "norm",
+            "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N8.pdf",
+            "localRef": "sources/sakrebulo/decrees/2026_D-N8.pdf",
+        },
+        "sk_hist_salary": {
+            "id": "sk_hist_salary",
+            "portal": "khashuri.org.ge",
+            "title": "საკრებულოს ხელფასები, ჯილდოები და დანამატები (2022–2025 წწ. ფაქტი)",
+            "date": "2026-12-25",
+            "metricType": "actual",
+            "url": "https://khashuri.org.ge/images/2026/files/xelfasebi.pdf",
+            "localRef": "sources/sakrebulo/proactive/xelfasebi.pdf",
+        },
     }
 
     # ── 2. Exact Headline Values ──
@@ -999,6 +1062,614 @@ def main() -> None:
         "reserveSourceId": "ch_11m",
     }
 
+    # ── 12b. Named Officials, Gross/Net Statutory Salaries, Asset Declarations & 2022-2025 Bonuses ──
+    def net_pension(gross: float) -> float:
+        return round(gross * 0.784, 2)
+
+    def net_no_pension(gross: float) -> float:
+        return round(gross * 0.80, 2)
+
+    def decl_url(did: int) -> str:
+        return f"https://declaration.sao.ge/Home/DownloadPdf/{did}"
+
+    def make_official(
+        oid: str,
+        name_ka: str,
+        role_ka: str,
+        org_type: str,
+        gross: float | None,
+        profile_url: str,
+        decree_source_id: str | None = None,
+        declaration: dict[str, Any] | None = None,
+    ) -> dict[str, Any]:
+        rec: dict[str, Any] = {
+            "id": oid,
+            "nameKa": name_ka,
+            "roleKa": role_ka,
+            "orgType": org_type,
+            "monthlyGrossGel": float(gross) if gross is not None else None,
+            "monthlyNetPensionGel": net_pension(float(gross)) if gross is not None else None,
+            "monthlyNetNoPensionGel": net_no_pension(float(gross)) if gross is not None else None,
+            "profileUrl": profile_url,
+        }
+        if decree_source_id:
+            rec["decreeSourceId"] = decree_source_id
+        if declaration:
+            rec["declaration"] = declaration
+        return rec
+
+    gov_services_url = "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi"
+    gov_admin_url = "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi"
+    gov_nnle_url = "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+    org_off_url = "https://khashuri.org.ge/ge/თანამდებობის-პირები"
+    org_app_url = "https://khashuri.org.ge/ge/აპარატი"
+
+    officials: list[dict[str, Any]] = [
+        # City Hall Executive & Department Heads (D-N11)
+        make_official(
+            "ch_mayor", "პაატა ჩადუნელი", "ხაშურის მუნიციპალიტეტის მერი", "city_hall",
+            7360, "https://khashuri.gov.ge/adgilobrivi-xelisufleba/meri", "sk_d11",
+            {
+                "date": "2025-12-25",
+                "periodKa": "01.01.2024–31.12.2024 (წინა კალენდარული წელი)",
+                "annualRemunerationGel": None,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #167663 (ჩაბარებულია თანამდებობის დაკავებისას): 2024 წელს მერიის ანაზღაურება არ ფიქსირდება (მხოლოდ კერძო სექტორი: შპს დეილი — 66,600.71 ₾, შპს მატრიცა — 15,893.93 ₾, სს ნიკორა ტრეიდი — 10,050.00 ₾ ხელზე).",
+                "url": decl_url(167663),
+            },
+        ),
+        make_official(
+            "ch_first_deputy", "მაია ხაჩიძე", "მერის პირველი მოადგილე", "city_hall",
+            5600, "https://khashuri.gov.ge/adgilobrivi-xelisufleba/pirveli-moadgile", "sk_d11",
+            {
+                "date": "2026-01-20",
+                "periodKa": "17.11.2025–31.12.2025 (არასრული წელი, ხელზე)",
+                "annualRemunerationGel": 6162.66,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #169354: ასახავს 2025 წლის ნოემბერ-დეკემბერში მიღებულ წმინდა (ხელზე) თანხას; ცალკე პრემია/დანამატის სტრიქონი არ არის გამოყოფილი.",
+                "url": decl_url(169354),
+            },
+        ),
+        make_official(
+            "ch_deputy", "გიორგი პაპიაშვილი", "მერის მოადგილე", "city_hall",
+            5120, "https://khashuri.gov.ge/adgilobrivi-xelisufleba/moadgile", "sk_d11",
+            {
+                "date": "2026-08-20",
+                "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+                "annualRemunerationGel": 51704.87,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #173597: წმინდა (ხელზე) წლიური ანაზღაურება ხაშურის მუნიციპალიტეტიდან 2025 წელს (მოიცავს პირველი მოადგილის/მოადგილის პერიოდს); პრემია/დანამატი ცალკე არ იყოფა.",
+                "url": decl_url(173597),
+            },
+        ),
+        make_official(
+            "ch_dept_admin", "დავით კიკნაძე", "ადმინისტრაციული სამსახურის ხელმძღვანელი", "city_hall",
+            3200, gov_services_url, "sk_d11",
+            {
+                "date": "2026-09-23",
+                "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+                "annualRemunerationGel": 26527.64,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #174194: 2025 წლის წმინდა (ხელზე) ანაზღაურება ხაშურის მუნიციპალიტეტიდან; ცალკე პრემია/დანამატი არ არის გამოყოფილი.",
+                "url": decl_url(174194),
+            },
+        ),
+        make_official(
+            "ch_dept_finance", "ლელა მაჭარაშვილი", "საფინანსო-საბიუჯეტო სამსახურის ხელმძღვანელი", "city_hall",
+            3200, gov_services_url, "sk_d11",
+            {
+                "date": "2025-12-29",
+                "periodKa": "01.01.2024–31.12.2024 (ხელზე)",
+                "annualRemunerationGel": 26022.90,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #166536: ბოლო ხელმისაწვდომი დეკლარაცია ასახავს 2024 წლის წმინდა (ხელზე) ანაზღაურებას; 2026 წლის დეკლარაცია ჯერ არ იძებნება.",
+                "url": decl_url(166536),
+            },
+        ),
+        make_official(
+            "ch_dept_legal", "დავით ღვალაძე", "იურიდიული უზრუნველყოფის სამსახურის ხელმძღვანელი", "city_hall",
+            3200, gov_services_url, "sk_d11",
+            {
+                "date": "2026-04-28",
+                "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+                "annualRemunerationGel": 27274.66,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #170795: 2025 წლის განმავლობაში მიღებული წმინდა (ხელზე) ანაზღაურება; ცალკე პრემია/დანამატი არ არის გამოყოფილი.",
+                "url": decl_url(170795),
+            },
+        ),
+        make_official(
+            "ch_dept_supervision", "შოთა კუჭაიძე", "ზედამხედველობის სამსახურის ხელმძღვანელი", "city_hall",
+            3200, gov_services_url, "sk_d11",
+            {
+                "date": "2026-09-25",
+                "periodKa": "01.12.2025–31.12.2025 (დეკლარაციაში მითითებული თარიღი — სავარაუდო ტექნიკური უზუსტობა)",
+                "annualRemunerationGel": 26660.25,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #174554: თანხა 26,660.25 ₾ ზუსტად ემთხვევა სხვა სამსახურის უფროსების (ცერცვაძე, ლალიაშვილი) სრული 2025 წლის წმინდა ანაზღაურებას, თუმცა ფორმაში მითითებულია 01.12–31.12.2025 (გადამოწმებულია PDF-ით).",
+                "url": decl_url(174554),
+            },
+        ),
+        make_official(
+            "ch_dept_economy", "სერგო ლალიაშვილი", "ეკონომიკური განვითარების სამსახურის ხელმძღვანელი", "city_hall",
+            3200, gov_services_url, "sk_d11",
+            {
+                "date": "2026-09-29",
+                "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+                "annualRemunerationGel": 26660.25,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #174430: 2025 წლის წმინდა (ხელზე) ანაზღაურება ხაშურის მუნიციპალიტეტიდან; ცალკე პრემია/დანამატი არ არის გამოყოფილი.",
+                "url": decl_url(174430),
+            },
+        ),
+        make_official(
+            "ch_dept_infra", "ვეფხია ბლიაძე", "ინფრასტრუქტურის განვითარების და კეთილმოწყობის სამსახურის ხელმძღვანელი (მ/შ)", "city_hall",
+            3200, gov_services_url, "sk_d11",
+            {
+                "date": "2026-05-21",
+                "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+                "annualRemunerationGel": 22753.98,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #171720: 2025 წლის მუნიციპალური ანაზღაურების ორი სტრიქონის ჯამი (22,233.82 ₾ + 520.16 ₾ ხელზე).",
+                "url": decl_url(171720),
+            },
+        ),
+        make_official(
+            "ch_dept_health", "გიორგი ცერცვაძე", "ჯანმრთელობის დაცვისა და სოციალური უზრუნველყოფის სამსახურის ხელმძღვანელი", "city_hall",
+            3200, gov_services_url, "sk_d11",
+            {
+                "date": "2026-09-28",
+                "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+                "annualRemunerationGel": 26660.25,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #174555: 2025 წლის წმინდა (ხელზე) ანაზღაურება ხაშურის მუნიციპალიტეტიდან; ცალკე პრემია/დანამატი არ არის გამოყოფილი.",
+                "url": decl_url(174555),
+            },
+        ),
+        make_official(
+            "ch_dept_culture", "კონსტანტინე ფრუიძე", "განათლების, კულტურის და სპორტის სამსახურის ხელმძღვანელი", "city_hall",
+            3200, gov_services_url, "sk_d11",
+            {
+                "date": "2025-11-28",
+                "periodKa": "01.01.2024–31.12.2024 (ხელზე)",
+                "annualRemunerationGel": 24375.89,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #166270: ბოლო ხელმისაწვდომი დეკლარაცია ასახავს 2024 წლის წმინდა (ხელზე) ანაზღაურებას (ოჯახის წევრის შემოსავალი გამორიცხულია).",
+                "url": decl_url(166270),
+            },
+        ),
+        make_official(
+            "ch_dept_audit", "თამაზ ლომიძე", "შიდა აუდიტის სამსახურის ხელმძღვანელი", "city_hall",
+            3200, gov_services_url, "sk_d11",
+            {
+                "date": "2026-09-15",
+                "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+                "annualRemunerationGel": 26289.32,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #174251: 2025 წლის წმინდა (ხელზე) ანაზღაურება შიდა აუდიტის სამსახურის უფროსის პოზიციაზე (ოჯახის წევრის მერიის სპეციალისტის შემოსავალი გამორიცხულია).",
+                "url": decl_url(174251),
+            },
+        ),
+        make_official("ch_dpo", "ლიკუნა ლალუაშვილი", "პერსონალურ მონაცემთა დაცვის ოფიცერი (რანგი III, III კატეგორიის უფროსი სპეციალისტი)", "city_hall", 1760, gov_services_url, "sk_d11"),
+        # 13 Territorial Unit Representatives (D-N11: 2,240 GEL/mo)
+        make_official("ch_rep_khashuri", "ნიკოლოზ კიკნაძე", "მერის წარმომადგენელი — ხაშურის ადმინისტრაციული ერთეული", "city_hall", 2240, gov_admin_url, "sk_d11"),
+        make_official("ch_rep_kvishkheti", "მალხაზ ღონღაძე", "მერის წარმომადგენელი — ქვიშხეთის ადმინისტრაციული ერთეული", "city_hall", 2240, gov_admin_url, "sk_d11"),
+        make_official("ch_rep_tskhramukha", "ზაზა გვილავა", "მერის წარმომადგენელი — ცხრამუხის ადმინისტრაციული ერთეული", "city_hall", 2240, gov_admin_url, "sk_d11"),
+        make_official("ch_rep_surami", "გრიგოლ ქურდაძე", "მერის წარმომადგენელი — დაბა სურამის ადმინისტრაციული ერთეული", "city_hall", 2240, gov_admin_url, "sk_d11"),
+        make_official("ch_rep_khtsisi", "კოტე დავითაძე", "მერის წარმომადგენელი — ხცისის ადმინისტრაციული ერთეული", "city_hall", 2240, gov_admin_url, "sk_d11"),
+        make_official("ch_rep_tsromi", "გურამ ბერაძე", "მერის წარმომადგენელი — წრომის ადმინისტრაციული ერთეული", "city_hall", 2240, gov_admin_url, "sk_d11"),
+        make_official("ch_rep_tsaghvli", "გიორგი კილაძე", "მერის წარმომადგენელი — წაღვლის ადმინისტრაციული ერთეული", "city_hall", 2240, gov_admin_url, "sk_d11"),
+        make_official("ch_rep_osiauri", "ვაჟა ენჯიბაძე", "მერის წარმომადგენელი — ოსიაურის ადმინისტრაციული ერთეული", "city_hall", 2240, gov_admin_url, "sk_d11"),
+        make_official("ch_rep_tsotskhnara", "ჯოტო ლაბაძე", "მერის წარმომადგენელი — ცოცხნარის ადმინისტრაციული ერთეული", "city_hall", 2240, gov_admin_url, "sk_d11"),
+        make_official("ch_rep_ali", "იაგო ქიტიაშვილი", "მერის წარმომადგენელი — ალის ადმინისტრაციული ერთეული", "city_hall", 2240, gov_admin_url, "sk_d11"),
+        make_official("ch_rep_gomi", "გენადი გელაშვილი", "მერის წარმომადგენელი — გომის ადმინისტრაციული ერთეული", "city_hall", 2240, gov_admin_url, "sk_d11"),
+        make_official("ch_rep_plevi", "როინ ცხოვრებაძე", "მერის წარმომადგენელი — ფლევის ადმინისტრაციული ერთეული", "city_hall", 2240, gov_admin_url, "sk_d11"),
+        make_official("ch_rep_khalebi", "მურმან გოგალაძე", "მერის წარმომადგენელი (ფუნქციების განმახორციელებელი) — ხალების ადმინისტრაციული ერთეული", "city_hall", 2240, gov_admin_url, "sk_d11"),
+
+        # Sakrebulo — ALL 24 of 24 salaried positions (D-N3)
+        make_official(
+            "sk_chair", "ნინო ლიპარტელიანი", "საკრებულოს თავმჯდომარე", "sakrebulo",
+            6560, org_off_url, "sk_d3",
+            {
+                "date": "2026-01-16",
+                "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+                "annualRemunerationGel": 57465.60,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #167044: 2025 წლის წმინდა (ხელზე) მუნიციპალური ანაზღაურება (დამატებით აკადემიური შემოსავალი გორის სახელმწიფო უნივერსიტეტიდან: 12,792.00 ₾ ხელზე).",
+                "url": decl_url(167044),
+            },
+        ),
+        make_official(
+            "sk_first_deputy", "ცოტნე ნოზაძე", "საკრებულოს თავმჯდომარის პირველი მოადგილე", "sakrebulo",
+            4960, org_off_url, "sk_d3",
+            {
+                "date": "2026-01-09",
+                "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+                "annualRemunerationGel": 39016.22,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #166959: 2025 წლის წმინდა (ხელზე) ანაზღაურება საკრებულოს თავმჯდომარის მოადგილის თანამდებობაზე.",
+                "url": decl_url(166959),
+            },
+        ),
+        make_official(
+            "sk_deputy_1", "ლაშა ლურსმანაშვილი", "საკრებულოს თავმჯდომარის მოადგილე", "sakrebulo",
+            4320, org_off_url, "sk_d3",
+            {
+                "date": "2025-12-03",
+                "periodKa": "თანამდებობის დაკავების საწყისი დეკლარაცია",
+                "annualRemunerationGel": None,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #169295: დეკლარანტს ანაზღაურებადი სამუშაოს სტრიქონი არ ჰქონდა მითითებული.",
+                "url": decl_url(169295),
+            },
+        ),
+        make_official(
+            "sk_deputy_2", "მერაბ ცხოვრებაძე", "საკრებულოს თავმჯდომარის მოადგილე", "sakrebulo",
+            4320, org_off_url, "sk_d3",
+            {
+                "date": "2025-10-27",
+                "periodKa": "01.01.2024–31.12.2024 (ხელზე, წინა პოზიცია)",
+                "annualRemunerationGel": 25663.68,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #165735: 2024 წლის წმინდა (ხელზე) ანაზღაურება ფრაქცია „ქართული ოცნება-დემოკრატიული საქართველოს“ თავმჯდომარის პოზიციაზე.",
+                "url": decl_url(165735),
+            },
+        ),
+        make_official(
+            "sk_comm_mandate", "ვაჟა ხარშილაძე", "სამანდატო, საპროცედურო საკითხთა და ეთიკის კომისიის თავმჯდომარე", "sakrebulo",
+            3520, org_off_url, "sk_d3",
+            {
+                "date": "2025-12-17",
+                "periodKa": "თანამდებობის დაკავების საწყისი დეკლარაცია",
+                "annualRemunerationGel": None,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #169296: ანაზღაურებადი სამუშაოს სტრიქონი არ ფიქსირდება.",
+                "url": decl_url(169296),
+            },
+        ),
+        make_official(
+            "sk_comm_finance", "ზვიად ქურდაძე", "საფინანსო-საბიუჯეტო კომისიის თავმჯდომარე", "sakrebulo",
+            3520, org_off_url, "sk_d3",
+            {
+                "date": "2026-01-28",
+                "periodKa": "01.01.2025–31.12.2025 (არასრული, ხელზე)",
+                "annualRemunerationGel": 14227.65,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #169309: იანვარ-თებერვალში მერის პირველი მოადგილის ხელფასი — 8,816.81 ₾, ნოემბერ-დეკემბერში კომისიის თავმჯდომარის ხელფასი — 5,410.84 ₾ (ხელზე).",
+                "url": decl_url(169309),
+            },
+        ),
+        make_official(
+            "sk_comm_infra", "მიხეილ ჯანაშვილი", "სივრცით–ტერიტორიული დაგეგმარების და ინფრასტრუქტურის კომისიის თავმჯდომარე", "sakrebulo",
+            3520, org_off_url, "sk_d3",
+            {
+                "date": "2026-02-27",
+                "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+                "annualRemunerationGel": 30989.39,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #168433: 2025 წლის წმინდა (ხელზე) ანაზღაურება კომისიის თავმჯდომარის თანამდებობაზე.",
+                "url": decl_url(168433),
+            },
+        ),
+        make_official(
+            "sk_comm_property", "ზაზა სხილაძე", "ქონების მართვისა და ბუნებრივი რესურსების საკითხების კომისიის თავმჯდომარე", "sakrebulo",
+            3520, org_off_url, "sk_d3",
+            {
+                "date": "2026-01-23",
+                "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+                "annualRemunerationGel": 30989.39,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #167429: 2025 წლის წმინდა (ხელზე) ანაზღაურება კომისიის თავმჯდომარის თანამდებობაზე.",
+                "url": decl_url(167429),
+            },
+        ),
+        make_official(
+            "sk_comm_social", "არჩილ ჩაჩანიძე", "სოციალურ საკითხთა კომისიის თავმჯდომარე", "sakrebulo",
+            3520, org_off_url, "sk_d3",
+            {
+                "date": "2025-12-25",
+                "periodKa": "01.01.2024–31.12.2024 (წინა კერძო/სახ. კომპანია)",
+                "annualRemunerationGel": None,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #169301: 2024 წელს მუნიციპალური ანაზღაურება არ ჰქონია (შპს გაერთიანებული წყალმომარაგების კომპანია — 11,887.17 ₾ ხელზე).",
+                "url": decl_url(169301),
+            },
+        ),
+        make_official(
+            "sk_frac_gd_chair", "ირაკლი ჩადუნელი", "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარე", "sakrebulo",
+            3200, org_off_url, "sk_d3",
+            {
+                "date": "2025-12-12",
+                "periodKa": "01.01.2024–31.12.2024 (ხელზე, წინა პოზიცია)",
+                "annualRemunerationGel": 15136.94,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #169302: 2024 წლის წმინდა (ხელზე) მუნიციპალური ანაზღაურება სპეციალისტის პოზიციაზე.",
+                "url": decl_url(169302),
+            },
+        ),
+        make_official(
+            "sk_frac_pp_chair", "მიხეილ ტალახაძე", "ფრაქცია „ხალხის ძალის“ თავმჯდომარე", "sakrebulo",
+            3200, org_off_url, "sk_d3",
+            {
+                "date": "2025-12-23",
+                "periodKa": "01.01.2024–31.12.2024 (წინა კერძო სექტორი)",
+                "annualRemunerationGel": None,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #169298: 2024 წელს მუნიციპალური ანაზღაურება არ ფიქსირდება (შპს სტოუნ 2023 — 2,871.43 ₾ ხელზე).",
+                "url": decl_url(169298),
+            },
+        ),
+        make_official(
+            "sk_frac_gd_dep1", "ზურაბ დაბრუნდაშვილი", "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე", "sakrebulo",
+            2560, org_off_url, "sk_d3",
+            {
+                "date": "2025-12-17",
+                "periodKa": "01.01.2024–31.12.2024 (ხელზე, წინა პოზიცია)",
+                "annualRemunerationGel": 18013.39,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #169299: 2024 წლის წმინდა (ხელზე) ანაზღაურება მერის წარმომადგენლის თანამდებობაზე.",
+                "url": decl_url(169299),
+            },
+        ),
+        make_official(
+            "sk_frac_gd_dep2", "ალექსი ნოზაძე", "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე", "sakrebulo",
+            2560, org_off_url, "sk_d3",
+            {
+                "date": "2026-02-05",
+                "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+                "annualRemunerationGel": 22425.60,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #168379: 2025 წლის წმინდა (ხელზე) ანაზღაურება ფრაქციის თავმჯდომარის მოადგილის პოზიციაზე.",
+                "url": decl_url(168379),
+            },
+        ),
+        make_official(
+            "sk_frac_gd_dep3", "ვაჟა ლომიძე", "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე", "sakrebulo",
+            2560, org_off_url, "sk_d3",
+            {
+                "date": "2025-12-18",
+                "periodKa": "01.01.2024–31.12.2024 (ხელზე, წინა პოზიცია)",
+                "annualRemunerationGel": 17917.60,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #169305: 2024 წლის მერის წარმომადგენლის ორი სტრიქონის ჯამი (17,336.80 ₾ + 580.80 ₾ ხელზე).",
+                "url": decl_url(169305),
+            },
+        ),
+        make_official(
+            "sk_frac_gd_dep4", "გიორგი მაჭარაშვილი", "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე", "sakrebulo",
+            2560, org_off_url, "sk_d3",
+            {
+                "date": "2025-12-18",
+                "periodKa": "01.01.2024–31.12.2024 (ხელზე, წინა პოზიცია)",
+                "annualRemunerationGel": 12664.83,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #169304: 2024 წლის მუნიციპალური ანაზღაურება შრომის უსაფრთხოების შტატგარეშე სპეციალისტის პოზიციაზე.",
+                "url": decl_url(169304),
+            },
+        ),
+        make_official(
+            "sk_frac_gd_dep5", "თორნიკე მოსიაშვილი", "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე", "sakrebulo",
+            2560, org_off_url, "sk_d3",
+            {
+                "date": "2025-12-19",
+                "periodKa": "თანამდებობის დაკავების საწყისი დეკლარაცია",
+                "annualRemunerationGel": None,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #169303: ანაზღაურებადი სამუშაოს სტრიქონი არ ფიქსირდება.",
+                "url": decl_url(169303),
+            },
+        ),
+        make_official(
+            "sk_frac_gd_dep6", "ნანა ცხოვრებაძე", "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე", "sakrebulo",
+            2560, org_off_url, "sk_d3",
+            {
+                "date": "2025-12-17",
+                "periodKa": "01.01.2024–31.12.2024 (წინა კერძო სექტორი)",
+                "annualRemunerationGel": None,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #169300: 2024 წელს მუნიციპალური ანაზღაურება არ ფიქსირდება (შპს ფუდმარტი — 15,961.08 ₾, ცესკო — 312.00 ₾ ხელზე).",
+                "url": decl_url(169300),
+            },
+        ),
+        make_official(
+            "sk_frac_pp_dep", "დავით ტაბატაძე", "ფრაქცია „ხალხის ძალის“ თავმჯდომარის მოადგილე", "sakrebulo",
+            2560, org_off_url, "sk_d3",
+            {
+                "date": "2025-12-10",
+                "periodKa": "2024 წელი (უცხოეთში მიღებული შემოსავალი)",
+                "annualRemunerationGel": None,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #169297: 2024 წელს მუნიციპალური ანაზღაურება არ ფიქსირდება (მხოლოდ უცხოეთის შრომითი შემოსავალი EUR-ში).",
+                "url": decl_url(169297),
+            },
+        ),
+        make_official(
+            "sk_app_head", "მარინე დიდებულიძე", "საკრებულოს აპარატის უფროსი", "sakrebulo",
+            3200, org_app_url, "sk_d3",
+            {
+                "date": "2026-02-10",
+                "periodKa": "01.01.2025–01.11.2025 (არასრული წელი, წინა პოზიცია)",
+                "annualRemunerationGel": 25578.55,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #169306: 2025 წლის იანვარ-ნოემბერში კომისიის თავმჯდომარის პოზიციაზე მიღებული წმინდა (ხელზე) ანაზღაურება.",
+                "url": decl_url(169306),
+            },
+        ),
+        make_official("sk_app_div", "ნანა ხუციშვილი", "ადამიანური რესურსების, სამართლებრივი და ტექნიკური უზრუნველყოფის განყოფილების უფროსი", "sakrebulo", 2560, org_app_url, "sk_d3"),
+        make_official("sk_app_spec1", "თეა ჯაფარაშვილი", "მესამე რანგის I კატეგორიის უფროსი სპეციალისტი (საჯარო ინფორმაციის ხელმისაწვდომობა)", "sakrebulo", 2080, org_app_url, "sk_d3"),
+        make_official("sk_app_spec2", "მურმან ცენგერაშვილი", "მესამე რანგის I კატეგორიის უფროსი სპეციალისტი (პროაქტიული გამოქვეყნება)", "sakrebulo", 2080, org_app_url, "sk_d3"),
+        make_official("sk_app_spec3", "ირინე გოგიტაური", "მესამე რანგის I კატეგორიის უფროსი სპეციალისტი (საზოგადოებასთან ურთიერთობა)", "sakrebulo", 2080, org_app_url, "sk_d3"),
+        make_official("sk_app_spec4", "ეკატერინე ტყეშელაშვილი", "მესამე რანგის I კატეგორიის უფროსი სპეციალისტი", "sakrebulo", 2080, org_app_url, "sk_d3"),
+
+        # 10 Named NNLE Directors (individual 2026 salaries not set by D-N11/D-N3 -> null)
+        make_official(
+            "nnle_khashurservice", "ზურაბ ნოზაძე", "დირექტორი — ა(ა)იპ „ხაშურსერვისი“ (ს/კ 443856908)", "nnle",
+            None, gov_nnle_url, None,
+            {
+                "date": "2025-10-29",
+                "periodKa": "01.01.2024–31.12.2024 (ხელზე)",
+                "annualRemunerationGel": 24934.57,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #165585: 2024 წლის წმინდა (ხელზე) ანაზღაურება ხაშურსერვისის დირექტორის პოზიციაზე (დამატებით შსს ძიუდოს კლუბის მწვრთნელი — 7,383.60 ₾).",
+                "url": decl_url(165585),
+            },
+        ),
+        make_official("nnle_water", "ნუგზარ ცხოვრებაძე", "დირექტორი — ა(ა)იპ „წყლისა და გამწვანების კომპანია“ (ს/კ 443872258)", "nnle", None, gov_nnle_url),
+        make_official("nnle_library", "კლარა გელაშვილი", "დირექტორი — ა(ა)იპ „ხაშურის მუნიციპალიტეტის ბიბლიოთეკა“ (ს/კ 243918098)", "nnle", None, gov_nnle_url),
+        make_official("nnle_music", "ლალი რუხაძე", "მმართველი — ა(ა)იპ „ხაშურის სამუსიკო სკოლების გაერთიანება“ (ს/კ 443864267)", "nnle", None, gov_nnle_url),
+        make_official("nnle_newspaper", "გიორგი გოგალაძე", "დირექტორი — ა(ა)იპ გაზეთი „ხაშურის მოამბე“ (ს/კ 443860984)", "nnle", None, gov_nnle_url),
+        make_official(
+            "nnle_health", "დავით ჩიქოვანი", "დირექტორი — ა(ა)იპ „საზოგადოებრივი ჯანდაცვის ცენტრი“ (ს/კ 443567141)", "nnle",
+            None, gov_nnle_url, None,
+            {
+                "date": "2026-03-10",
+                "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+                "annualRemunerationGel": 27279.68,
+                "currency": "GEL",
+                "noteKa": "დეკლარაცია #170223: 2025 წლის წმინდა (ხელზე) ანაზღაურება საზოგადოებრივი ჯანდაცვის ცენტრის დირექტორის თანამდებობაზე.",
+                "url": decl_url(170223),
+            },
+        ),
+        make_official("nnle_museum", "თამაზ ლაცაბიძე", "მმართველი — ა(ა)იპ „ხაშურის მუნიციპალიტეტის სამუზეუმო გაერთიანება“ (ს/კ 243918089)", "nnle", None, gov_nnle_url),
+        make_official("nnle_sport", "ივანე ხარაზიშვილი", "დირექტორი — ა(ა)იპ „ხაშურის კომპლექსური სასპორტო სკოლა“ (ს/კ 243916143)", "nnle", None, gov_nnle_url),
+        make_official("nnle_preschool", "მერი მეტრეველი", "დირექტორი — ა(ა)იპ „საბავშვო ბაღების გაერთიანება“ (ს/კ 443861750)", "nnle", None, gov_nnle_url),
+        make_official("nnle_culture", "გიორგი ბოლოკაძე", "დირექტორი — ა(ა)იპ „კულტურისა და ბავშვთა ცენტრი“ (ს/კ 243918070)", "nnle", None, gov_nnle_url),
+    ]
+
+    def ch_scale_row(title_ka: str, units: int | None, gross: float, note_ka: str | None = None) -> dict[str, Any]:
+        row: dict[str, Any] = {
+            "titleKa": title_ka,
+            "units": units,
+            "monthlyGrossGel": float(gross),
+            "monthlyNetPensionGel": net_pension(float(gross)),
+            "monthlyNetNoPensionGel": net_no_pension(float(gross)),
+            "sourceId": "sk_d11",
+        }
+        if note_ka:
+            row["noteKa"] = note_ka
+        return row
+
+    city_hall_scale = [
+        ch_scale_row("მერი", 1, 7360),
+        ch_scale_row("მერის პირველი მოადგილე", 1, 5600),
+        ch_scale_row("მერის მოადგილე", 1, 5120),
+        ch_scale_row("პირველადი სტრუქტურული ერთეულის ხელმძღვანელი (სამსახურის უფროსი)", 9, 3200),
+        ch_scale_row("მეორადი სტრუქტურული ერთეულის ხელმძღვანელი (განყოფილების უფროსი)", None, 2560, "D-N11-ის სტანდარტული სარგო განყოფილების უფროსისთვის"),
+        ch_scale_row("მერის წარმომადგენელი ადმინისტრაციულ ერთეულში", 13, 2240),
+        ch_scale_row("მესამე რანგის I კატეგორიის უფროსი სპეციალისტი", None, 2080),
+        ch_scale_row("მესამე რანგის II კატეგორიის უფროსი სპეციალისტი", None, 1920),
+        ch_scale_row("მესამე რანგის III კატეგორიის უფროსი სპეციალისტი", None, 1760),
+        ch_scale_row("ადმინისტრაციული ხელშეკრულებით სურამში / ხაშურში", 4, 1760, "2 + 2 ერთეული"),
+        ch_scale_row("სხვა ადმინისტრაციული ხელშეკრულებით დასაქმებულები", 14, 1440),
+    ]
+
+    d3_positions = sk["staffing_and_salary_norms_2026"]["sakrebulo_decree_3"]["positions"]
+    sakrebulo_scale = [
+        {
+            "titleKa": p["title_ka"],
+            "units": int(p["units"]),
+            "coeff": float(p["coeff"]) if p["coeff"] is not None else None,
+            "monthlyGrossGel": float(p["monthly_salary_gel"]),
+            "monthlyNetPensionGel": net_pension(float(p["monthly_salary_gel"])),
+            "monthlyNetNoPensionGel": net_no_pension(float(p["monthly_salary_gel"])),
+            "sourceId": "sk_d3",
+        }
+        for p in d3_positions
+    ]
+
+    nnle_avg_salaries = []
+    for e in ch["nnle_funding_2026"]["entities_and_programs"]:
+        sheet = e["sheet"]
+        display_name, _, _ = NNLE_META.get(sheet, (sheet, None, None))
+        sc = int(e["staff_count"] or 0)
+        wg = float(e["compensation"]["total_gel"] or 0.0)
+        avg_gross = round(wg / sc / 12.0, 2) if sc > 0 else None
+        nnle_avg_salaries.append(
+            {
+                "name": display_name,
+                "staffCount": sc,
+                "wagesGel": wg,
+                "avgMonthlyGrossGel": avg_gross,
+                "avgMonthlyNetPensionGel": net_pension(avg_gross) if avg_gross is not None else None,
+                "avgMonthlyNetNoPensionGel": net_no_pension(avg_gross) if avg_gross is not None else None,
+                "sourceId": "ch_nnle",
+            }
+        )
+    nnle_avg_salaries.sort(key=lambda x: (x["avgMonthlyGrossGel"] is None, -(x["avgMonthlyGrossGel"] or 0.0)))
+
+    hist_sk_years = sk["proactive_public_info_historical_baseline"]["sakrebulo_salaries_2022_2025"]["years"]
+    historical_sakrebulo = []
+    for yr_str in ("2022", "2023", "2024", "2025"):
+        yv = hist_sk_years[yr_str]
+        sal = float(yv["salary_total_gel"])
+        rew = float(yv["bonus_reward_gel"])
+        sup = float(yv["supplement_gel"])
+        historical_sakrebulo.append(
+            {
+                "year": int(yr_str),
+                "salaryGel": sal,
+                "rewardGel": rew,
+                "supplementGel": sup,
+                "totalGel": round(sal + rew + sup, 2),
+                "sourceId": "sk_hist_salary",
+            }
+        )
+
+    co_staff = ch["staffing_and_compensation_2026"]["central_organs"]
+    bonuses_status_ka = (
+        "2026 წლის ფაქტობრივი პრემიები და დანამატები არც მერიას და არც საკრებულოს არ გამოუქვეყნებიათ; "
+        "საკრებულოს პროაქტიული PDF (xelfasebi.pdf) მოიცავს მხოლოდ 2022–2025 წლებს, "
+        "მერიის /sajaro-informacia1 გვერდი კი ცარიელია."
+    )
+    salaries = {
+        "summary": {
+            "cityHall11mActualGel": float(co_staff["city_hall_compensation_11m_actual_gel"]),
+            "cityHall11mPlanGel": float(co_staff["city_hall_compensation_11m_plan_gel"]),
+            "sakrebulo11mActualGel": float(co_staff["sakrebulo_compensation_11m_actual_gel"]),
+            "sakrebulo11mPlanGel": float(co_staff["sakrebulo_compensation_11m_plan_gel"]),
+            "total11mActualGel": float(co_staff["actual_compensation_11m_gel"]),
+            "total11mPlanGel": float(co_staff["plan_compensation_11m_amended_gel"]),
+            "mayorMonthlyGrossGel": 7360.0,
+            "mayorMonthlyNetPensionGel": net_pension(7360.0),
+            "mayorMonthlyNetNoPensionGel": net_no_pension(7360.0),
+            "chairMonthlyGrossGel": 6560.0,
+            "chairMonthlyNetPensionGel": net_pension(6560.0),
+            "chairMonthlyNetNoPensionGel": net_no_pension(6560.0),
+            "totalSystemHeadcount": int(ch["staffing_and_compensation_2026"]["combined_system_headcount_2026"]),
+            "bonuses2026StatusKa": bonuses_status_ka,
+            "sourceId": "ch_11m",
+        },
+        "officials": officials,
+        "cityHallScale": city_hall_scale,
+        "sakrebuloScale": sakrebulo_scale,
+        "nnleAvgSalaries": nnle_avg_salaries,
+        "bonusesAndSupplements": {
+            "status2026Ka": bonuses_status_ka,
+            "cityHall2026Disclosed": False,
+            "sakrebulo2026Disclosed": False,
+            "cityHallGapSourceId": "ch_proactive",
+            "sakrebuloGapSourceId": "sk_proactive",
+            "declarationPortalSourceId": "decl_acb_portal",
+            "declarationBarrierNoteKa": (
+                "declaration.acb.gov.ge გადამისამართდა declaration.sao.ge პორტალზე (HTTP 200, WAF/CAPTCHA-ს გარეშე). "
+                "საჯარო API-ით და PDF-ებით ამოღებულია 2024–2026 წწ. ჩაბარებული დეკლარაციები — "
+                "თანხები ასახავს წინა კალენდარული წლის წმინდა (ხელზე) ჯამურ ანაზღაურებას პრემია-დანამატის ცალკე ჩაშლის გარეშე."
+            ),
+            "historicalSakrebulo": historical_sakrebulo,
+            "legalPrivacyNoteKa": (
+                "ინდივიდუალური ყოველთვიური დანამატები, პრემიები და რიგითი თანამშრომლების ხელფასები "
+                "პერსონალურ მონაცემთა დაცვისა და პროაქტიული გამოქვეყნების წესის მიხედვით ქვეყნდება "
+                "აგრეგირებულად; თანამდებობის პირთა ქონებრივი დეკლარაციები საჯაროა, თუმცა 2026 წლის ფაქტი "
+                "მხოლოდ 2027 წელს ჩაბარდება."
+            ),
+            "taxFormulaNoteKa": (
+                "საქართველოს საგადასახადო-საპენსიო ფორმულა (დარიცხული → ხელზე): "
+                "საპენსიო მონაწილეობით = დარიცხული × 0.784 (2% თანამშრომლის საპენსიო + 20% საშემოსავლო დარჩენილ 98%-ზე); "
+                "საპენსიოს გარეშე = დარიცხული × 0.80 (მხოლოდ 20% საშემოსავლო)."
+            ),
+        },
+    }
+
     # ── 13. Villages (77 exact items) ──
     vg_raw = ch["village_support_program_2026"]
     p0206 = next(p for p in progs_raw if p["org_code"].strip() == "02 06")
@@ -1370,6 +2041,7 @@ def main() -> None:
         },
         "nnles": nnles,
         "staffing": staffing,
+        "salaries": salaries,
         "villages": villages,
         "procurementSummary": procurement_summary,
         "transparencyScorecard": transparency_scorecard,
@@ -1453,16 +2125,83 @@ def main() -> None:
     my_sum = round(sum(r["contractGel"] or 0.0 for r in my_recs), 2)
     assert my_sum == 19104911.43, f"Multi-year sum mismatch: {my_sum}"
 
+    # Salaries & named officials assertions
+    assert len(salaries["officials"]) == 60, f"Expected 60 named officials, got {len(salaries['officials'])}"
+    assert sum(1 for o in salaries["officials"] if o["orgType"] == "city_hall") == 26
+    assert sum(1 for o in salaries["officials"] if o["orgType"] == "sakrebulo") == 24
+    assert sum(1 for o in salaries["officials"] if o["orgType"] == "nnle") == 10
+    assert sum(r["units"] for r in salaries["sakrebuloScale"]) == 24
+    assert len(salaries["nnleAvgSalaries"]) == 16
+    assert sum(r["staffCount"] for r in salaries["nnleAvgSalaries"]) == 960
+    assert round(sum(r["wagesGel"] for r in salaries["nnleAvgSalaries"]), 2) == 10036353.00
+    assert round(salaries["summary"]["total11mActualGel"], 2) == 3541500.73
+    assert round(salaries["summary"]["total11mPlanGel"], 2) == 4246344.00
+    assert round(salaries["summary"]["mayorMonthlyNetPensionGel"], 2) == round(7360 * 0.784, 2)
+    assert round(salaries["summary"]["mayorMonthlyNetNoPensionGel"], 2) == round(7360 * 0.80, 2)
+    assert round(salaries["summary"]["chairMonthlyNetPensionGel"], 2) == round(6560 * 0.784, 2)
+    assert round(salaries["summary"]["chairMonthlyNetNoPensionGel"], 2) == round(6560 * 0.80, 2)
+    for o in salaries["officials"]:
+        assert o["profileUrl"].startswith(("https://", "http://")) and "#" not in o["profileUrl"], f"Invalid profileUrl: {o['profileUrl']}"
+        if o["monthlyGrossGel"] is not None:
+            assert o["monthlyNetPensionGel"] == round(o["monthlyGrossGel"] * 0.784, 2)
+            assert o["monthlyNetNoPensionGel"] == round(o["monthlyGrossGel"] * 0.80, 2)
+        else:
+            assert o["monthlyNetPensionGel"] is None and o["monthlyNetNoPensionGel"] is None
+        if "declaration" in o:
+            d_url = o["declaration"]["url"]
+            assert d_url.startswith(("https://", "http://")) and "#" not in d_url, f"Invalid declaration url: {d_url}"
+    for row in salaries["cityHallScale"]:
+        assert row["monthlyNetPensionGel"] == round(row["monthlyGrossGel"] * 0.784, 2)
+        assert row["monthlyNetNoPensionGel"] == round(row["monthlyGrossGel"] * 0.80, 2)
+    for row in salaries["sakrebuloScale"]:
+        assert row["monthlyNetPensionGel"] == round(row["monthlyGrossGel"] * 0.784, 2)
+        assert row["monthlyNetNoPensionGel"] == round(row["monthlyGrossGel"] * 0.80, 2)
+    for row in salaries["nnleAvgSalaries"]:
+        if row["staffCount"] > 0:
+            expected_avg = round(row["wagesGel"] / row["staffCount"] / 12.0, 2)
+            assert row["avgMonthlyGrossGel"] == expected_avg
+            assert row["avgMonthlyNetPensionGel"] == round(expected_avg * 0.784, 2)
+            assert row["avgMonthlyNetNoPensionGel"] == round(expected_avg * 0.80, 2)
+        else:
+            assert row["avgMonthlyGrossGel"] is None
+    assert len(salaries["bonusesAndSupplements"]["historicalSakrebulo"]) == 4
+    for hrow in salaries["bonusesAndSupplements"]["historicalSakrebulo"]:
+        assert round(hrow["salaryGel"] + hrow["rewardGel"] + hrow["supplementGel"], 2) == hrow["totalGel"]
+
     # Write outputs
     scanner_out = OUT_DIR / "scanner_data.json"
     proc_out = OUT_DIR / "procurements_records.json"
+    officials_archive_out = DATA_DIR / "officials_salaries_2026.json"
     with open(scanner_out, "w", encoding="utf-8") as f:
         json.dump(scanner_data, f, ensure_ascii=False, indent=2)
     with open(proc_out, "w", encoding="utf-8") as f:
         json.dump(proc_records, f, ensure_ascii=False, indent=2)
+    with open(officials_archive_out, "w", encoding="utf-8") as f:
+        json.dump(
+            {
+                "metadata": {
+                    "municipality": "ხაშურის მუნიციპალიტეტი (Khashuri Municipality)",
+                    "taxId": "243908848",
+                    "asOfDate": "2026-12-25",
+                    "namedOfficialsCount": len(salaries["officials"]),
+                    "declarationsWithRecordCount": sum(1 for o in salaries["officials"] if "declaration" in o),
+                    "declarationsWithMunicipalIncomeCount": sum(
+                        1 for o in salaries["officials"]
+                        if o.get("declaration", {}).get("annualRemunerationGel") is not None
+                    ),
+                    "declarationPortal": "https://declaration.sao.ge/ (redirected from https://declaration.acb.gov.ge/)",
+                    "pdfsArchivedDir": "sources/officials/pdfs/",
+                },
+                "salaries": salaries,
+            },
+            f,
+            ensure_ascii=False,
+            indent=2,
+        )
 
     print("=== ALL ASSERTIONS PASSED ===")
     print(f"sources referenced: {len(ref_ids)} / {len(sources)} defined (all http(s))")
+    print(f"officials: {len(salaries['officials'])} (26 city_hall, 24 sakrebulo, 10 nnle) | decls: {sum(1 for o in salaries['officials'] if 'declaration' in o)} | with municipal income: {sum(1 for o in salaries['officials'] if o.get('declaration', {}).get('annualRemunerationGel') is not None)}")
     print(f"kpis: {len(kpis)} | priorities: {len(priorities)} | subprograms: {len(subprograms)} | worst: {len(worst_executing)}")
     print(f"monthly: {len(monthly_execution)} | historical: {len(hist_rows)} | villages: {villages['count']} (904,000.00 GEL)")
     print(f"nnles: {len(nnles['entities'])} entities ({nnles['correctedTotalReceiptsGel']:,.2f} GEL, {nnles['totalStaff']} staff) + {len(nnles['llcs'])} LLCs")
@@ -1470,6 +2209,7 @@ def main() -> None:
     print(f"single-bidder: {len(sb_recs)} ({sb_sum:,.2f} GEL) | multi-year: {len(my_recs)} ({my_sum:,.2f} GEL)")
     print(f"scanner_data.json: {scanner_out.stat().st_size:,} bytes")
     print(f"procurements_records.json: {proc_out.stat().st_size:,} bytes")
+    print(f"officials_salaries_2026.json: {officials_archive_out.stat().st_size:,} bytes")
 
 
 if __name__ == "__main__":

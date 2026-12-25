@@ -325,6 +325,110 @@ export interface SourceRegistryEntry {
   status: SourceStatus;
 }
 
+export type OfficialOrgType = 'city_hall' | 'sakrebulo' | 'nnle';
+
+export interface SalariesSummary {
+  cityHall11mActualGel: number;
+  cityHall11mPlanGel: number;
+  sakrebulo11mActualGel: number;
+  sakrebulo11mPlanGel: number;
+  total11mActualGel: number;
+  total11mPlanGel: number;
+  mayorMonthlyGrossGel: number;
+  mayorMonthlyNetPensionGel: number;
+  mayorMonthlyNetNoPensionGel: number;
+  chairMonthlyGrossGel: number;
+  chairMonthlyNetPensionGel: number;
+  chairMonthlyNetNoPensionGel: number;
+  totalSystemHeadcount: number;
+  bonuses2026StatusKa: string;
+  sourceId: string;
+}
+
+export interface OfficialDeclaration {
+  date: string;
+  periodKa: string;
+  annualRemunerationGel: number | null;
+  bonusNoteKa?: string;
+  currency: string;
+  noteKa: string;
+  url: string;
+}
+
+export interface OfficialRecord {
+  id: string;
+  nameKa: string;
+  roleKa: string;
+  orgType: OfficialOrgType;
+  monthlyGrossGel: number | null;
+  monthlyNetPensionGel: number | null;
+  monthlyNetNoPensionGel: number | null;
+  profileUrl: string;
+  decreeSourceId?: string;
+  declaration?: OfficialDeclaration;
+}
+
+export interface CityHallScaleItem {
+  titleKa: string;
+  units: number | null;
+  monthlyGrossGel: number;
+  monthlyNetPensionGel: number;
+  monthlyNetNoPensionGel: number;
+  noteKa?: string;
+  sourceId: string;
+}
+
+export interface SakrebuloScaleItem {
+  titleKa: string;
+  units: number;
+  coeff: number | null;
+  monthlyGrossGel: number;
+  monthlyNetPensionGel: number;
+  monthlyNetNoPensionGel: number;
+  sourceId: string;
+}
+
+export interface NnleAvgSalaryItem {
+  name: string;
+  staffCount: number;
+  wagesGel: number;
+  avgMonthlyGrossGel: number | null;
+  avgMonthlyNetPensionGel: number | null;
+  avgMonthlyNetNoPensionGel: number | null;
+  sourceId: string;
+}
+
+export interface HistoricalSakrebuloRow {
+  year: number;
+  salaryGel: number;
+  rewardGel: number;
+  supplementGel: number;
+  totalGel: number;
+  sourceId: string;
+}
+
+export interface BonusesAndSupplementsSection {
+  status2026Ka: string;
+  cityHall2026Disclosed: boolean;
+  sakrebulo2026Disclosed: boolean;
+  cityHallGapSourceId: string;
+  sakrebuloGapSourceId: string;
+  declarationPortalSourceId: string;
+  declarationBarrierNoteKa?: string;
+  historicalSakrebulo: HistoricalSakrebuloRow[];
+  legalPrivacyNoteKa: string;
+  taxFormulaNoteKa: string;
+}
+
+export interface SalariesSection {
+  summary: SalariesSummary;
+  officials: OfficialRecord[];
+  cityHallScale: CityHallScaleItem[];
+  sakrebuloScale: SakrebuloScaleItem[];
+  nnleAvgSalaries: NnleAvgSalaryItem[];
+  bonusesAndSupplements: BonusesAndSupplementsSection;
+}
+
 export interface ScannerData {
   meta: ScannerMeta;
   sources: Record<string, SourceRef>;
@@ -339,6 +443,7 @@ export interface ScannerData {
   historical2016_2026: HistoricalSection;
   nnles: NnlesSection;
   staffing: StaffingSection;
+  salaries: SalariesSection;
   villages: VillagesSection;
   procurementSummary: ProcurementSummarySection;
   transparencyScorecard: TransparencyScorecardItem[];

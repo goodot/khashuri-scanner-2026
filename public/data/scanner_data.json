@@ -293,6 +293,69 @@
       "date": "2025-12-18",
       "metricType": "plan",
       "url": "https://matsne.gov.ge/ka/document/view/6710435"
+    },
+    "khashuri_gov_leadership": {
+      "id": "khashuri_gov_leadership",
+      "portal": "khashuri.gov.ge",
+      "title": "ხაშურის მუნიციპალიტეტის მერია — ხელმძღვანელობა (მერი, მოადგილეები, სამსახურები)",
+      "date": "2026-12-25",
+      "metricType": "norm",
+      "url": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/meri",
+      "localRef": "sources/officials/gov_meri.html"
+    },
+    "khashuri_org_leadership": {
+      "id": "khashuri_org_leadership",
+      "portal": "khashuri.org.ge",
+      "title": "ხაშურის მუნიციპალიტეტის საკრებულო — თანამდებობის პირები და აპარატი",
+      "date": "2026-12-25",
+      "metricType": "norm",
+      "url": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+      "localRef": "sources/officials/org_tanamdebobis_pirebi.html"
+    },
+    "decl_acb_portal": {
+      "id": "decl_acb_portal",
+      "portal": "declaration.sao.ge / declaration.acb.gov.ge",
+      "title": "თანამდებობის პირთა ქონებრივი მდგომარეობის დეკლარაციების პორტალი",
+      "date": "2026-12-25",
+      "metricType": "actual",
+      "url": "https://declaration.sao.ge/",
+      "localRef": "sources/officials/decl_api_all_matched.json"
+    },
+    "sk_d3": {
+      "id": "sk_d3",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს დადგენილება №3 — საკრებულოს საშტატო ნუსხა და თანამდებობრივი სარგოები (24 შტატი)",
+      "date": "2026-01-08",
+      "metricType": "norm",
+      "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N3.pdf",
+      "localRef": "sources/sakrebulo/decrees/2026_D-N3.pdf"
+    },
+    "sk_d11": {
+      "id": "sk_d11",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს დადგენილება №11 — მერიის საშტატო ნუსხა და თანამდებობრივი სარგოები (125 შტატი)",
+      "date": "2026-06-04",
+      "metricType": "norm",
+      "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N11.pdf",
+      "localRef": "sources/sakrebulo/decrees/2026_D-N11.pdf"
+    },
+    "sk_d8": {
+      "id": "sk_d8",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს დადგენილება №8 — საკრებულოს არათანამდებობის წევრთა ხარჯების ანაზღაურების ზღვარი (800 ₾/თვე)",
+      "date": "2026-02-20",
+      "metricType": "norm",
+      "url": "https://khashuri.org.ge/images/2026/dadgenilebebi/D-N8.pdf",
+      "localRef": "sources/sakrebulo/decrees/2026_D-N8.pdf"
+    },
+    "sk_hist_salary": {
+      "id": "sk_hist_salary",
+      "portal": "khashuri.org.ge",
+      "title": "საკრებულოს ხელფასები, ჯილდოები და დანამატები (2022–2025 წწ. ფაქტი)",
+      "date": "2026-12-25",
+      "metricType": "actual",
+      "url": "https://khashuri.org.ge/images/2026/files/xelfasebi.pdf",
+      "localRef": "sources/sakrebulo/proactive/xelfasebi.pdf"
     }
   },
   "kpis": [
@@ -1956,6 +2019,1307 @@
     "reserveFundPlanGel": 30000.0,
     "reserveFundActualGel": 0.0,
     "reserveSourceId": "ch_11m"
+  },
+  "salaries": {
+    "summary": {
+      "cityHall11mActualGel": 2703980.48,
+      "cityHall11mPlanGel": 3263563.0,
+      "sakrebulo11mActualGel": 837520.25,
+      "sakrebulo11mPlanGel": 982781.0,
+      "total11mActualGel": 3541500.73,
+      "total11mPlanGel": 4246344.0,
+      "mayorMonthlyGrossGel": 7360.0,
+      "mayorMonthlyNetPensionGel": 5770.24,
+      "mayorMonthlyNetNoPensionGel": 5888.0,
+      "chairMonthlyGrossGel": 6560.0,
+      "chairMonthlyNetPensionGel": 5143.04,
+      "chairMonthlyNetNoPensionGel": 5248.0,
+      "totalSystemHeadcount": 1155,
+      "bonuses2026StatusKa": "2026 წლის ფაქტობრივი პრემიები და დანამატები არც მერიას და არც საკრებულოს არ გამოუქვეყნებიათ; საკრებულოს პროაქტიული PDF (xelfasebi.pdf) მოიცავს მხოლოდ 2022–2025 წლებს, მერიის /sajaro-informacia1 გვერდი კი ცარიელია.",
+      "sourceId": "ch_11m"
+    },
+    "officials": [
+      {
+        "id": "ch_mayor",
+        "nameKa": "პაატა ჩადუნელი",
+        "roleKa": "ხაშურის მუნიციპალიტეტის მერი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 7360.0,
+        "monthlyNetPensionGel": 5770.24,
+        "monthlyNetNoPensionGel": 5888.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/meri",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2025-12-25",
+          "periodKa": "01.01.2024–31.12.2024 (წინა კალენდარული წელი)",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #167663 (ჩაბარებულია თანამდებობის დაკავებისას): 2024 წელს მერიის ანაზღაურება არ ფიქსირდება (მხოლოდ კერძო სექტორი: შპს დეილი — 66,600.71 ₾, შპს მატრიცა — 15,893.93 ₾, სს ნიკორა ტრეიდი — 10,050.00 ₾ ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/167663"
+        }
+      },
+      {
+        "id": "ch_first_deputy",
+        "nameKa": "მაია ხაჩიძე",
+        "roleKa": "მერის პირველი მოადგილე",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 5600.0,
+        "monthlyNetPensionGel": 4390.4,
+        "monthlyNetNoPensionGel": 4480.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/pirveli-moadgile",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-01-20",
+          "periodKa": "17.11.2025–31.12.2025 (არასრული წელი, ხელზე)",
+          "annualRemunerationGel": 6162.66,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169354: ასახავს 2025 წლის ნოემბერ-დეკემბერში მიღებულ წმინდა (ხელზე) თანხას; ცალკე პრემია/დანამატის სტრიქონი არ არის გამოყოფილი.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169354"
+        }
+      },
+      {
+        "id": "ch_deputy",
+        "nameKa": "გიორგი პაპიაშვილი",
+        "roleKa": "მერის მოადგილე",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 5120.0,
+        "monthlyNetPensionGel": 4014.08,
+        "monthlyNetNoPensionGel": 4096.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/moadgile",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-08-20",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 51704.87,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #173597: წმინდა (ხელზე) წლიური ანაზღაურება ხაშურის მუნიციპალიტეტიდან 2025 წელს (მოიცავს პირველი მოადგილის/მოადგილის პერიოდს); პრემია/დანამატი ცალკე არ იყოფა.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/173597"
+        }
+      },
+      {
+        "id": "ch_dept_admin",
+        "nameKa": "დავით კიკნაძე",
+        "roleKa": "ადმინისტრაციული სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-09-23",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 26527.64,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #174194: 2025 წლის წმინდა (ხელზე) ანაზღაურება ხაშურის მუნიციპალიტეტიდან; ცალკე პრემია/დანამატი არ არის გამოყოფილი.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/174194"
+        }
+      },
+      {
+        "id": "ch_dept_finance",
+        "nameKa": "ლელა მაჭარაშვილი",
+        "roleKa": "საფინანსო-საბიუჯეტო სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2025-12-29",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე)",
+          "annualRemunerationGel": 26022.9,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #166536: ბოლო ხელმისაწვდომი დეკლარაცია ასახავს 2024 წლის წმინდა (ხელზე) ანაზღაურებას; 2026 წლის დეკლარაცია ჯერ არ იძებნება.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/166536"
+        }
+      },
+      {
+        "id": "ch_dept_legal",
+        "nameKa": "დავით ღვალაძე",
+        "roleKa": "იურიდიული უზრუნველყოფის სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-04-28",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 27274.66,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #170795: 2025 წლის განმავლობაში მიღებული წმინდა (ხელზე) ანაზღაურება; ცალკე პრემია/დანამატი არ არის გამოყოფილი.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/170795"
+        }
+      },
+      {
+        "id": "ch_dept_supervision",
+        "nameKa": "შოთა კუჭაიძე",
+        "roleKa": "ზედამხედველობის სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-09-25",
+          "periodKa": "01.12.2025–31.12.2025 (დეკლარაციაში მითითებული თარიღი — სავარაუდო ტექნიკური უზუსტობა)",
+          "annualRemunerationGel": 26660.25,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #174554: თანხა 26,660.25 ₾ ზუსტად ემთხვევა სხვა სამსახურის უფროსების (ცერცვაძე, ლალიაშვილი) სრული 2025 წლის წმინდა ანაზღაურებას, თუმცა ფორმაში მითითებულია 01.12–31.12.2025 (გადამოწმებულია PDF-ით).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/174554"
+        }
+      },
+      {
+        "id": "ch_dept_economy",
+        "nameKa": "სერგო ლალიაშვილი",
+        "roleKa": "ეკონომიკური განვითარების სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-09-29",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 26660.25,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #174430: 2025 წლის წმინდა (ხელზე) ანაზღაურება ხაშურის მუნიციპალიტეტიდან; ცალკე პრემია/დანამატი არ არის გამოყოფილი.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/174430"
+        }
+      },
+      {
+        "id": "ch_dept_infra",
+        "nameKa": "ვეფხია ბლიაძე",
+        "roleKa": "ინფრასტრუქტურის განვითარების და კეთილმოწყობის სამსახურის ხელმძღვანელი (მ/შ)",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-05-21",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 22753.98,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #171720: 2025 წლის მუნიციპალური ანაზღაურების ორი სტრიქონის ჯამი (22,233.82 ₾ + 520.16 ₾ ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/171720"
+        }
+      },
+      {
+        "id": "ch_dept_health",
+        "nameKa": "გიორგი ცერცვაძე",
+        "roleKa": "ჯანმრთელობის დაცვისა და სოციალური უზრუნველყოფის სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-09-28",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 26660.25,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #174555: 2025 წლის წმინდა (ხელზე) ანაზღაურება ხაშურის მუნიციპალიტეტიდან; ცალკე პრემია/დანამატი არ არის გამოყოფილი.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/174555"
+        }
+      },
+      {
+        "id": "ch_dept_culture",
+        "nameKa": "კონსტანტინე ფრუიძე",
+        "roleKa": "განათლების, კულტურის და სპორტის სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2025-11-28",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე)",
+          "annualRemunerationGel": 24375.89,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #166270: ბოლო ხელმისაწვდომი დეკლარაცია ასახავს 2024 წლის წმინდა (ხელზე) ანაზღაურებას (ოჯახის წევრის შემოსავალი გამორიცხულია).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/166270"
+        }
+      },
+      {
+        "id": "ch_dept_audit",
+        "nameKa": "თამაზ ლომიძე",
+        "roleKa": "შიდა აუდიტის სამსახურის ხელმძღვანელი",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11",
+        "declaration": {
+          "date": "2026-09-15",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 26289.32,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #174251: 2025 წლის წმინდა (ხელზე) ანაზღაურება შიდა აუდიტის სამსახურის უფროსის პოზიციაზე (ოჯახის წევრის მერიის სპეციალისტის შემოსავალი გამორიცხულია).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/174251"
+        }
+      },
+      {
+        "id": "ch_dpo",
+        "nameKa": "ლიკუნა ლალუაშვილი",
+        "roleKa": "პერსონალურ მონაცემთა დაცვის ოფიცერი (რანგი III, III კატეგორიის უფროსი სპეციალისტი)",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 1760.0,
+        "monthlyNetPensionGel": 1379.84,
+        "monthlyNetNoPensionGel": 1408.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/samsaxurebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_khashuri",
+        "nameKa": "ნიკოლოზ კიკნაძე",
+        "roleKa": "მერის წარმომადგენელი — ხაშურის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_kvishkheti",
+        "nameKa": "მალხაზ ღონღაძე",
+        "roleKa": "მერის წარმომადგენელი — ქვიშხეთის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_tskhramukha",
+        "nameKa": "ზაზა გვილავა",
+        "roleKa": "მერის წარმომადგენელი — ცხრამუხის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_surami",
+        "nameKa": "გრიგოლ ქურდაძე",
+        "roleKa": "მერის წარმომადგენელი — დაბა სურამის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_khtsisi",
+        "nameKa": "კოტე დავითაძე",
+        "roleKa": "მერის წარმომადგენელი — ხცისის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_tsromi",
+        "nameKa": "გურამ ბერაძე",
+        "roleKa": "მერის წარმომადგენელი — წრომის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_tsaghvli",
+        "nameKa": "გიორგი კილაძე",
+        "roleKa": "მერის წარმომადგენელი — წაღვლის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_osiauri",
+        "nameKa": "ვაჟა ენჯიბაძე",
+        "roleKa": "მერის წარმომადგენელი — ოსიაურის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_tsotskhnara",
+        "nameKa": "ჯოტო ლაბაძე",
+        "roleKa": "მერის წარმომადგენელი — ცოცხნარის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_ali",
+        "nameKa": "იაგო ქიტიაშვილი",
+        "roleKa": "მერის წარმომადგენელი — ალის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_gomi",
+        "nameKa": "გენადი გელაშვილი",
+        "roleKa": "მერის წარმომადგენელი — გომის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_plevi",
+        "nameKa": "როინ ცხოვრებაძე",
+        "roleKa": "მერის წარმომადგენელი — ფლევის ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "ch_rep_khalebi",
+        "nameKa": "მურმან გოგალაძე",
+        "roleKa": "მერის წარმომადგენელი (ფუნქციების განმახორციელებელი) — ხალების ადმინისტრაციული ერთეული",
+        "orgType": "city_hall",
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "profileUrl": "https://khashuri.gov.ge/adgilobrivi-xelisufleba/administraciuli-erteulebi",
+        "decreeSourceId": "sk_d11"
+      },
+      {
+        "id": "sk_chair",
+        "nameKa": "ნინო ლიპარტელიანი",
+        "roleKa": "საკრებულოს თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 6560.0,
+        "monthlyNetPensionGel": 5143.04,
+        "monthlyNetNoPensionGel": 5248.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2026-01-16",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 57465.6,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #167044: 2025 წლის წმინდა (ხელზე) მუნიციპალური ანაზღაურება (დამატებით აკადემიური შემოსავალი გორის სახელმწიფო უნივერსიტეტიდან: 12,792.00 ₾ ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/167044"
+        }
+      },
+      {
+        "id": "sk_first_deputy",
+        "nameKa": "ცოტნე ნოზაძე",
+        "roleKa": "საკრებულოს თავმჯდომარის პირველი მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 4960.0,
+        "monthlyNetPensionGel": 3888.64,
+        "monthlyNetNoPensionGel": 3968.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2026-01-09",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 39016.22,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #166959: 2025 წლის წმინდა (ხელზე) ანაზღაურება საკრებულოს თავმჯდომარის მოადგილის თანამდებობაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/166959"
+        }
+      },
+      {
+        "id": "sk_deputy_1",
+        "nameKa": "ლაშა ლურსმანაშვილი",
+        "roleKa": "საკრებულოს თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 4320.0,
+        "monthlyNetPensionGel": 3386.88,
+        "monthlyNetNoPensionGel": 3456.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-03",
+          "periodKa": "თანამდებობის დაკავების საწყისი დეკლარაცია",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169295: დეკლარანტს ანაზღაურებადი სამუშაოს სტრიქონი არ ჰქონდა მითითებული.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169295"
+        }
+      },
+      {
+        "id": "sk_deputy_2",
+        "nameKa": "მერაბ ცხოვრებაძე",
+        "roleKa": "საკრებულოს თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 4320.0,
+        "monthlyNetPensionGel": 3386.88,
+        "monthlyNetNoPensionGel": 3456.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-10-27",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე, წინა პოზიცია)",
+          "annualRemunerationGel": 25663.68,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #165735: 2024 წლის წმინდა (ხელზე) ანაზღაურება ფრაქცია „ქართული ოცნება-დემოკრატიული საქართველოს“ თავმჯდომარის პოზიციაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/165735"
+        }
+      },
+      {
+        "id": "sk_comm_mandate",
+        "nameKa": "ვაჟა ხარშილაძე",
+        "roleKa": "სამანდატო, საპროცედურო საკითხთა და ეთიკის კომისიის თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3520.0,
+        "monthlyNetPensionGel": 2759.68,
+        "monthlyNetNoPensionGel": 2816.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-17",
+          "periodKa": "თანამდებობის დაკავების საწყისი დეკლარაცია",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169296: ანაზღაურებადი სამუშაოს სტრიქონი არ ფიქსირდება.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169296"
+        }
+      },
+      {
+        "id": "sk_comm_finance",
+        "nameKa": "ზვიად ქურდაძე",
+        "roleKa": "საფინანსო-საბიუჯეტო კომისიის თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3520.0,
+        "monthlyNetPensionGel": 2759.68,
+        "monthlyNetNoPensionGel": 2816.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2026-01-28",
+          "periodKa": "01.01.2025–31.12.2025 (არასრული, ხელზე)",
+          "annualRemunerationGel": 14227.65,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169309: იანვარ-თებერვალში მერის პირველი მოადგილის ხელფასი — 8,816.81 ₾, ნოემბერ-დეკემბერში კომისიის თავმჯდომარის ხელფასი — 5,410.84 ₾ (ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169309"
+        }
+      },
+      {
+        "id": "sk_comm_infra",
+        "nameKa": "მიხეილ ჯანაშვილი",
+        "roleKa": "სივრცით–ტერიტორიული დაგეგმარების და ინფრასტრუქტურის კომისიის თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3520.0,
+        "monthlyNetPensionGel": 2759.68,
+        "monthlyNetNoPensionGel": 2816.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2026-02-27",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 30989.39,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #168433: 2025 წლის წმინდა (ხელზე) ანაზღაურება კომისიის თავმჯდომარის თანამდებობაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/168433"
+        }
+      },
+      {
+        "id": "sk_comm_property",
+        "nameKa": "ზაზა სხილაძე",
+        "roleKa": "ქონების მართვისა და ბუნებრივი რესურსების საკითხების კომისიის თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3520.0,
+        "monthlyNetPensionGel": 2759.68,
+        "monthlyNetNoPensionGel": 2816.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2026-01-23",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 30989.39,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #167429: 2025 წლის წმინდა (ხელზე) ანაზღაურება კომისიის თავმჯდომარის თანამდებობაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/167429"
+        }
+      },
+      {
+        "id": "sk_comm_social",
+        "nameKa": "არჩილ ჩაჩანიძე",
+        "roleKa": "სოციალურ საკითხთა კომისიის თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3520.0,
+        "monthlyNetPensionGel": 2759.68,
+        "monthlyNetNoPensionGel": 2816.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-25",
+          "periodKa": "01.01.2024–31.12.2024 (წინა კერძო/სახ. კომპანია)",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169301: 2024 წელს მუნიციპალური ანაზღაურება არ ჰქონია (შპს გაერთიანებული წყალმომარაგების კომპანია — 11,887.17 ₾ ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169301"
+        }
+      },
+      {
+        "id": "sk_frac_gd_chair",
+        "nameKa": "ირაკლი ჩადუნელი",
+        "roleKa": "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-12",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე, წინა პოზიცია)",
+          "annualRemunerationGel": 15136.94,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169302: 2024 წლის წმინდა (ხელზე) მუნიციპალური ანაზღაურება სპეციალისტის პოზიციაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169302"
+        }
+      },
+      {
+        "id": "sk_frac_pp_chair",
+        "nameKa": "მიხეილ ტალახაძე",
+        "roleKa": "ფრაქცია „ხალხის ძალის“ თავმჯდომარე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-23",
+          "periodKa": "01.01.2024–31.12.2024 (წინა კერძო სექტორი)",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169298: 2024 წელს მუნიციპალური ანაზღაურება არ ფიქსირდება (შპს სტოუნ 2023 — 2,871.43 ₾ ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169298"
+        }
+      },
+      {
+        "id": "sk_frac_gd_dep1",
+        "nameKa": "ზურაბ დაბრუნდაშვილი",
+        "roleKa": "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-17",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე, წინა პოზიცია)",
+          "annualRemunerationGel": 18013.39,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169299: 2024 წლის წმინდა (ხელზე) ანაზღაურება მერის წარმომადგენლის თანამდებობაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169299"
+        }
+      },
+      {
+        "id": "sk_frac_gd_dep2",
+        "nameKa": "ალექსი ნოზაძე",
+        "roleKa": "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2026-02-05",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 22425.6,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #168379: 2025 წლის წმინდა (ხელზე) ანაზღაურება ფრაქციის თავმჯდომარის მოადგილის პოზიციაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/168379"
+        }
+      },
+      {
+        "id": "sk_frac_gd_dep3",
+        "nameKa": "ვაჟა ლომიძე",
+        "roleKa": "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-18",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე, წინა პოზიცია)",
+          "annualRemunerationGel": 17917.6,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169305: 2024 წლის მერის წარმომადგენლის ორი სტრიქონის ჯამი (17,336.80 ₾ + 580.80 ₾ ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169305"
+        }
+      },
+      {
+        "id": "sk_frac_gd_dep4",
+        "nameKa": "გიორგი მაჭარაშვილი",
+        "roleKa": "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-18",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე, წინა პოზიცია)",
+          "annualRemunerationGel": 12664.83,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169304: 2024 წლის მუნიციპალური ანაზღაურება შრომის უსაფრთხოების შტატგარეშე სპეციალისტის პოზიციაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169304"
+        }
+      },
+      {
+        "id": "sk_frac_gd_dep5",
+        "nameKa": "თორნიკე მოსიაშვილი",
+        "roleKa": "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-19",
+          "periodKa": "თანამდებობის დაკავების საწყისი დეკლარაცია",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169303: ანაზღაურებადი სამუშაოს სტრიქონი არ ფიქსირდება.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169303"
+        }
+      },
+      {
+        "id": "sk_frac_gd_dep6",
+        "nameKa": "ნანა ცხოვრებაძე",
+        "roleKa": "ფრაქცია „ქართული ოცნება — დემოკრატიული საქართველოს“ თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-17",
+          "periodKa": "01.01.2024–31.12.2024 (წინა კერძო სექტორი)",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169300: 2024 წელს მუნიციპალური ანაზღაურება არ ფიქსირდება (შპს ფუდმარტი — 15,961.08 ₾, ცესკო — 312.00 ₾ ხელზე).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169300"
+        }
+      },
+      {
+        "id": "sk_frac_pp_dep",
+        "nameKa": "დავით ტაბატაძე",
+        "roleKa": "ფრაქცია „ხალხის ძალის“ თავმჯდომარის მოადგილე",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/თანამდებობის-პირები",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2025-12-10",
+          "periodKa": "2024 წელი (უცხოეთში მიღებული შემოსავალი)",
+          "annualRemunerationGel": null,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169297: 2024 წელს მუნიციპალური ანაზღაურება არ ფიქსირდება (მხოლოდ უცხოეთის შრომითი შემოსავალი EUR-ში).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169297"
+        }
+      },
+      {
+        "id": "sk_app_head",
+        "nameKa": "მარინე დიდებულიძე",
+        "roleKa": "საკრებულოს აპარატის უფროსი",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "profileUrl": "https://khashuri.org.ge/ge/აპარატი",
+        "decreeSourceId": "sk_d3",
+        "declaration": {
+          "date": "2026-02-10",
+          "periodKa": "01.01.2025–01.11.2025 (არასრული წელი, წინა პოზიცია)",
+          "annualRemunerationGel": 25578.55,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #169306: 2025 წლის იანვარ-ნოემბერში კომისიის თავმჯდომარის პოზიციაზე მიღებული წმინდა (ხელზე) ანაზღაურება.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/169306"
+        }
+      },
+      {
+        "id": "sk_app_div",
+        "nameKa": "ნანა ხუციშვილი",
+        "roleKa": "ადამიანური რესურსების, სამართლებრივი და ტექნიკური უზრუნველყოფის განყოფილების უფროსი",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "profileUrl": "https://khashuri.org.ge/ge/აპარატი",
+        "decreeSourceId": "sk_d3"
+      },
+      {
+        "id": "sk_app_spec1",
+        "nameKa": "თეა ჯაფარაშვილი",
+        "roleKa": "მესამე რანგის I კატეგორიის უფროსი სპეციალისტი (საჯარო ინფორმაციის ხელმისაწვდომობა)",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2080.0,
+        "monthlyNetPensionGel": 1630.72,
+        "monthlyNetNoPensionGel": 1664.0,
+        "profileUrl": "https://khashuri.org.ge/ge/აპარატი",
+        "decreeSourceId": "sk_d3"
+      },
+      {
+        "id": "sk_app_spec2",
+        "nameKa": "მურმან ცენგერაშვილი",
+        "roleKa": "მესამე რანგის I კატეგორიის უფროსი სპეციალისტი (პროაქტიული გამოქვეყნება)",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2080.0,
+        "monthlyNetPensionGel": 1630.72,
+        "monthlyNetNoPensionGel": 1664.0,
+        "profileUrl": "https://khashuri.org.ge/ge/აპარატი",
+        "decreeSourceId": "sk_d3"
+      },
+      {
+        "id": "sk_app_spec3",
+        "nameKa": "ირინე გოგიტაური",
+        "roleKa": "მესამე რანგის I კატეგორიის უფროსი სპეციალისტი (საზოგადოებასთან ურთიერთობა)",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2080.0,
+        "monthlyNetPensionGel": 1630.72,
+        "monthlyNetNoPensionGel": 1664.0,
+        "profileUrl": "https://khashuri.org.ge/ge/აპარატი",
+        "decreeSourceId": "sk_d3"
+      },
+      {
+        "id": "sk_app_spec4",
+        "nameKa": "ეკატერინე ტყეშელაშვილი",
+        "roleKa": "მესამე რანგის I კატეგორიის უფროსი სპეციალისტი",
+        "orgType": "sakrebulo",
+        "monthlyGrossGel": 2080.0,
+        "monthlyNetPensionGel": 1630.72,
+        "monthlyNetNoPensionGel": 1664.0,
+        "profileUrl": "https://khashuri.org.ge/ge/აპარატი",
+        "decreeSourceId": "sk_d3"
+      },
+      {
+        "id": "nnle_khashurservice",
+        "nameKa": "ზურაბ ნოზაძე",
+        "roleKa": "დირექტორი — ა(ა)იპ „ხაშურსერვისი“ (ს/კ 443856908)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi",
+        "declaration": {
+          "date": "2025-10-29",
+          "periodKa": "01.01.2024–31.12.2024 (ხელზე)",
+          "annualRemunerationGel": 24934.57,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #165585: 2024 წლის წმინდა (ხელზე) ანაზღაურება ხაშურსერვისის დირექტორის პოზიციაზე (დამატებით შსს ძიუდოს კლუბის მწვრთნელი — 7,383.60 ₾).",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/165585"
+        }
+      },
+      {
+        "id": "nnle_water",
+        "nameKa": "ნუგზარ ცხოვრებაძე",
+        "roleKa": "დირექტორი — ა(ა)იპ „წყლისა და გამწვანების კომპანია“ (ს/კ 443872258)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      },
+      {
+        "id": "nnle_library",
+        "nameKa": "კლარა გელაშვილი",
+        "roleKa": "დირექტორი — ა(ა)იპ „ხაშურის მუნიციპალიტეტის ბიბლიოთეკა“ (ს/კ 243918098)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      },
+      {
+        "id": "nnle_music",
+        "nameKa": "ლალი რუხაძე",
+        "roleKa": "მმართველი — ა(ა)იპ „ხაშურის სამუსიკო სკოლების გაერთიანება“ (ს/კ 443864267)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      },
+      {
+        "id": "nnle_newspaper",
+        "nameKa": "გიორგი გოგალაძე",
+        "roleKa": "დირექტორი — ა(ა)იპ გაზეთი „ხაშურის მოამბე“ (ს/კ 443860984)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      },
+      {
+        "id": "nnle_health",
+        "nameKa": "დავით ჩიქოვანი",
+        "roleKa": "დირექტორი — ა(ა)იპ „საზოგადოებრივი ჯანდაცვის ცენტრი“ (ს/კ 443567141)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi",
+        "declaration": {
+          "date": "2026-03-10",
+          "periodKa": "01.01.2025–31.12.2025 (ხელზე)",
+          "annualRemunerationGel": 27279.68,
+          "currency": "GEL",
+          "noteKa": "დეკლარაცია #170223: 2025 წლის წმინდა (ხელზე) ანაზღაურება საზოგადოებრივი ჯანდაცვის ცენტრის დირექტორის თანამდებობაზე.",
+          "url": "https://declaration.sao.ge/Home/DownloadPdf/170223"
+        }
+      },
+      {
+        "id": "nnle_museum",
+        "nameKa": "თამაზ ლაცაბიძე",
+        "roleKa": "მმართველი — ა(ა)იპ „ხაშურის მუნიციპალიტეტის სამუზეუმო გაერთიანება“ (ს/კ 243918089)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      },
+      {
+        "id": "nnle_sport",
+        "nameKa": "ივანე ხარაზიშვილი",
+        "roleKa": "დირექტორი — ა(ა)იპ „ხაშურის კომპლექსური სასპორტო სკოლა“ (ს/კ 243916143)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      },
+      {
+        "id": "nnle_preschool",
+        "nameKa": "მერი მეტრეველი",
+        "roleKa": "დირექტორი — ა(ა)იპ „საბავშვო ბაღების გაერთიანება“ (ს/კ 443861750)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      },
+      {
+        "id": "nnle_culture",
+        "nameKa": "გიორგი ბოლოკაძე",
+        "roleKa": "დირექტორი — ა(ა)იპ „კულტურისა და ბავშვთა ცენტრი“ (ს/კ 243918070)",
+        "orgType": "nnle",
+        "monthlyGrossGel": null,
+        "monthlyNetPensionGel": null,
+        "monthlyNetNoPensionGel": null,
+        "profileUrl": "https://khashuri.gov.ge/municipalitetis-aa-ip-organizaciebi"
+      }
+    ],
+    "cityHallScale": [
+      {
+        "titleKa": "მერი",
+        "units": 1,
+        "monthlyGrossGel": 7360.0,
+        "monthlyNetPensionGel": 5770.24,
+        "monthlyNetNoPensionGel": 5888.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "მერის პირველი მოადგილე",
+        "units": 1,
+        "monthlyGrossGel": 5600.0,
+        "monthlyNetPensionGel": 4390.4,
+        "monthlyNetNoPensionGel": 4480.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "მერის მოადგილე",
+        "units": 1,
+        "monthlyGrossGel": 5120.0,
+        "monthlyNetPensionGel": 4014.08,
+        "monthlyNetNoPensionGel": 4096.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "პირველადი სტრუქტურული ერთეულის ხელმძღვანელი (სამსახურის უფროსი)",
+        "units": 9,
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "მეორადი სტრუქტურული ერთეულის ხელმძღვანელი (განყოფილების უფროსი)",
+        "units": null,
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "sourceId": "sk_d11",
+        "noteKa": "D-N11-ის სტანდარტული სარგო განყოფილების უფროსისთვის"
+      },
+      {
+        "titleKa": "მერის წარმომადგენელი ადმინისტრაციულ ერთეულში",
+        "units": 13,
+        "monthlyGrossGel": 2240.0,
+        "monthlyNetPensionGel": 1756.16,
+        "monthlyNetNoPensionGel": 1792.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "მესამე რანგის I კატეგორიის უფროსი სპეციალისტი",
+        "units": null,
+        "monthlyGrossGel": 2080.0,
+        "monthlyNetPensionGel": 1630.72,
+        "monthlyNetNoPensionGel": 1664.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "მესამე რანგის II კატეგორიის უფროსი სპეციალისტი",
+        "units": null,
+        "monthlyGrossGel": 1920.0,
+        "monthlyNetPensionGel": 1505.28,
+        "monthlyNetNoPensionGel": 1536.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "მესამე რანგის III კატეგორიის უფროსი სპეციალისტი",
+        "units": null,
+        "monthlyGrossGel": 1760.0,
+        "monthlyNetPensionGel": 1379.84,
+        "monthlyNetNoPensionGel": 1408.0,
+        "sourceId": "sk_d11"
+      },
+      {
+        "titleKa": "ადმინისტრაციული ხელშეკრულებით სურამში / ხაშურში",
+        "units": 4,
+        "monthlyGrossGel": 1760.0,
+        "monthlyNetPensionGel": 1379.84,
+        "monthlyNetNoPensionGel": 1408.0,
+        "sourceId": "sk_d11",
+        "noteKa": "2 + 2 ერთეული"
+      },
+      {
+        "titleKa": "სხვა ადმინისტრაციული ხელშეკრულებით დასაქმებულები",
+        "units": 14,
+        "monthlyGrossGel": 1440.0,
+        "monthlyNetPensionGel": 1128.96,
+        "monthlyNetNoPensionGel": 1152.0,
+        "sourceId": "sk_d11"
+      }
+    ],
+    "sakrebuloScale": [
+      {
+        "titleKa": "საკრებულოს თავმჯდომარე",
+        "units": 1,
+        "coeff": 4.1,
+        "monthlyGrossGel": 6560.0,
+        "monthlyNetPensionGel": 5143.04,
+        "monthlyNetNoPensionGel": 5248.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "საკრებულოს თავმჯდომარის პირველი მოადგილე",
+        "units": 1,
+        "coeff": 3.1,
+        "monthlyGrossGel": 4960.0,
+        "monthlyNetPensionGel": 3888.64,
+        "monthlyNetNoPensionGel": 3968.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "საკრებულოს თავმჯდომარის მოადგილე",
+        "units": 2,
+        "coeff": 2.7,
+        "monthlyGrossGel": 4320.0,
+        "monthlyNetPensionGel": 3386.88,
+        "monthlyNetNoPensionGel": 3456.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "საკრებულოს კომისიის თავმჯდომარე",
+        "units": 5,
+        "coeff": 2.2,
+        "monthlyGrossGel": 3520.0,
+        "monthlyNetPensionGel": 2759.68,
+        "monthlyNetNoPensionGel": 2816.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "საკრებულოს ფრაქციის თავმჯდომარე",
+        "units": 2,
+        "coeff": 2.0,
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "საკრებულოს ფრაქციის თავმჯდომარის მოადგილე",
+        "units": 7,
+        "coeff": 1.6,
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "აპარატის უფროსი (ადმ. ხელშეკრულება, რანგი I)",
+        "units": 1,
+        "coeff": null,
+        "monthlyGrossGel": 3200.0,
+        "monthlyNetPensionGel": 2508.8,
+        "monthlyNetNoPensionGel": 2560.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "განყოფილების უფროსი (რანგი II)",
+        "units": 1,
+        "coeff": 1.6,
+        "monthlyGrossGel": 2560.0,
+        "monthlyNetPensionGel": 2007.04,
+        "monthlyNetNoPensionGel": 2048.0,
+        "sourceId": "sk_d3"
+      },
+      {
+        "titleKa": "პირველი კატეგორიის უფროსი სპეციალისტი (რანგი III)",
+        "units": 4,
+        "coeff": 1.3,
+        "monthlyGrossGel": 2080.0,
+        "monthlyNetPensionGel": 1630.72,
+        "monthlyNetNoPensionGel": 1664.0,
+        "sourceId": "sk_d3"
+      }
+    ],
+    "nnleAvgSalaries": [
+      {
+        "name": "საზოგადოებრივი ჯანდაცვის ცენტრი",
+        "staffCount": 13,
+        "wagesGel": 228636.0,
+        "avgMonthlyGrossGel": 1465.62,
+        "avgMonthlyNetPensionGel": 1149.05,
+        "avgMonthlyNetNoPensionGel": 1172.5,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "ხაშურსერვისი — შიდა გზების მოვლა",
+        "staffCount": 16,
+        "wagesGel": 256600.0,
+        "avgMonthlyGrossGel": 1336.46,
+        "avgMonthlyNetPensionGel": 1047.78,
+        "avgMonthlyNetNoPensionGel": 1069.17,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "ხაშურსერვისი — სასაფლაოების მოვლა",
+        "staffCount": 5,
+        "wagesGel": 70900.0,
+        "avgMonthlyGrossGel": 1181.67,
+        "avgMonthlyNetPensionGel": 926.43,
+        "avgMonthlyNetNoPensionGel": 945.34,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "ხაშურსერვისი — გარე განათება",
+        "staffCount": 11,
+        "wagesGel": 149900.0,
+        "avgMonthlyGrossGel": 1135.61,
+        "avgMonthlyNetPensionGel": 890.32,
+        "avgMonthlyNetNoPensionGel": 908.49,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "წყლისა და გამწვანების კომპანია — გამწვანება",
+        "staffCount": 31,
+        "wagesGel": 373991.0,
+        "avgMonthlyGrossGel": 1005.35,
+        "avgMonthlyNetPensionGel": 788.19,
+        "avgMonthlyNetNoPensionGel": 804.28,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "საბავშვო ბაღების გაერთიანება",
+        "staffCount": 387,
+        "wagesGel": 4433300.0,
+        "avgMonthlyGrossGel": 954.63,
+        "avgMonthlyNetPensionGel": 748.43,
+        "avgMonthlyNetNoPensionGel": 763.7,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "წყლისა და გამწვანების კომპანია — წყალი",
+        "staffCount": 18,
+        "wagesGel": 199905.0,
+        "avgMonthlyGrossGel": 925.49,
+        "avgMonthlyNetPensionGel": 725.58,
+        "avgMonthlyNetNoPensionGel": 740.39,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "ხაშურსერვისი — დასუფთავება",
+        "staffCount": 129,
+        "wagesGel": 1373100.0,
+        "avgMonthlyGrossGel": 887.02,
+        "avgMonthlyNetPensionGel": 695.42,
+        "avgMonthlyNetNoPensionGel": 709.62,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "გაზეთი „ხაშურის მოამბე“",
+        "staffCount": 8,
+        "wagesGel": 73760.0,
+        "avgMonthlyGrossGel": 768.33,
+        "avgMonthlyNetPensionGel": 602.37,
+        "avgMonthlyNetNoPensionGel": 614.66,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "სამუზეუმო გაერთიანება",
+        "staffCount": 39,
+        "wagesGel": 334613.0,
+        "avgMonthlyGrossGel": 714.99,
+        "avgMonthlyNetPensionGel": 560.55,
+        "avgMonthlyNetNoPensionGel": 571.99,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "სამუსიკო სკოლების გაერთიანება",
+        "staffCount": 68,
+        "wagesGel": 583201.0,
+        "avgMonthlyGrossGel": 714.71,
+        "avgMonthlyNetPensionGel": 560.33,
+        "avgMonthlyNetNoPensionGel": 571.77,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "ქალაქ ხაშურის ბიბლიოთეკა",
+        "staffCount": 32,
+        "wagesGel": 271405.0,
+        "avgMonthlyGrossGel": 706.78,
+        "avgMonthlyNetPensionGel": 554.12,
+        "avgMonthlyNetNoPensionGel": 565.42,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "კომპლექსური სასპორტო სკოლა",
+        "staffCount": 126,
+        "wagesGel": 1059684.0,
+        "avgMonthlyGrossGel": 700.85,
+        "avgMonthlyNetPensionGel": 549.47,
+        "avgMonthlyNetNoPensionGel": 560.68,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "კულტურისა და ბავშვთა ცენტრი",
+        "staffCount": 77,
+        "wagesGel": 627358.0,
+        "avgMonthlyGrossGel": 678.96,
+        "avgMonthlyNetPensionGel": 532.3,
+        "avgMonthlyNetNoPensionGel": 543.17,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "სპორტული ღონისძიებები (პროგრამა)",
+        "staffCount": 0,
+        "wagesGel": 0.0,
+        "avgMonthlyGrossGel": null,
+        "avgMonthlyNetPensionGel": null,
+        "avgMonthlyNetNoPensionGel": null,
+        "sourceId": "ch_nnle"
+      },
+      {
+        "name": "კულტურული ღონისძიებები (პროგრამა)",
+        "staffCount": 0,
+        "wagesGel": 0.0,
+        "avgMonthlyGrossGel": null,
+        "avgMonthlyNetPensionGel": null,
+        "avgMonthlyNetNoPensionGel": null,
+        "sourceId": "ch_nnle"
+      }
+    ],
+    "bonusesAndSupplements": {
+      "status2026Ka": "2026 წლის ფაქტობრივი პრემიები და დანამატები არც მერიას და არც საკრებულოს არ გამოუქვეყნებიათ; საკრებულოს პროაქტიული PDF (xelfasebi.pdf) მოიცავს მხოლოდ 2022–2025 წლებს, მერიის /sajaro-informacia1 გვერდი კი ცარიელია.",
+      "cityHall2026Disclosed": false,
+      "sakrebulo2026Disclosed": false,
+      "cityHallGapSourceId": "ch_proactive",
+      "sakrebuloGapSourceId": "sk_proactive",
+      "declarationPortalSourceId": "decl_acb_portal",
+      "declarationBarrierNoteKa": "declaration.acb.gov.ge გადამისამართდა declaration.sao.ge პორტალზე (HTTP 200, WAF/CAPTCHA-ს გარეშე). საჯარო API-ით და PDF-ებით ამოღებულია 2024–2026 წწ. ჩაბარებული დეკლარაციები — თანხები ასახავს წინა კალენდარული წლის წმინდა (ხელზე) ჯამურ ანაზღაურებას პრემია-დანამატის ცალკე ჩაშლის გარეშე.",
+      "historicalSakrebulo": [
+        {
+          "year": 2022,
+          "salaryGel": 610754.0,
+          "rewardGel": 7370.0,
+          "supplementGel": 737.0,
+          "totalGel": 618861.0,
+          "sourceId": "sk_hist_salary"
+        },
+        {
+          "year": 2023,
+          "salaryGel": 672109.0,
+          "rewardGel": 8080.0,
+          "supplementGel": 1743.0,
+          "totalGel": 681932.0,
+          "sourceId": "sk_hist_salary"
+        },
+        {
+          "year": 2024,
+          "salaryGel": 760350.0,
+          "rewardGel": 9975.0,
+          "supplementGel": 4140.0,
+          "totalGel": 774465.0,
+          "sourceId": "sk_hist_salary"
+        },
+        {
+          "year": 2025,
+          "salaryGel": 817134.0,
+          "rewardGel": 10950.0,
+          "supplementGel": 3049.0,
+          "totalGel": 831133.0,
+          "sourceId": "sk_hist_salary"
+        }
+      ],
+      "legalPrivacyNoteKa": "ინდივიდუალური ყოველთვიური დანამატები, პრემიები და რიგითი თანამშრომლების ხელფასები პერსონალურ მონაცემთა დაცვისა და პროაქტიული გამოქვეყნების წესის მიხედვით ქვეყნდება აგრეგირებულად; თანამდებობის პირთა ქონებრივი დეკლარაციები საჯაროა, თუმცა 2026 წლის ფაქტი მხოლოდ 2027 წელს ჩაბარდება.",
+      "taxFormulaNoteKa": "საქართველოს საგადასახადო-საპენსიო ფორმულა (დარიცხული → ხელზე): საპენსიო მონაწილეობით = დარიცხული × 0.784 (2% თანამშრომლის საპენსიო + 20% საშემოსავლო დარჩენილ 98%-ზე); საპენსიოს გარეშე = დარიცხული × 0.80 (მხოლოდ 20% საშემოსავლო)."
+    }
   },
   "villages": {
     "sourceId": "ch_village",

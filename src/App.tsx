@@ -5,6 +5,7 @@ import type { ProcurementRecord, ScannerData } from './types/scanner';
 import { OverviewView } from './views/OverviewView';
 import { BudgetView } from './views/BudgetView';
 import { ProcurementsView } from './views/ProcurementsView';
+import { SalariesView } from './views/SalariesView';
 import { VillagesView } from './views/VillagesView';
 import { TransparencyView } from './views/TransparencyView';
 
@@ -170,6 +171,7 @@ export default function App() {
           {activeTab === 'procurements' && (
             <ProcurementsView data={state.data} records={state.records} />
           )}
+          {activeTab === 'salaries' && <SalariesView data={state.data} />}
           {activeTab === 'villages' && <VillagesView data={state.data} />}
           {activeTab === 'transparency' && <TransparencyView data={state.data} />}
         </>
